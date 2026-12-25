@@ -1,0 +1,24 @@
+field,value,source
+match_label,Кубок. Вечерний матч. ФК «Веста» — ФК «Гром»,match_narrative.md / match_commentary.md
+home_team,Веста,канон
+away_team,Гром,канон
+score_ht,1:0,канон
+score_ft,2:1,канон
+goal_minutes_home,"43 (Горелый), 82 (Полоз)",канон
+goal_minutes_away,67 (Молот),канон
+possession_home_pct,52,канон (полный матч)
+possession_away_pct,48,канон (полный матч)
+corners_home,5,канон (полный матч)
+corners_away,1,канон (полный матч)
+sot_home,4,канон (полный матч)
+sot_away,2,канон (полный матч)
+yellow_home,1,канон (Лапшин,55)
+yellow_away,0,канон
+added_time_1st_half,2,канон
+added_time_2nd_half,3,канон
+ht_possession,50/50,канон (перерыв)
+ht_corners,3/1,канон (перерыв)
+ht_sot,2/1,канон (перерыв)
+sub_home_78,Полоз вместо Вихря,канон
+note_goals_from_set_pieces,оба гола «Весты» — из стандартов (угол43; серия после угла82),канон (narrative)
+note_data_scope,строка содержит только факты канона проекта; сезонная статистика — в папке data/ (реальные источники),README

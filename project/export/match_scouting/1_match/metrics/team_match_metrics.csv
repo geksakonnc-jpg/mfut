@@ -1,0 +1,18 @@
+metric,vesta_ht,grom_ht,vesta_ft,grom_ft,source
+score,1,0,2,1,канон (data/our_match/match_summary.csv)
+possession_pct,50,50,52,48,канон
+corners,3,1,5,1,канон
+shots_on_target,2,1,4,2,канон
+yellow_cards,0,0,1,0,канон (Лапшин55)
+red_cards,0,0,0,0,канон
+goals_from_set_pieces,1,0,2,0,канон (narrative: оба гола Весты из стандартов)
+goals_from_transitions,0,1,0,1,канон (narrative/commentary: гол Молота — переход)
+formation,4-2-3-1,4-2-3-1,4-2-3-1,4-2-3-1,канон (commentary_v2 §3)
+subs_used,0,0,1,0,канон (78 Полоз вместо Вихря)
+added_time_min,2,2,2,3,канон (1-й тайм +2; 2-й тайм +3)
+shots_total,н/д,н/д,н/д,н/д,не зафиксировано каноном (только створ)
+fouls_total,н/д,н/д,н/д,н/д,не зафиксировано каноном (эпизод16 не атрибутирован)
+duels_total,н/д,н/д,н/д,н/д,нет событийной ленты
+xg,н/д,н/д,н/д,н/д,нет событийной ленты (не считается)
+note_1st_half,счёт1:0 углы3:1 створ2:1 владение50/50 — на перерыв,канон (commentary_v2 §5)
+note_ft,итог2:1 «Веста» побеждает; оба гола хозяев — из стандартов,канон (commentary_v2 §8)

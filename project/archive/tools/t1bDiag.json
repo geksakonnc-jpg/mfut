@@ -1,0 +1,168 @@
+{
+ "3v3": {
+  "matches": 20,
+  "fullTime": 20,
+  "contests": {
+   "cleanWin": [
+    2373,
+    3090
+   ],
+   "equalWon": [
+    379,
+    435
+   ],
+   "stealWrong": [
+    0,
+    0
+   ],
+   "total": 6277
+  },
+  "firstTouchAfterKickoff": [
+   355,
+   371
+  ],
+  "possessionTicks": [
+   83078,
+   65081
+  ],
+  "zonePoss": {
+   "t0": [
+    11150,
+    61362,
+    10566
+   ],
+   "t1": [
+    17095,
+    45174,
+    2812
+   ]
+  },
+  "shots": [
+   477,
+   536
+  ],
+  "shotsByZone": {
+   "t0": [
+    477,
+    0,
+    0
+   ],
+   "t1": [
+    536,
+    0,
+    0
+   ]
+  },
+  "goals": [
+   385,
+   16
+  ],
+  "passes": [
+   2244,
+   2960
+  ],
+  "releases": [
+   2726,
+   3499
+  ],
+  "releaseRetain": [
+   1951,
+   2820
+  ],
+  "releaseTurn": [
+   146,
+   110
+  ],
+  "gkPasses": [
+   2207,
+   2941
+  ],
+  "forcedReleases": [
+   0,
+   0
+  ]
+ },
+ "5v5": {
+  "matches": 20,
+  "fullTime": 20,
+  "contests": {
+   "cleanWin": [
+    2078,
+    3363
+   ],
+   "equalWon": [
+    220,
+    232
+   ],
+   "stealWrong": [
+    5,
+    0
+   ],
+   "total": 5898
+  },
+  "firstTouchAfterKickoff": [
+   211,
+   203
+  ],
+  "possessionTicks": [
+   55327,
+   117161
+  ],
+  "zonePoss": {
+   "t0": [
+    21372,
+    21449,
+    12506
+   ],
+   "t1": [
+    81223,
+    28324,
+    7614
+   ]
+  },
+  "shots": [
+   276,
+   2085
+  ],
+  "shotsByZone": {
+   "t0": [
+    276,
+    0,
+    0
+   ],
+   "t1": [
+    2085,
+    0,
+    0
+   ]
+  },
+  "goals": [
+   66,
+   171
+  ],
+  "passes": [
+   2013,
+   1316
+  ],
+  "releases": [
+   2296,
+   3414
+  ],
+  "releaseRetain": [
+   1529,
+   2856
+  ],
+  "releaseTurn": [
+   158,
+   235
+  ],
+  "gkPasses": [
+   2003,
+   1291
+  ],
+  "forcedReleases": [
+   0,
+   0
+  ]
+ }
+}

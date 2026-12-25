@@ -1,0 +1,38 @@
+field,gorelyi,molot,notes
+canon_player,Горелый («Веста» №9),Молот («Гром» №9),канон проекта (data/our_match)
+binding_real_player,Dominic Calvert-Lewin,Yoane Wissa,привязка сезонной статистики (проектный приём; методика technical/03 §1)
+binding_team_prototype,Leeds United,Newcastle United,привязка команд
+source_file,data/players/leeds_united_2026-12-17.csv,data/players/newcastle_united_2026-12-17.csv,FBref-срез на17.12.2026 (единый источник)
+age_years,29.8,30.3,расчёт из std_Age
+matches,15,14,MP
+starts,15,8,выходы в старте — статус в клубе
+minutes,1299,768,минуты
+goals,8,1,std_Performance_Gls
+assists,1,1,std_Performance_Ast
+shots,33,22,sh_Standard_Sh
+shots_on_target,16,6,sh_Standard_SoT
+sot_pct,48.5,27.3,% створа
+goals_per90,0.55,0.12,расчёт: голы/(мин/90)
+shots_per90,2.29,2.58,расчёт (в источнике Sh/90 ✓)
+sot_per90,1.11,0.70,расчёт
+conversion_pct,24.2,4.5,гол/удар
+yellow_cards,3,4,std_Performance_CrdY
+season_pace_goals_38,20,3,текущий темп (голы/матчи×38) — НЕ прогноз
+-- team environment (реальные данные) --,,,
+team_xg_mp15,21.46,18.80,league/team_xg_2026-12-14.csv
+team_xga_mp15,17.51,22.75,там же
+team_xg_rank,топ-середина,17-й из20,xG-ранг (наш срез)
+team_ga_mp16,12,21,таблица MP16: Leeds2-й в лиге по пропускам
+team_corners_mp16,70,86,football-data E0 (16 туров; в match_stats_report иной срез:78/46)
+team_yellows_mp16,28,50,E0: Newcastle50 = МАКСИМУМ лиги (2-й Hull46)
+team_style,48.5% владения — оборона+стандарты,переходы и длинные (17-й xG),сезонный контекст канона (commentary_v2 §2)
+-- context adjustment (technical/03 §4; баллы = экспертный вывод методики) --,,,
+axis1_style,0,+2,+ = среда сжимает потенциал
+axis2_role_frame,+1,+1,роль-рамка: узость заданий
+axis3_service,0,+1,сервис шансов
+axis4_status,0,+1,регулярность:15/15 стартов vs8/14
+adjustment_total,+1,+5,сумма осей (−2..+2 каждая)
+direction,сырой≈потенциал,потенциал>сырых,направление (нет универсального множителя — FBPlot)
+adjusted_band_goals_model,16-20,6-10,МОДЕЛЬНЫЙ диапазон (экспертная оценка; не измеренная статистика)
+residual_risk,вне стандартов не проверен; возраст29.8,исполнение (SoT%27.3) vs сервис; возраст30.3,остаточные риски
+verdict_layer,см. reports/05 и06,см. reports/05 и06,вердикты о покупке
