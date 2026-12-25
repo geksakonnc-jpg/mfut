@@ -1,0 +1,144 @@
+{
+  "version": "0.1",
+  "note": "Геометрия и условия задаются при инициализации матча (StadiumSpec), не зашиты в код.",
+  "presets": {
+    "mvp_60x40_classic": {
+      "dimensions": {
+        "length": 60.0,
+        "width": 40.0,
+        "goal": [
+          5.0,
+          2.0
+        ]
+      },
+      "boundary_mode": "classic_lines",
+      "surface_id": "grass_dry",
+      "has_perimeter_boards": false,
+      "boards_offset_x": 4.0,
+      "boards_offset_z": 3.5,
+      "boards_height": 1.0,
+      "ceiling_height": null,
+      "weather_default": "clear"
+    },
+    "arena_boards": {
+      "dimensions": {
+        "length": 60.0,
+        "width": 40.0,
+        "goal": [
+          5.0,
+          2.0
+        ]
+      },
+      "boundary_mode": "arena_boards",
+      "surface_id": "turf",
+      "has_perimeter_boards": true,
+      "boards_offset_x": 0.0,
+      "boards_offset_z": 0.0,
+      "boards_height": 1.0,
+      "ceiling_height": 7.5,
+      "weather_default": "clear"
+    },
+    "sumo_ring": {
+      "dimensions": {
+        "length": 40.0,
+        "width": 40.0,
+        "goal": [
+          5.0,
+          2.0
+        ]
+      },
+      "boundary_mode": "sumo_ring",
+      "surface_id": "dirt",
+      "has_perimeter_boards": false,
+      "boards_offset_x": 0.0,
+      "boards_offset_z": 0.0,
+      "boards_height": 0.0,
+      "ceiling_height": null,
+      "out_penalty_s": 5.0,
+      "weather_default": "clear"
+    },
+    "full_11v11": {
+      "dimensions": {
+        "length": 105.0,
+        "width": 68.0,
+        "goal": [
+          7.32,
+          2.44
+        ]
+      },
+      "boundary_mode": "classic_lines",
+      "surface_id": "grass_dry",
+      "has_perimeter_boards": false,
+      "boards_offset_x": 4.0,
+      "boards_offset_z": 3.5,
+      "boards_height": 1.0,
+      "ceiling_height": null,
+      "weather_default": "clear"
+    },
+    "futsal_5v5": {
+      "dimensions": {
+        "length": 75.0,
+        "width": 48.0,
+        "goal": [
+          5.0,
+          2.0
+        ]
+      },
+      "boundary_mode": "arena_boards",
+      "surface_id": "wood",
+      "has_perimeter_boards": true,
+      "boards_offset_x": 0.0,
+      "boards_offset_z": 0.0,
+      "boards_height": 1.0,
+      "ceiling_height": 7.5,
+      "format": "5v5",
+      "rule_set": "futsal_5v5",
+      "weather_default": "clear"
+    },
+    "street_5v5": {
+      "dimensions": {
+        "length": 75.0,
+        "width": 48.0,
+        "goal": [
+          5.0,
+          2.0
+        ]
+      },
+      "boundary_mode": "arena_boards",
+      "surface_id": "concrete",
+      "has_perimeter_boards": true,
+      "boards_offset_x": 0.0,
+      "boards_offset_z": 0.0,
+      "boards_height": 1.0,
+      "ceiling_height": 7.5,
+      "format": "5v5",
+      "rule_set": "street_5v5",
+      "weather_default": "clear"
+    },
+    "beach_3v3": {
+      "dimensions": {
+        "length": 60.0,
+        "width": 40.0,
+        "goal": [
+          5.0,
+          2.0
+        ]
+      },
+      "boundary_mode": "classic_lines",
+      "surface_id": "sand_deep",
+      "has_perimeter_boards": false,
+      "boards_offset_x": 4.0,
+      "boards_offset_z": 3.5,
+      "boards_height": 1.0,
+      "ceiling_height": null,
+      "format": "3v3",
+      "rule_set": "beach_3v3",
+      "weather_default": "clear"
+    }
+  },
+  "boundary_modes": [
+    "classic_lines",
+    "arena_boards",
+    "sumo_ring"
+  ]
+}

@@ -1,0 +1,11 @@
+node_modules/
+out/
+build/
+dist/
+*.log
+.DS_Store
+coverage/
+include/
+../rr_out_build/
+tools/rojo.exe
+tools/rojo

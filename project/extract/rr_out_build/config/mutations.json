@@ -1,0 +1,85 @@
+{
+  "enabled": false,
+  "max_per_match": 4,
+  "max_active": 2,
+  "max_multiplier": 2.0,
+  "min_gap_seconds": 20,
+  "anti_frustration": {
+    "min_match_seconds": 45,
+    "max_last_seconds": 30
+  },
+  "mutations": [
+    {
+      "id": "speed_burst",
+      "team_scope": "team",
+      "priority": 10,
+      "max_multiplier": 1.75,
+      "effect_param": "run_speed_mult",
+      "levels": [
+        { "duration_s": 8, "mult": 1.25 },
+        { "duration_s": 8, "mult": 1.5 },
+        { "duration_s": 10, "mult": 1.75 }
+      ]
+    },
+    {
+      "id": "sticky_ball",
+      "team_scope": "team",
+      "priority": 20,
+      "max_multiplier": 1.6,
+      "effect_param": "dribble_control_mult",
+      "levels": [
+        { "duration_s": 10, "mult": 1.2 },
+        { "duration_s": 10, "mult": 1.4 },
+        { "duration_s": 12, "mult": 1.6 }
+      ]
+    },
+    {
+      "id": "power_shot",
+      "team_scope": "team",
+      "priority": 30,
+      "max_multiplier": 2.0,
+      "effect_param": "shot_power_mult",
+      "levels": [
+        { "duration_s": 8, "mult": 1.3 },
+        { "duration_s": 8, "mult": 1.65 },
+        { "duration_s": 10, "mult": 2.0 }
+      ]
+    },
+    {
+      "id": "giant_gk",
+      "team_scope": "global",
+      "priority": 40,
+      "max_multiplier": 1.5,
+      "effect_param": "gk_scale_mult",
+      "levels": [
+        { "duration_s": 12, "mult": 1.15 },
+        { "duration_s": 12, "mult": 1.3 },
+        { "duration_s": 12, "mult": 1.5 }
+      ]
+    },
+    {
+      "id": "low_gravity",
+      "team_scope": "global",
+      "priority": 50,
+      "max_multiplier": 1.4,
+      "effect_param": "gravity_div",
+      "levels": [
+        { "duration_s": 6, "mult": 1.15 },
+        { "duration_s": 6, "mult": 1.25 },
+        { "duration_s": 8, "mult": 1.4 }
+      ]
+    },
+    {
+      "id": "big_ball",
+      "team_scope": "global",
+      "priority": 60,
+      "max_multiplier": 1.8,
+      "effect_param": "ball_scale_mult",
+      "levels": [
+        { "duration_s": 10, "mult": 1.2 },
+        { "duration_s": 10, "mult": 1.5 },
+        { "duration_s": 10, "mult": 1.8 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3675 @@
+{
+  "version": "0.3.2",
+  "contexts": [
+    "with_ball",
+    "without_ball"
+  ],
+  "context_rules": {
+    "per_team_evaluation": true,
+    "retain_with_ball_on_pass_or_shot_flight": true,
+    "team_context_key": "teamContext[teamId]",
+    "loose": "without_ball для обеих команд"
+  },
+  "resolve_rules": [
+    {
+      "actions": [
+        "drib.shield",
+        "drib.close"
+      ],
+      "context": "with_ball",
+      "device": "keyboard",
+      "when": {
+        "drib.close": "v > 1.5 m/s (движение с мячом; вход — гистерезис)",
+        "drib.shield": "v < 1.1 m/s (на месте / медленный шаг, укрывание корпусом; выход — при v > 1.5 m/s)"
+      },
+      "hysteresis": {
+        "action": "drib.shield",
+        "enter_below_mps": 1.1,
+        "exit_above_mps": 1.5,
+        "default_band_mps": [
+          1.1,
+          1.5
+        ],
+        "note": "в полосе [1.1, 1.5] м/с ActionResolver сохраняет текущее действие (вход в shield < 1.1, возврат в close > 1.5) — без дёрганья на границе 1.3 м/с"
+      }
+    },
+    {
+      "actions": [
+        "def.change_player",
+        "def.manual_switch"
+      ],
+      "context": "without_ball",
+      "device": "keyboard",
+      "when": {
+        "def.manual_switch": "DIR pressed",
+        "def.change_player": "NO_DIR"
+      }
+    },
+    {
+      "actions": [
+        "def.gk_rush",
+        "def.gk_rush_to_contain"
+      ],
+      "context": "without_ball",
+      "when": {
+        "def.gk_rush": "single tap/hold",
+        "def.gk_rush_to_contain": "double tap:hold"
+      }
+    },
+    {
+      "actions": [
+        "set.driven",
+        "set.paneka"
+      ],
+      "context": "with_ball",
+      "substate": "penalty",
+      "when": {
+        "set.paneka": "substate == penalty",
+        "set.driven": "substate == setpiece"
+      }
+    },
+    {
+      "actions": [
+        "def.clear",
+        "def.pressure"
+      ],
+      "context": "without_ball",
+      "when": {
+        "def.clear": "ball.state == 'free' and in own_half",
+        "def.pressure": "otherwise"
+      }
+    },
+    {
+      "actions": [
+        "drib.sprint",
+        "drib.knock_on"
+      ],
+      "context": "with_ball",
+      "device": "keyboard",
+      "when": {
+        "drib.sprint": "E:hold (удержание)",
+        "drib.knock_on": "E:x2 (двойной тап)"
+      }
+    },
+    {
+      "actions": [
+        "shot.normal",
+        "shot.timed"
+      ],
+      "context": "with_ball",
+      "when": {
+        "shot.normal": "single tap",
+        "shot.timed": "double tap in window 0.25s"
+      }
+    },
+    {
+      "actions": [
+        "def.shoulder_charge",
+        "def.pressure"
+      ],
+      "context": "without_ball",
+      "when": {
+        "def.shoulder_charge": "sh + NEAR (мяч в радиусе 0.35 м)",
+        "def.pressure": "sh без NEAR"
+      }
+    }
+  ],
+  "substates": [
+    "setpiece",
+    "penalty",
+    "setpiece.wall"
+  ],
+  "devices": [
+    "keyboard",
+    "xbox",
+    "ps"
+  ],
+  "modifiers": {
+    "mod.curl": "^C/^RT",
+    "mod.special": "^Z/^RT",
+    "mod.chip_switch": "^Q/^LB",
+    "mod.manual": "^Z/^LT"
+  },
+  "stat_source_of_truth": "gameplay.json (stat_scaling/collision/tackle/ai_adaptation); player.json — только карточка и структура 20 статов",
+  "token_format": {
+    "modifier": "^BTN (модификатор удерживается)",
+    "sequence": "> (шаг последовательности)",
+    "hold": "BTN:hold",
+    "double_tap": "BTN:x2",
+    "charge": ":charge (удержание кнопки спринта/удара как заряд)",
+    "axis_tokens": [
+      "DIR",
+      "LS",
+      "RS",
+      "DPAD",
+      "LS_LR",
+      "DIR_LR"
+    ],
+    "FAMILY": "PASS|THROUGH|LOFT|SHOOT = кнопка действия текущего профиля (см. BTN_BY_PROFILE); в JSON подставлена реальная кнопка профиля, семейства не встречаются",
+    "conditions": "LS_NONE, LS_ANY, LS_AWAY, LS_BACK, NO_LS, NO_DIR, IN_FLIGHT, AERIAL, AFTER_SLIDE, STANDING, TIMED, CANCEL, RELEASED, TAB, FACE_GOAL, DPAD_MENU, NEAR",
+    "keyboard_axes": "на клавиатуре осей нет: DIR (стрелки), DIR_LR/DIR_FWD/DIR_BACK/DIR_ARC/...; RS-финты = ^C + DIR_*; drib.close = ^Z + DIR",
+    "substate_override": "в substate setpiece/penalty кнопки переопределены: set.driven=^special+SHOOT (Std Z/RT/LT/L2, Alt Z/RB/R1), set.paneka=^special+SHOOT (только penalty; при равенстве приоритет у penalty), set.wall_jump=SHOOT, set.wall_move=SHOOT+LS_LR, set.second=^manual+DPAD_MENU, set.dp_routine=^chip+SHOOT"
+  },
+  "BTN_BY_PROFILE": {
+    "standard": {
+      "keyboard": {
+        "sprint": "E",
+        "curl": "C",
+        "special": "Z",
+        "chip": "Q",
+        "manual": "Z",
+        "pass": "S",
+        "through": "W",
+        "loft": "A",
+        "shoot": "D"
+      },
+      "xbox": {
+        "sprint": "RB",
+        "curl": "RT",
+        "special": "RT",
+        "chip": "LB",
+        "manual": "LT",
+        "pass": "A",
+        "through": "Y",
+        "loft": "B",
+        "shoot": "X"
+      },
+      "ps": {
+        "sprint": "R1",
+        "curl": "R2",
+        "special": "R2",
+        "chip": "L1",
+        "manual": "L2",
+        "pass": "✕",
+        "through": "△",
+        "loft": "○",
+        "shoot": "□"
+      }
+    },
+    "alternative": {
+      "keyboard": {
+        "sprint": "E",
+        "curl": "C",
+        "special": "Z",
+        "chip": "Q",
+        "manual": "Z",
+        "pass": "S",
+        "through": "W",
+        "loft": "D",
+        "shoot": "A"
+      },
+      "xbox": {
+        "sprint": "RT",
+        "curl": "RB",
+        "special": "RB",
+        "chip": "LB",
+        "manual": "LT",
+        "pass": "A",
+        "through": "Y",
+        "loft": "X",
+        "shoot": "B"
+      },
+      "ps": {
+        "sprint": "R2",
+        "curl": "R1",
+        "special": "R1",
+        "chip": "L1",
+        "manual": "L2",
+        "pass": "✕",
+        "through": "△",
+        "loft": "□",
+        "shoot": "○"
+      }
+    }
+  },
+  "movement": {
+    "keyboard": [
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "DOWN"
+    ],
+    "gamepad": [
+      "LS"
+    ],
+    "feints": [
+      "RS"
+    ]
+  },
+  "double_tap_window_s": 0.25,
+  "input_buffer_s": 0.15,
+  "profiles": {
+    "standard": {
+      "keyboard": {
+        "pass.ground": [
+          "S"
+        ],
+        "pass.through": [
+          "W"
+        ],
+        "pass.lofted": [
+          "A"
+        ],
+        "pass.low_cross": [
+          "A:x2"
+        ],
+        "pass.chipped_through": [
+          "^Q",
+          "W"
+        ],
+        "pass.driven": [
+          "^C",
+          "S"
+        ],
+        "pass.threaded": [
+          "^C",
+          "W"
+        ],
+        "pass.driven_cross": [
+          "^C",
+          "A"
+        ],
+        "pass.flair": [
+          "^Q",
+          "S"
+        ],
+        "pass.one_two": [
+          "^Q",
+          ">",
+          "S",
+          ">",
+          "W"
+        ],
+        "pass.manual": [
+          "^Z",
+          "S"
+        ],
+        "pass.stunning": [
+          "^E",
+          "S:charge"
+        ],
+        "pass.stunning_cross": [
+          "^E",
+          "A:charge"
+        ],
+        "shot.normal": [
+          "D"
+        ],
+        "shot.finesse": [
+          "^C",
+          "D"
+        ],
+        "shot.chip": [
+          "^Q",
+          "D"
+        ],
+        "shot.low_driven": [
+          "D:x2"
+        ],
+        "shot.power": [
+          "^C",
+          "^Z",
+          "D"
+        ],
+        "shot.flair": [
+          "^Z",
+          "D"
+        ],
+        "shot.stunning": [
+          "^E",
+          "D:charge"
+        ],
+        "shot.timed": [
+          "D",
+          ">",
+          "D:timed"
+        ],
+        "shot.volley": [
+          "D",
+          "IN_FLIGHT"
+        ],
+        "shot.header": [
+          "D",
+          "AERIAL"
+        ],
+        "drib.sprint": [
+          "E:hold"
+        ],
+        "drib.close": [
+          "^Z",
+          "DIR"
+        ],
+        "drib.shield": [
+          "^Z",
+          "DIR_ANY"
+        ],
+        "drib.knock_on": [
+          "E:x2"
+        ],
+        "drib.stop": [
+          "Q",
+          "DIR_NONE"
+        ],
+        "drib.stop_face": [
+          "Q",
+          "DIR_NONE",
+          ">",
+          "FACE_GOAL"
+        ],
+        "drib.let_ball_run": [
+          "^Z",
+          "DIR_AWAY"
+        ],
+        "drib.super_cancel": [
+          "^Z",
+          "E"
+        ],
+        "drib.fake_shot": [
+          "D",
+          ">",
+          "S:within_0.18s"
+        ],
+        "drib.fake_pass": [
+          "S",
+          ">",
+          "D:within_0.18s"
+        ],
+        "drib.fake_shot_turn": [
+          "D",
+          ">",
+          "S",
+          ">",
+          "DIR_TURN90"
+        ],
+        "drib.fake_stop": [
+          "D",
+          ">",
+          "S",
+          ">",
+          "STOP"
+        ],
+        "drib.face_up": [
+          "^Q",
+          "DIR"
+        ],
+        "drib.ball_roll": [
+          "^C",
+          "DIR_LR"
+        ],
+        "drib.drag_back": [
+          "E",
+          "DIR_BACK"
+        ],
+        "drib.trap_feint": [
+          "E_IN_FLIGHT:hold"
+        ],
+        "drib.quick_stop": [
+          "DIR+E",
+          "RELEASED"
+        ],
+        "drib.flick_up": [
+          "C",
+          "STANDING"
+        ],
+        "drib.stepover": [
+          "^C",
+          "DIR_ARC90"
+        ],
+        "drib.body_feint": [
+          "^C",
+          "DIR_SIDE>BACK"
+        ],
+        "drib.zidane": [
+          "^C",
+          "DIR_270"
+        ],
+        "drib.heel_flick": [
+          "^C",
+          "DIR_FWD>BACK"
+        ],
+        "drib.rainbow": [
+          "^C",
+          "DIR_BACK>FWD>x2"
+        ],
+        "drib.la_croqueta": [
+          "^Q",
+          "^C",
+          "DIR_LR"
+        ],
+        "drib.elastico": [
+          "^C",
+          "DIR_ARC"
+        ],
+        "drib.rev_elastico": [
+          "^C",
+          "DIR_ARC_REV"
+        ],
+        "drib.sombrero": [
+          "^C",
+          "DIR_FWD>x2>BACK"
+        ],
+        "drib.tornado": [
+          "^Q",
+          "^C",
+          "DIR_FWD_LR"
+        ],
+        "drib.rabona_fake": [
+          "^Z",
+          ">",
+          "D",
+          ">",
+          "S",
+          ">",
+          "DIR_BACK"
+        ],
+        "def.pressure": [
+          "D"
+        ],
+        "def.standing_tackle": [
+          "D:x2"
+        ],
+        "def.slide": [
+          "A"
+        ],
+        "def.hard_slide": [
+          "^C",
+          "A"
+        ],
+        "def.contain": [
+          "^C",
+          "DIR"
+        ],
+        "def.sprint_jockey": [
+          "^C",
+          "E"
+        ],
+        "def.teammate_contain": [
+          "Q:hold"
+        ],
+        "def.clear": [
+          "D"
+        ],
+        "def.shoulder_charge": [
+          "D",
+          "NEAR"
+        ],
+        "def.gk_rush": [
+          "W:hold"
+        ],
+        "def.gk_rush_to_contain": [
+          "W:x2:hold"
+        ],
+        "def.change_player": [
+          "Q",
+          "NO_DIR"
+        ],
+        "def.manual_switch": [
+          "Q",
+          "DIR"
+        ],
+        "def.quick_get_up": [
+          "A:x2",
+          "AFTER_SLIDE"
+        ],
+        "set.shot": [
+          "D"
+        ],
+        "set.curl": [
+          "^C",
+          "D",
+          "DIR"
+        ],
+        "set.driven": [
+          "^Z",
+          "D"
+        ],
+        "set.paneka": [
+          "^Z",
+          "D"
+        ],
+        "set.penalty_shot": [
+          "D"
+        ],
+        "set.pass": [
+          "S"
+        ],
+        "set.second": [
+          "^Z",
+          "DPAD_MENU"
+        ],
+        "set.wall_jump": [
+          "D"
+        ],
+        "set.wall_move": [
+          "D",
+          ">",
+          "DIR_LR"
+        ],
+        "set.quick_restart": [
+          "S|D"
+        ],
+        "set.dp_routine": [
+          "^Q",
+          "D"
+        ],
+        "tactic.mentality_down": [
+          "DPAD_LEFT"
+        ],
+        "tactic.mentality_up": [
+          "DPAD_RIGHT"
+        ],
+        "tactic.team_press": [
+          "DPAD_UP>x2"
+        ],
+        "tactic.offside_trap": [
+          "DPAD_UP>DPAD_DOWN"
+        ],
+        "tactic.overlap": [
+          "DPAD_DOWN>x2"
+        ],
+        "tactic.switch_flanks": [
+          "DPAD_DOWN>DPAD_LEFT"
+        ],
+        "tactic.preset": [
+          "^Z",
+          "DPAD"
+        ]
+      },
+      "xbox": {
+        "pass.ground": [
+          "A"
+        ],
+        "pass.through": [
+          "Y"
+        ],
+        "pass.lofted": [
+          "B"
+        ],
+        "pass.low_cross": [
+          "B:x2"
+        ],
+        "pass.chipped_through": [
+          "^LB",
+          "Y"
+        ],
+        "pass.driven": [
+          "^RT",
+          "A"
+        ],
+        "pass.threaded": [
+          "^RT",
+          "Y"
+        ],
+        "pass.driven_cross": [
+          "^RT",
+          "B"
+        ],
+        "pass.flair": [
+          "^LB",
+          "A"
+        ],
+        "pass.one_two": [
+          "^LB",
+          ">",
+          "A",
+          ">",
+          "Y"
+        ],
+        "pass.manual": [
+          "^LT",
+          "A"
+        ],
+        "pass.stunning": [
+          "^RB",
+          "A:charge"
+        ],
+        "pass.stunning_cross": [
+          "^RB",
+          "B:charge"
+        ],
+        "shot.normal": [
+          "X"
+        ],
+        "shot.finesse": [
+          "^RT",
+          "X"
+        ],
+        "shot.chip": [
+          "^LB",
+          "X"
+        ],
+        "shot.low_driven": [
+          "X:x2"
+        ],
+        "shot.power": [
+          "^RT",
+          "^RT",
+          "X"
+        ],
+        "shot.flair": [
+          "^LT",
+          "X"
+        ],
+        "shot.stunning": [
+          "^RB",
+          "X:charge"
+        ],
+        "shot.timed": [
+          "X",
+          ">",
+          "X:timed"
+        ],
+        "shot.volley": [
+          "X",
+          "IN_FLIGHT"
+        ],
+        "shot.header": [
+          "X",
+          "AERIAL"
+        ],
+        "drib.sprint": [
+          "RB:hold"
+        ],
+        "drib.close": [
+          "^RT",
+          "LS"
+        ],
+        "drib.shield": [
+          "^LT",
+          "LS_ANY"
+        ],
+        "drib.knock_on": [
+          "^RT",
+          "RS_FWD"
+        ],
+        "drib.stop": [
+          "LB",
+          "LS_NONE"
+        ],
+        "drib.stop_face": [
+          "LB",
+          "LS_NONE",
+          ">",
+          "FACE_GOAL"
+        ],
+        "drib.let_ball_run": [
+          "^LT",
+          "LS_AWAY"
+        ],
+        "drib.super_cancel": [
+          "^LT",
+          "RB"
+        ],
+        "drib.fake_shot": [
+          "X",
+          ">",
+          "A:within_0.18s"
+        ],
+        "drib.fake_pass": [
+          "A",
+          ">",
+          "X:within_0.18s"
+        ],
+        "drib.fake_shot_turn": [
+          "X",
+          ">",
+          "A",
+          ">",
+          "LS_TURN90"
+        ],
+        "drib.fake_stop": [
+          "X",
+          ">",
+          "A",
+          ">",
+          "STOP"
+        ],
+        "drib.face_up": [
+          "^LB",
+          "LS"
+        ],
+        "drib.ball_roll": [
+          "RS_LR"
+        ],
+        "drib.drag_back": [
+          "RB",
+          "LS_BACK"
+        ],
+        "drib.trap_feint": [
+          "RB_IN_FLIGHT:hold"
+        ],
+        "drib.quick_stop": [
+          "LS+RB",
+          "RELEASED"
+        ],
+        "drib.flick_up": [
+          "R3"
+        ],
+        "drib.stepover": [
+          "RS_ARC90"
+        ],
+        "drib.body_feint": [
+          "RS_SIDE+LS_BACK"
+        ],
+        "drib.zidane": [
+          "RS_270"
+        ],
+        "drib.heel_flick": [
+          "RS_FWD>BACK"
+        ],
+        "drib.rainbow": [
+          "RS_BACK>FWD>x2"
+        ],
+        "drib.la_croqueta": [
+          "^LB",
+          "RS_LR"
+        ],
+        "drib.elastico": [
+          "RS_ARC"
+        ],
+        "drib.rev_elastico": [
+          "RS_ARC_REV"
+        ],
+        "drib.sombrero": [
+          "RS_FWD>x2>BACK"
+        ],
+        "drib.tornado": [
+          "^LB",
+          "RS_FWD_LR"
+        ],
+        "drib.rabona_fake": [
+          "^LT",
+          ">",
+          "X",
+          ">",
+          "A",
+          ">",
+          "LS_BACK"
+        ],
+        "def.pressure": [
+          "X"
+        ],
+        "def.standing_tackle": [
+          "X:x2"
+        ],
+        "def.slide": [
+          "B"
+        ],
+        "def.hard_slide": [
+          "^RT",
+          "B"
+        ],
+        "def.contain": [
+          "^RT",
+          "LS"
+        ],
+        "def.sprint_jockey": [
+          "^RT",
+          "RB"
+        ],
+        "def.teammate_contain": [
+          "LB:hold"
+        ],
+        "def.clear": [
+          "X"
+        ],
+        "def.shoulder_charge": [
+          "X",
+          "NEAR"
+        ],
+        "def.gk_rush": [
+          "Y:hold"
+        ],
+        "def.gk_rush_to_contain": [
+          "Y:x2:hold"
+        ],
+        "def.change_player": [
+          "LB",
+          "NO_LS"
+        ],
+        "def.manual_switch": [
+          "RS"
+        ],
+        "def.quick_get_up": [
+          "B:x2",
+          "AFTER_SLIDE"
+        ],
+        "set.shot": [
+          "X"
+        ],
+        "set.curl": [
+          "^RT",
+          "X",
+          "LS"
+        ],
+        "set.driven": [
+          "^LT",
+          "X"
+        ],
+        "set.paneka": [
+          "^RT",
+          "X"
+        ],
+        "set.penalty_shot": [
+          "X"
+        ],
+        "set.pass": [
+          "A"
+        ],
+        "set.second": [
+          "^LT",
+          "DPAD_MENU"
+        ],
+        "set.wall_jump": [
+          "X"
+        ],
+        "set.wall_move": [
+          "X",
+          ">",
+          "LS_LR"
+        ],
+        "set.quick_restart": [
+          "A|X"
+        ],
+        "set.dp_routine": [
+          "^LB",
+          "X"
+        ],
+        "tactic.mentality_down": [
+          "DPAD_LEFT"
+        ],
+        "tactic.mentality_up": [
+          "DPAD_RIGHT"
+        ],
+        "tactic.team_press": [
+          "DPAD_UP>x2"
+        ],
+        "tactic.offside_trap": [
+          "DPAD_UP>DPAD_DOWN"
+        ],
+        "tactic.overlap": [
+          "DPAD_DOWN>x2"
+        ],
+        "tactic.switch_flanks": [
+          "DPAD_DOWN>DPAD_LEFT"
+        ],
+        "tactic.preset": [
+          "^LT",
+          "DPAD"
+        ]
+      },
+      "ps": {
+        "pass.ground": [
+          "✕"
+        ],
+        "pass.through": [
+          "△"
+        ],
+        "pass.lofted": [
+          "○"
+        ],
+        "pass.low_cross": [
+          "○:x2"
+        ],
+        "pass.chipped_through": [
+          "^L1",
+          "△"
+        ],
+        "pass.driven": [
+          "^R2",
+          "✕"
+        ],
+        "pass.threaded": [
+          "^R2",
+          "△"
+        ],
+        "pass.driven_cross": [
+          "^R2",
+          "○"
+        ],
+        "pass.flair": [
+          "^L1",
+          "✕"
+        ],
+        "pass.one_two": [
+          "^L1",
+          ">",
+          "✕",
+          ">",
+          "△"
+        ],
+        "pass.manual": [
+          "^L2",
+          "✕"
+        ],
+        "pass.stunning": [
+          "^R1",
+          "✕:charge"
+        ],
+        "pass.stunning_cross": [
+          "^R1",
+          "○:charge"
+        ],
+        "shot.normal": [
+          "□"
+        ],
+        "shot.finesse": [
+          "^R2",
+          "□"
+        ],
+        "shot.chip": [
+          "^L1",
+          "□"
+        ],
+        "shot.low_driven": [
+          "□:x2"
+        ],
+        "shot.power": [
+          "^R2",
+          "^R2",
+          "□"
+        ],
+        "shot.flair": [
+          "^L2",
+          "□"
+        ],
+        "shot.stunning": [
+          "^R1",
+          "□:charge"
+        ],
+        "shot.timed": [
+          "□",
+          ">",
+          "□:timed"
+        ],
+        "shot.volley": [
+          "□",
+          "IN_FLIGHT"
+        ],
+        "shot.header": [
+          "□",
+          "AERIAL"
+        ],
+        "drib.sprint": [
+          "R1:hold"
+        ],
+        "drib.close": [
+          "^R2",
+          "LS"
+        ],
+        "drib.shield": [
+          "^L2",
+          "LS_ANY"
+        ],
+        "drib.knock_on": [
+          "^R2",
+          "RS_FWD"
+        ],
+        "drib.stop": [
+          "L1",
+          "LS_NONE"
+        ],
+        "drib.stop_face": [
+          "L1",
+          "LS_NONE",
+          ">",
+          "FACE_GOAL"
+        ],
+        "drib.let_ball_run": [
+          "^L2",
+          "LS_AWAY"
+        ],
+        "drib.super_cancel": [
+          "^L2",
+          "R1"
+        ],
+        "drib.fake_shot": [
+          "□",
+          ">",
+          "✕:within_0.18s"
+        ],
+        "drib.fake_pass": [
+          "✕",
+          ">",
+          "□:within_0.18s"
+        ],
+        "drib.fake_shot_turn": [
+          "□",
+          ">",
+          "✕",
+          ">",
+          "LS_TURN90"
+        ],
+        "drib.fake_stop": [
+          "□",
+          ">",
+          "✕",
+          ">",
+          "STOP"
+        ],
+        "drib.face_up": [
+          "^L1",
+          "LS"
+        ],
+        "drib.ball_roll": [
+          "RS_LR"
+        ],
+        "drib.drag_back": [
+          "R1",
+          "LS_BACK"
+        ],
+        "drib.trap_feint": [
+          "R1_IN_FLIGH△:hold"
+        ],
+        "drib.quick_stop": [
+          "LS+R1",
+          "RELEASED"
+        ],
+        "drib.flick_up": [
+          "R3"
+        ],
+        "drib.stepover": [
+          "RS_ARC90"
+        ],
+        "drib.body_feint": [
+          "RS_SIDE+LS_BACK"
+        ],
+        "drib.zidane": [
+          "RS_270"
+        ],
+        "drib.heel_flick": [
+          "RS_FWD>BACK"
+        ],
+        "drib.rainbow": [
+          "RS_BACK>FWD>x2"
+        ],
+        "drib.la_croqueta": [
+          "^L1",
+          "RS_LR"
+        ],
+        "drib.elastico": [
+          "RS_ARC"
+        ],
+        "drib.rev_elastico": [
+          "RS_ARC_REV"
+        ],
+        "drib.sombrero": [
+          "RS_FWD>x2>BACK"
+        ],
+        "drib.tornado": [
+          "^L1",
+          "RS_FWD_LR"
+        ],
+        "drib.rabona_fake": [
+          "^L2",
+          ">",
+          "□",
+          ">",
+          "✕",
+          ">",
+          "LS_BACK"
+        ],
+        "def.pressure": [
+          "□"
+        ],
+        "def.standing_tackle": [
+          "□:x2"
+        ],
+        "def.slide": [
+          "○"
+        ],
+        "def.hard_slide": [
+          "^R2",
+          "○"
+        ],
+        "def.contain": [
+          "^R2",
+          "LS"
+        ],
+        "def.sprint_jockey": [
+          "^R2",
+          "R1"
+        ],
+        "def.teammate_contain": [
+          "L1:hold"
+        ],
+        "def.clear": [
+          "□"
+        ],
+        "def.shoulder_charge": [
+          "□",
+          "NEAR"
+        ],
+        "def.gk_rush": [
+          "△:hold"
+        ],
+        "def.gk_rush_to_contain": [
+          "△:x2:hold"
+        ],
+        "def.change_player": [
+          "L1",
+          "NO_LS"
+        ],
+        "def.manual_switch": [
+          "RS"
+        ],
+        "def.quick_get_up": [
+          "○:x2",
+          "AFTER_SLIDE"
+        ],
+        "set.shot": [
+          "□"
+        ],
+        "set.curl": [
+          "^R2",
+          "□",
+          "LS"
+        ],
+        "set.driven": [
+          "^L2",
+          "□"
+        ],
+        "set.paneka": [
+          "^R2",
+          "□"
+        ],
+        "set.penalty_shot": [
+          "□"
+        ],
+        "set.pass": [
+          "✕"
+        ],
+        "set.second": [
+          "^L2",
+          "DPAD_MENU"
+        ],
+        "set.wall_jump": [
+          "□"
+        ],
+        "set.wall_move": [
+          "□",
+          ">",
+          "LS_LR"
+        ],
+        "set.quick_restart": [
+          "✕|□"
+        ],
+        "set.dp_routine": [
+          "^L1",
+          "□"
+        ],
+        "tactic.mentality_down": [
+          "DPAD_LEFT"
+        ],
+        "tactic.mentality_up": [
+          "DPAD_RIGHT"
+        ],
+        "tactic.team_press": [
+          "DPAD_UP>x2"
+        ],
+        "tactic.offside_trap": [
+          "DPAD_UP>DPAD_DOWN"
+        ],
+        "tactic.overlap": [
+          "DPAD_DOWN>x2"
+        ],
+        "tactic.switch_flanks": [
+          "DPAD_DOWN>DPAD_LEFT"
+        ],
+        "tactic.preset": [
+          "^L2",
+          "DPAD"
+        ]
+      }
+    },
+    "alternative": {
+      "keyboard": {
+        "pass.ground": [
+          "S"
+        ],
+        "pass.through": [
+          "W"
+        ],
+        "pass.lofted": [
+          "D"
+        ],
+        "pass.low_cross": [
+          "D:x2"
+        ],
+        "pass.chipped_through": [
+          "^Q",
+          "W"
+        ],
+        "pass.driven": [
+          "^C",
+          "S"
+        ],
+        "pass.threaded": [
+          "^C",
+          "W"
+        ],
+        "pass.driven_cross": [
+          "^C",
+          "D"
+        ],
+        "pass.flair": [
+          "^Q",
+          "S"
+        ],
+        "pass.one_two": [
+          "^Q",
+          ">",
+          "S",
+          ">",
+          "W"
+        ],
+        "pass.manual": [
+          "^Z",
+          "S"
+        ],
+        "pass.stunning": [
+          "^E",
+          "S:charge"
+        ],
+        "pass.stunning_cross": [
+          "^E",
+          "D:charge"
+        ],
+        "shot.normal": [
+          "A"
+        ],
+        "shot.finesse": [
+          "^C",
+          "A"
+        ],
+        "shot.chip": [
+          "^Q",
+          "A"
+        ],
+        "shot.low_driven": [
+          "A:x2"
+        ],
+        "shot.power": [
+          "^C",
+          "^Z",
+          "A"
+        ],
+        "shot.flair": [
+          "^Z",
+          "A"
+        ],
+        "shot.stunning": [
+          "^E",
+          "A:charge"
+        ],
+        "shot.timed": [
+          "A",
+          ">",
+          "A:timed"
+        ],
+        "shot.volley": [
+          "A",
+          "IN_FLIGHT"
+        ],
+        "shot.header": [
+          "A",
+          "AERIAL"
+        ],
+        "drib.sprint": [
+          "E:hold"
+        ],
+        "drib.close": [
+          "^Z",
+          "DIR"
+        ],
+        "drib.shield": [
+          "^Z",
+          "DIR_ANY"
+        ],
+        "drib.knock_on": [
+          "E:x2"
+        ],
+        "drib.stop": [
+          "Q",
+          "DIR_NONE"
+        ],
+        "drib.stop_face": [
+          "Q",
+          "DIR_NONE",
+          ">",
+          "FACE_GOAL"
+        ],
+        "drib.let_ball_run": [
+          "^Z",
+          "DIR_AWAY"
+        ],
+        "drib.super_cancel": [
+          "^Z",
+          "E"
+        ],
+        "drib.fake_shot": [
+          "A",
+          ">",
+          "S:within_0.18s"
+        ],
+        "drib.fake_pass": [
+          "S",
+          ">",
+          "A:within_0.18s"
+        ],
+        "drib.fake_shot_turn": [
+          "A",
+          ">",
+          "S",
+          ">",
+          "DIR_TURN90"
+        ],
+        "drib.fake_stop": [
+          "A",
+          ">",
+          "S",
+          ">",
+          "STOP"
+        ],
+        "drib.face_up": [
+          "^Q",
+          "DIR"
+        ],
+        "drib.ball_roll": [
+          "^C",
+          "DIR_LR"
+        ],
+        "drib.drag_back": [
+          "E",
+          "DIR_BACK"
+        ],
+        "drib.trap_feint": [
+          "E_IN_FLIGHT:hold"
+        ],
+        "drib.quick_stop": [
+          "DIR+E",
+          "RELEASED"
+        ],
+        "drib.flick_up": [
+          "C",
+          "STANDING"
+        ],
+        "drib.stepover": [
+          "^C",
+          "DIR_ARC90"
+        ],
+        "drib.body_feint": [
+          "^C",
+          "DIR_SIDE>BACK"
+        ],
+        "drib.zidane": [
+          "^C",
+          "DIR_270"
+        ],
+        "drib.heel_flick": [
+          "^C",
+          "DIR_FWD>BACK"
+        ],
+        "drib.rainbow": [
+          "^C",
+          "DIR_BACK>FWD>x2"
+        ],
+        "drib.la_croqueta": [
+          "^Q",
+          "^C",
+          "DIR_LR"
+        ],
+        "drib.elastico": [
+          "^C",
+          "DIR_ARC"
+        ],
+        "drib.rev_elastico": [
+          "^C",
+          "DIR_ARC_REV"
+        ],
+        "drib.sombrero": [
+          "^C",
+          "DIR_FWD>x2>BACK"
+        ],
+        "drib.tornado": [
+          "^Q",
+          "^C",
+          "DIR_FWD_LR"
+        ],
+        "drib.rabona_fake": [
+          "^Z",
+          ">",
+          "A",
+          ">",
+          "S",
+          ">",
+          "DIR_BACK"
+        ],
+        "def.pressure": [
+          "A"
+        ],
+        "def.standing_tackle": [
+          "A:x2"
+        ],
+        "def.slide": [
+          "D"
+        ],
+        "def.hard_slide": [
+          "^C",
+          "D"
+        ],
+        "def.contain": [
+          "^C",
+          "DIR"
+        ],
+        "def.sprint_jockey": [
+          "^C",
+          "E"
+        ],
+        "def.teammate_contain": [
+          "Q:hold"
+        ],
+        "def.clear": [
+          "A"
+        ],
+        "def.shoulder_charge": [
+          "A",
+          "NEAR"
+        ],
+        "def.gk_rush": [
+          "W:hold"
+        ],
+        "def.gk_rush_to_contain": [
+          "W:x2:hold"
+        ],
+        "def.change_player": [
+          "Q",
+          "NO_DIR"
+        ],
+        "def.manual_switch": [
+          "Q",
+          "DIR"
+        ],
+        "def.quick_get_up": [
+          "D:x2",
+          "AFTER_SLIDE"
+        ],
+        "set.shot": [
+          "A"
+        ],
+        "set.curl": [
+          "^C",
+          "A",
+          "DIR"
+        ],
+        "set.driven": [
+          "^Z",
+          "A"
+        ],
+        "set.paneka": [
+          "^Z",
+          "A"
+        ],
+        "set.penalty_shot": [
+          "A"
+        ],
+        "set.pass": [
+          "S"
+        ],
+        "set.second": [
+          "^Z",
+          "DPAD_MENU"
+        ],
+        "set.wall_jump": [
+          "A"
+        ],
+        "set.wall_move": [
+          "A",
+          ">",
+          "DIR_LR"
+        ],
+        "set.quick_restart": [
+          "S|A"
+        ],
+        "set.dp_routine": [
+          "^Q",
+          "A"
+        ],
+        "tactic.mentality_down": [
+          "DPAD_LEFT"
+        ],
+        "tactic.mentality_up": [
+          "DPAD_RIGHT"
+        ],
+        "tactic.team_press": [
+          "DPAD_UP>x2"
+        ],
+        "tactic.offside_trap": [
+          "DPAD_UP>DPAD_DOWN"
+        ],
+        "tactic.overlap": [
+          "DPAD_DOWN>x2"
+        ],
+        "tactic.switch_flanks": [
+          "DPAD_DOWN>DPAD_LEFT"
+        ],
+        "tactic.preset": [
+          "^Z",
+          "DPAD"
+        ]
+      },
+      "xbox": {
+        "pass.ground": [
+          "A"
+        ],
+        "pass.through": [
+          "Y"
+        ],
+        "pass.lofted": [
+          "X"
+        ],
+        "pass.low_cross": [
+          "X:x2"
+        ],
+        "pass.chipped_through": [
+          "^LB",
+          "Y"
+        ],
+        "pass.driven": [
+          "^RB",
+          "A"
+        ],
+        "pass.threaded": [
+          "^RB",
+          "Y"
+        ],
+        "pass.driven_cross": [
+          "^RB",
+          "X"
+        ],
+        "pass.flair": [
+          "^LB",
+          "A"
+        ],
+        "pass.one_two": [
+          "^LB",
+          ">",
+          "A",
+          ">",
+          "Y"
+        ],
+        "pass.manual": [
+          "^LT",
+          "A"
+        ],
+        "pass.stunning": [
+          "^RT",
+          "A:charge"
+        ],
+        "pass.stunning_cross": [
+          "^RT",
+          "X:charge"
+        ],
+        "shot.normal": [
+          "B"
+        ],
+        "shot.finesse": [
+          "^RB",
+          "B"
+        ],
+        "shot.chip": [
+          "^LB",
+          "B"
+        ],
+        "shot.low_driven": [
+          "B:x2"
+        ],
+        "shot.power": [
+          "^RB",
+          "^RB",
+          "B"
+        ],
+        "shot.flair": [
+          "^LT",
+          "B"
+        ],
+        "shot.stunning": [
+          "^RT",
+          "B:charge"
+        ],
+        "shot.timed": [
+          "B",
+          ">",
+          "B:timed"
+        ],
+        "shot.volley": [
+          "B",
+          "IN_FLIGHT"
+        ],
+        "shot.header": [
+          "B",
+          "AERIAL"
+        ],
+        "drib.sprint": [
+          "RT:hold"
+        ],
+        "drib.close": [
+          "^RT",
+          "LS"
+        ],
+        "drib.shield": [
+          "^LT",
+          "LS"
+        ],
+        "drib.knock_on": [
+          "^RB",
+          "RS_FWD"
+        ],
+        "drib.stop": [
+          "LB",
+          "LS_NONE"
+        ],
+        "drib.stop_face": [
+          "LB",
+          "LS_NONE",
+          ">",
+          "FACE_GOAL"
+        ],
+        "drib.let_ball_run": [
+          "^LT",
+          "LS_AWAY"
+        ],
+        "drib.super_cancel": [
+          "^LT",
+          "RT"
+        ],
+        "drib.fake_shot": [
+          "B",
+          ">",
+          "A:within_0.18s"
+        ],
+        "drib.fake_pass": [
+          "A",
+          ">",
+          "B:within_0.18s"
+        ],
+        "drib.fake_shot_turn": [
+          "B",
+          ">",
+          "A",
+          ">",
+          "LS_TURN90"
+        ],
+        "drib.fake_stop": [
+          "B",
+          ">",
+          "A",
+          ">",
+          "STOP"
+        ],
+        "drib.face_up": [
+          "^LB",
+          "LS"
+        ],
+        "drib.ball_roll": [
+          "RS_LR"
+        ],
+        "drib.drag_back": [
+          "RT",
+          "LS_BACK"
+        ],
+        "drib.trap_feint": [
+          "RT_IN_FLIGHT:hold"
+        ],
+        "drib.quick_stop": [
+          "LS+RT",
+          "RELEASED"
+        ],
+        "drib.flick_up": [
+          "R3"
+        ],
+        "drib.stepover": [
+          "RS_ARC90"
+        ],
+        "drib.body_feint": [
+          "RS_SIDE+LS_BACK"
+        ],
+        "drib.zidane": [
+          "RS_270"
+        ],
+        "drib.heel_flick": [
+          "RS_FWD>BACK"
+        ],
+        "drib.rainbow": [
+          "RS_BACK>FWD>x2"
+        ],
+        "drib.la_croqueta": [
+          "^LB",
+          "RS_LR"
+        ],
+        "drib.elastico": [
+          "RS_ARC"
+        ],
+        "drib.rev_elastico": [
+          "RS_ARC_REV"
+        ],
+        "drib.sombrero": [
+          "RS_FWD>x2>BACK"
+        ],
+        "drib.tornado": [
+          "^LB",
+          "RS_FWD_LR"
+        ],
+        "drib.rabona_fake": [
+          "^LT",
+          ">",
+          "B",
+          ">",
+          "A",
+          ">",
+          "LS_BACK"
+        ],
+        "def.pressure": [
+          "B"
+        ],
+        "def.standing_tackle": [
+          "B:x2"
+        ],
+        "def.slide": [
+          "X"
+        ],
+        "def.hard_slide": [
+          "^RB",
+          "X"
+        ],
+        "def.contain": [
+          "^RT",
+          "LS"
+        ],
+        "def.sprint_jockey": [
+          "^RB",
+          "RT"
+        ],
+        "def.teammate_contain": [
+          "LB:hold"
+        ],
+        "def.clear": [
+          "B"
+        ],
+        "def.shoulder_charge": [
+          "B",
+          "NEAR"
+        ],
+        "def.gk_rush": [
+          "Y:hold"
+        ],
+        "def.gk_rush_to_contain": [
+          "Y:x2:hold"
+        ],
+        "def.change_player": [
+          "^LB",
+          "NO_LS"
+        ],
+        "def.manual_switch": [
+          "RS"
+        ],
+        "def.quick_get_up": [
+          "X:x2",
+          "AFTER_SLIDE"
+        ],
+        "set.shot": [
+          "B"
+        ],
+        "set.curl": [
+          "^RB",
+          "B",
+          "LS"
+        ],
+        "set.driven": [
+          "^LT",
+          "B"
+        ],
+        "set.paneka": [
+          "^RB",
+          "B"
+        ],
+        "set.penalty_shot": [
+          "B"
+        ],
+        "set.pass": [
+          "A"
+        ],
+        "set.second": [
+          "^LT",
+          "DPAD_MENU"
+        ],
+        "set.wall_jump": [
+          "B"
+        ],
+        "set.wall_move": [
+          "B",
+          ">",
+          "LS_LR"
+        ],
+        "set.quick_restart": [
+          "A|B"
+        ],
+        "set.dp_routine": [
+          "^LB",
+          "B"
+        ],
+        "tactic.mentality_down": [
+          "DPAD_LEFT"
+        ],
+        "tactic.mentality_up": [
+          "DPAD_RIGHT"
+        ],
+        "tactic.team_press": [
+          "DPAD_UP>x2"
+        ],
+        "tactic.offside_trap": [
+          "DPAD_UP>DPAD_DOWN"
+        ],
+        "tactic.overlap": [
+          "DPAD_DOWN>x2"
+        ],
+        "tactic.switch_flanks": [
+          "DPAD_DOWN>DPAD_LEFT"
+        ],
+        "tactic.preset": [
+          "^LT",
+          "DPAD"
+        ]
+      },
+      "ps": {
+        "pass.ground": [
+          "✕"
+        ],
+        "pass.through": [
+          "△"
+        ],
+        "pass.lofted": [
+          "□"
+        ],
+        "pass.low_cross": [
+          "□:x2"
+        ],
+        "pass.chipped_through": [
+          "^L1",
+          "△"
+        ],
+        "pass.driven": [
+          "^R1",
+          "✕"
+        ],
+        "pass.threaded": [
+          "^R1",
+          "△"
+        ],
+        "pass.driven_cross": [
+          "^R1",
+          "□"
+        ],
+        "pass.flair": [
+          "^L1",
+          "✕"
+        ],
+        "pass.one_two": [
+          "^L1",
+          ">",
+          "✕",
+          ">",
+          "△"
+        ],
+        "pass.manual": [
+          "^L2",
+          "✕"
+        ],
+        "pass.stunning": [
+          "^R2",
+          "✕:charge"
+        ],
+        "pass.stunning_cross": [
+          "^R2",
+          "□:charge"
+        ],
+        "shot.normal": [
+          "○"
+        ],
+        "shot.finesse": [
+          "^R1",
+          "○"
+        ],
+        "shot.chip": [
+          "^L1",
+          "○"
+        ],
+        "shot.low_driven": [
+          "○:x2"
+        ],
+        "shot.power": [
+          "^R1",
+          "^R1",
+          "○"
+        ],
+        "shot.flair": [
+          "^L2",
+          "○"
+        ],
+        "shot.stunning": [
+          "^R2",
+          "○:charge"
+        ],
+        "shot.timed": [
+          "○",
+          ">",
+          "○:timed"
+        ],
+        "shot.volley": [
+          "○",
+          "IN_FLIGHT"
+        ],
+        "shot.header": [
+          "○",
+          "AERIAL"
+        ],
+        "drib.sprint": [
+          "R2:hold"
+        ],
+        "drib.close": [
+          "^R2",
+          "LS"
+        ],
+        "drib.shield": [
+          "^L2",
+          "LS"
+        ],
+        "drib.knock_on": [
+          "^R1",
+          "RS_FWD"
+        ],
+        "drib.stop": [
+          "L1",
+          "LS_NONE"
+        ],
+        "drib.stop_face": [
+          "L1",
+          "LS_NONE",
+          ">",
+          "FACE_GOAL"
+        ],
+        "drib.let_ball_run": [
+          "^L2",
+          "LS_AWAY"
+        ],
+        "drib.super_cancel": [
+          "^L2",
+          "R2"
+        ],
+        "drib.fake_shot": [
+          "○",
+          ">",
+          "✕:within_0.18s"
+        ],
+        "drib.fake_pass": [
+          "✕",
+          ">",
+          "○:within_0.18s"
+        ],
+        "drib.fake_shot_turn": [
+          "○",
+          ">",
+          "✕",
+          ">",
+          "LS_TURN90"
+        ],
+        "drib.fake_stop": [
+          "○",
+          ">",
+          "✕",
+          ">",
+          "STOP"
+        ],
+        "drib.face_up": [
+          "^L1",
+          "LS"
+        ],
+        "drib.ball_roll": [
+          "RS_LR"
+        ],
+        "drib.drag_back": [
+          "R2",
+          "LS_BACK"
+        ],
+        "drib.trap_feint": [
+          "R2_IN_FLIGH△:hold"
+        ],
+        "drib.quick_stop": [
+          "LS+R2",
+          "RELEASED"
+        ],
+        "drib.flick_up": [
+          "R3"
+        ],
+        "drib.stepover": [
+          "RS_ARC90"
+        ],
+        "drib.body_feint": [
+          "RS_SIDE+LS_BACK"
+        ],
+        "drib.zidane": [
+          "RS_270"
+        ],
+        "drib.heel_flick": [
+          "RS_FWD>BACK"
+        ],
+        "drib.rainbow": [
+          "RS_BACK>FWD>x2"
+        ],
+        "drib.la_croqueta": [
+          "^L1",
+          "RS_LR"
+        ],
+        "drib.elastico": [
+          "RS_ARC"
+        ],
+        "drib.rev_elastico": [
+          "RS_ARC_REV"
+        ],
+        "drib.sombrero": [
+          "RS_FWD>x2>BACK"
+        ],
+        "drib.tornado": [
+          "^L1",
+          "RS_FWD_LR"
+        ],
+        "drib.rabona_fake": [
+          "^L2",
+          ">",
+          "○",
+          ">",
+          "✕",
+          ">",
+          "LS_BACK"
+        ],
+        "def.pressure": [
+          "○"
+        ],
+        "def.standing_tackle": [
+          "○:x2"
+        ],
+        "def.slide": [
+          "□"
+        ],
+        "def.hard_slide": [
+          "^R1",
+          "□"
+        ],
+        "def.contain": [
+          "^R2",
+          "LS"
+        ],
+        "def.sprint_jockey": [
+          "^R1",
+          "R2"
+        ],
+        "def.teammate_contain": [
+          "L1:hold"
+        ],
+        "def.clear": [
+          "○"
+        ],
+        "def.shoulder_charge": [
+          "○",
+          "NEAR"
+        ],
+        "def.gk_rush": [
+          "△:hold"
+        ],
+        "def.gk_rush_to_contain": [
+          "△:x2:hold"
+        ],
+        "def.change_player": [
+          "^L1",
+          "NO_LS"
+        ],
+        "def.manual_switch": [
+          "RS"
+        ],
+        "def.quick_get_up": [
+          "□:x2",
+          "AFTER_SLIDE"
+        ],
+        "set.shot": [
+          "○"
+        ],
+        "set.curl": [
+          "^R1",
+          "○",
+          "LS"
+        ],
+        "set.driven": [
+          "^L2",
+          "○"
+        ],
+        "set.paneka": [
+          "^R1",
+          "○"
+        ],
+        "set.penalty_shot": [
+          "○"
+        ],
+        "set.pass": [
+          "✕"
+        ],
+        "set.second": [
+          "^L2",
+          "DPAD_MENU"
+        ],
+        "set.wall_jump": [
+          "○"
+        ],
+        "set.wall_move": [
+          "○",
+          ">",
+          "LS_LR"
+        ],
+        "set.quick_restart": [
+          "✕|○"
+        ],
+        "set.dp_routine": [
+          "^L1",
+          "○"
+        ],
+        "tactic.mentality_down": [
+          "DPAD_LEFT"
+        ],
+        "tactic.mentality_up": [
+          "DPAD_RIGHT"
+        ],
+        "tactic.team_press": [
+          "DPAD_UP>x2"
+        ],
+        "tactic.offside_trap": [
+          "DPAD_UP>DPAD_DOWN"
+        ],
+        "tactic.overlap": [
+          "DPAD_DOWN>x2"
+        ],
+        "tactic.switch_flanks": [
+          "DPAD_DOWN>DPAD_LEFT"
+        ],
+        "tactic.preset": [
+          "^L2",
+          "DPAD"
+        ]
+      }
+    }
+  },
+  "actions": {
+    "pass.ground": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          8.4,
+          20.8
+        ],
+        "angle": [
+          0,
+          8
+        ],
+        "charge_max": 0.25,
+        "v_arrive": 3.5
+      }
+    },
+    "pass.through": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          8.4,
+          21
+        ],
+        "angle": [
+          0,
+          6
+        ],
+        "charge_max": 0.25,
+        "v_arrive": 3.5,
+        "lead": [
+          3.5,
+          8.0
+        ]
+      }
+    },
+    "pass.lofted": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          12.5,
+          17
+        ],
+        "angle": [
+          25,
+          45
+        ],
+        "charge_max": 0.4,
+        "dmax": 65
+      }
+    },
+    "pass.low_cross": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          16,
+          24
+        ],
+        "angle": [
+          0,
+          5
+        ],
+        "charge_max": 0.2,
+        "double_tap_of": "pass.lofted"
+      }
+    },
+    "pass.chipped_through": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "speed": [
+          13,
+          19
+        ],
+        "angle": [
+          20,
+          40
+        ],
+        "charge_max": 0.4
+      }
+    },
+    "pass.driven": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "speed": [
+          22,
+          30
+        ],
+        "angle": [
+          0,
+          5
+        ],
+        "charge_max": 0.3,
+        "v_arrive": 8.5
+      }
+    },
+    "pass.threaded": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "speed": [
+          20,
+          28
+        ],
+        "angle": [
+          0,
+          5
+        ],
+        "charge_max": 0.3
+      }
+    },
+    "pass.driven_cross": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "speed": [
+          15,
+          21
+        ],
+        "angle": [
+          20,
+          35
+        ],
+        "charge_max": 0.3
+      }
+    },
+    "pass.flair": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "speed": [
+          13,
+          19
+        ],
+        "angle": [
+          0,
+          12
+        ],
+        "charge_max": 0.25
+      }
+    },
+    "pass.one_two": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          8.4,
+          18
+        ],
+        "angle": [
+          0,
+          8
+        ],
+        "window_s": 0.35,
+        "sequence": [
+          "pass.ground",
+          "pass.through"
+        ]
+      }
+    },
+    "pass.manual": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "base",
+      "params": {
+        "speed": [
+          12,
+          24
+        ],
+        "angle": null,
+        "charge_max": 0.3
+      }
+    },
+    "pass.stunning": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "speed_mult": 1.15,
+        "charge": [
+          0.3,
+          0.7
+        ]
+      }
+    },
+    "pass.stunning_cross": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "speed_mult": 1.15,
+        "charge": [
+          0.3,
+          0.7
+        ]
+      }
+    },
+    "shot.normal": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          10.4,
+          34
+        ],
+        "angle": [
+          0,
+          10
+        ],
+        "charge_max": 0.6
+      }
+    },
+    "shot.finesse": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "base",
+      "params": {
+        "speed": [
+          20,
+          28
+        ],
+        "angle": [
+          8,
+          15
+        ],
+        "curl": [
+          15,
+          35
+        ],
+        "charge": [
+          0.1,
+          0.6
+        ]
+      }
+    },
+    "shot.chip": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          15,
+          21
+        ],
+        "angle": [
+          20,
+          40
+        ],
+        "charge": [
+          0.1,
+          0.4
+        ]
+      }
+    },
+    "shot.low_driven": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "speed": [
+          26,
+          34
+        ],
+        "angle": [
+          0,
+          6
+        ],
+        "charge": [
+          0.15,
+          0.4
+        ],
+        "double_tap_of": "shot.normal"
+      }
+    },
+    "shot.power": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "speed": [
+          30,
+          36
+        ],
+        "angle": [
+          0,
+          8
+        ],
+        "charge": [
+          0.2,
+          0.6
+        ]
+      }
+    },
+    "shot.flair": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "speed": [
+          20,
+          28
+        ],
+        "angle": [
+          0,
+          12
+        ],
+        "charge": [
+          0.1,
+          0.5
+        ]
+      }
+    },
+    "shot.stunning": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "speed_mult": 1.15,
+        "charge": [
+          0.3,
+          0.7
+        ]
+      }
+    },
+    "shot.timed": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "accuracy_bonus": 1.05,
+        "angle": [
+          0,
+          5
+        ],
+        "charge": [
+          0.0,
+          0.6
+        ],
+        "double_tap_of": "shot.normal"
+      }
+    },
+    "shot.volley": {
+      "state": [
+        "in_flight"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          21,
+          31
+        ],
+        "angle": [
+          0,
+          10
+        ],
+        "charge": [
+          0.0,
+          0.4
+        ]
+      }
+    },
+    "shot.header": {
+      "state": [
+        "in_flight"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          16,
+          24
+        ],
+        "angle": [
+          0,
+          15
+        ],
+        "charge": [
+          0.0,
+          0.3
+        ]
+      }
+    },
+    "drib.sprint": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed_mult": 1.4,
+        "hold": true
+      }
+    },
+    "drib.close": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "base",
+      "params": {
+        "speed_mult": 0.7,
+        "hold": true
+      }
+    },
+    "drib.knock_on": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": [
+          8.5,
+          11.5
+        ]
+      }
+    },
+    "drib.stop": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": 0
+      }
+    },
+    "drib.stop_face": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": 0
+      }
+    },
+    "drib.trap_feint": {
+      "state": [
+        "in_flight"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "hold": true
+      }
+    },
+    "drib.flick_up": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": 4.5
+      }
+    },
+    "drib.ball_roll": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": 3.0
+      }
+    },
+    "drib.shield": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "base",
+      "params": {
+        "speed_mult": 0.5,
+        "hold": true
+      }
+    },
+    "drib.face_up": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "base",
+      "params": {
+        "speed_mult": 0.6
+      }
+    },
+    "drib.quick_stop": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "speed": 0
+      }
+    },
+    "drib.super_cancel": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "instant": true
+      }
+    },
+    "drib.fake_shot": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "window_s": 0.18
+      }
+    },
+    "drib.fake_pass": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "window_s": 0.18
+      }
+    },
+    "drib.fake_shot_turn": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "window_s": 0.18
+      }
+    },
+    "drib.fake_stop": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "window_s": 0.18
+      }
+    },
+    "drib.let_ball_run": {
+      "state": [
+        "in_flight"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "hold": true
+      }
+    },
+    "drib.drag_back": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": 4.0
+      }
+    },
+    "drib.stepover": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": 2.5
+      }
+    },
+    "drib.body_feint": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": 2.5
+      }
+    },
+    "drib.zidane": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": 2.0
+      }
+    },
+    "drib.heel_flick": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": 2.5
+      }
+    },
+    "drib.rainbow": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": 3.0
+      }
+    },
+    "drib.la_croqueta": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": 3.0
+      }
+    },
+    "drib.elastico": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": 3.0
+      }
+    },
+    "drib.rev_elastico": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": 3.0
+      }
+    },
+    "drib.sombrero": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": 3.0
+      }
+    },
+    "drib.tornado": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed": 3.0
+      }
+    },
+    "drib.rabona_fake": {
+      "state": [
+        "held"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "window_s": 0.18
+      }
+    },
+    "def.pressure": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          18,
+          26
+        ],
+        "angle": null,
+        "charge": [
+          0.0,
+          0.3
+        ]
+      }
+    },
+    "def.standing_tackle": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          16,
+          24
+        ],
+        "angle": null,
+        "charge": [
+          0.0,
+          0.2
+        ],
+        "double_tap_of": "def.pressure"
+      }
+    },
+    "def.slide": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": true,
+      "source": "base",
+      "params": {
+        "v0_extra": 1.8,
+        "v_max": 8.8,
+        "decel": 4.2,
+        "duration_s": 0.9,
+        "recovery_s": 0.9
+      }
+    },
+    "def.hard_slide": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "v0_extra": 2.4,
+        "v_max": 9.4,
+        "decel": 4.2,
+        "duration_s": 0.9,
+        "recovery_s": 1.1,
+        "foul_bonus": true
+      }
+    },
+    "def.contain": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": true,
+      "source": "base",
+      "params": {
+        "speed_mult": 0.8,
+        "hold": true
+      }
+    },
+    "def.sprint_jockey": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": true,
+      "source": "fifa",
+      "params": {
+        "speed_mult": 1.2,
+        "hold": true
+      }
+    },
+    "def.teammate_contain": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "hold": true
+      }
+    },
+    "def.clear": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          22,
+          30
+        ],
+        "angle": null,
+        "zone": "own_half"
+      }
+    },
+    "def.shoulder_charge": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {
+        "force": 350
+      }
+    },
+    "def.gk_rush": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          6,
+          7
+        ],
+        "hold": true,
+        "role": "GK"
+      }
+    },
+    "def.gk_rush_to_contain": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          6,
+          7
+        ],
+        "hold": true,
+        "role": "GK"
+      }
+    },
+    "def.change_player": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {}
+    },
+    "def.manual_switch": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": true,
+      "source": "base",
+      "params": {}
+    },
+    "def.quick_get_up": {
+      "state": [
+        "loose"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "double_tap_of": "def.slide"
+      }
+    },
+    "set.shot": {
+      "state": [
+        "dead"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          23,
+          33
+        ],
+        "angle": null,
+        "charge": [
+          0.0,
+          0.8
+        ]
+      },
+      "substate": "setpiece"
+    },
+    "set.curl": {
+      "state": [
+        "dead"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "base",
+      "params": {
+        "speed": [
+          20,
+          28
+        ],
+        "angle": null,
+        "curl": [
+          15,
+          35
+        ],
+        "charge": [
+          0.1,
+          0.7
+        ]
+      },
+      "substate": "setpiece"
+    },
+    "set.driven": {
+      "state": [
+        "dead"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          28,
+          36
+        ],
+        "angle": null,
+        "charge": [
+          0.2,
+          0.6
+        ]
+      },
+      "substate": "setpiece"
+    },
+    "set.paneka": {
+      "state": [
+        "dead"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          13,
+          19
+        ],
+        "angle": [
+          15,
+          30
+        ],
+        "charge": [
+          0.1,
+          0.3
+        ]
+      },
+      "substate": "penalty"
+    },
+    "set.penalty_shot": {
+      "state": [
+        "dead"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": true,
+      "source": "base",
+      "params": {
+        "speed": [
+          22,
+          30
+        ],
+        "angle": null,
+        "charge": [
+          0.0,
+          0.7
+        ]
+      },
+      "substate": "penalty"
+    },
+    "set.pass": {
+      "state": [
+        "dead"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "speed": [
+          8.4,
+          18
+        ],
+        "angle": null,
+        "charge": [
+          0.0,
+          0.3
+        ]
+      },
+      "substate": "setpiece"
+    },
+    "set.second": {
+      "state": [
+        "dead"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {},
+      "substate": "setpiece"
+    },
+    "set.wall_jump": {
+      "state": [
+        "dead"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {},
+      "substate": "setpiece.wall"
+    },
+    "set.wall_move": {
+      "state": [
+        "dead"
+      ],
+      "context": [
+        "without_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {},
+      "substate": "setpiece.wall"
+    },
+    "set.dp_routine": {
+      "state": [
+        "dead"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "fifa",
+      "params": {},
+      "substate": "setpiece"
+    },
+    "set.quick_restart": {
+      "state": [
+        "dead"
+      ],
+      "context": [
+        "with_ball"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {
+        "instant": true
+      },
+      "substate": "setpiece"
+    },
+    "tactic.mentality_down": {
+      "state": [
+        "any"
+      ],
+      "context": [
+        "any"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {}
+    },
+    "tactic.mentality_up": {
+      "state": [
+        "any"
+      ],
+      "context": [
+        "any"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {}
+    },
+    "tactic.team_press": {
+      "state": [
+        "any"
+      ],
+      "context": [
+        "any"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {}
+    },
+    "tactic.offside_trap": {
+      "state": [
+        "any"
+      ],
+      "context": [
+        "any"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {}
+    },
+    "tactic.overlap": {
+      "state": [
+        "any"
+      ],
+      "context": [
+        "any"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {}
+    },
+    "tactic.switch_flanks": {
+      "state": [
+        "any"
+      ],
+      "context": [
+        "any"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {}
+    },
+    "tactic.preset": {
+      "state": [
+        "any"
+      ],
+      "context": [
+        "any"
+      ],
+      "directional": false,
+      "source": "base",
+      "params": {}
+    },
+    "mod.curl": {
+      "state": [
+        "any"
+      ],
+      "context": [
+        "any"
+      ],
+      "directional": false,
+      "source": "base",
+      "is_modifier": true,
+      "modifier": "curl",
+      "params": {}
+    },
+    "mod.special": {
+      "state": [
+        "any"
+      ],
+      "context": [
+        "any"
+      ],
+      "directional": false,
+      "source": "base",
+      "is_modifier": true,
+      "modifier": "special",
+      "params": {}
+    },
+    "mod.chip_switch": {
+      "state": [
+        "any"
+      ],
+      "context": [
+        "any"
+      ],
+      "directional": false,
+      "source": "base",
+      "is_modifier": true,
+      "modifier": "chip_switch",
+      "params": {}
+    },
+    "mod.manual": {
+      "state": [
+        "any"
+      ],
+      "context": [
+        "any"
+      ],
+      "directional": false,
+      "source": "base",
+      "is_modifier": true,
+      "modifier": "manual",
+      "params": {}
+    }
+  },
+  "aliases": {
+    "def.call_pressure": "def.teammate_contain"
+  },
+  "notes": [
+    "Порядок модификаторов не важен (C+S == S+C).",
+    "Совпадение комбинаций между with_ball и without_ball намеренное: W=пас на ход / выход вратаря; A=навес / подкат (Std); D=навес / подкат (Alt); удар=удар / отбор-вынос.",
+    "S в without_ball = прессинг/отбор (def.pressure); при долете мяча (in_flight) S = приём/пас в одно касание (pass.ground). Вынос = кнопка удара (def.clear).",
+    "set.* — отдельное подсостояние setpiece/penalty: кнопки переопределены (см. token_format.substate_override).",
+    "pass.manual = ^manual + PASS (Std: Z+S; Alt: Z+S) — не конфликтует с pass.driven (^curl+PASS) и pass.flair (^chip+PASS).",
+    "pass.flair = ^chip + PASS (Q+S).",
+    "set.paneka = ^special + SHOOT (в penalty); set.dp_routine = ^chip + SHOOT (опция).",
+    "Приоритет при равенстве комбинации: penalty > setpiece > with_ball/without_ball (контекст-специфичные действия переопределяют общие).",
+    "Подкат = кнопка навеса текущего профиля (Std A/B/○, Alt D/X/□).",
+    "Внутри with_ball допустимые дубли-апгрейды (проверяются правилом 'base': base→x2): pass.lofted→pass.low_cross, shot.normal→shot.low_driven, def.pressure→def.standing_tackle, def.slide→def.quick_get_up (AFTER_SLIDE), def.gk_rush→def.gk_rush_to_contain.",
+    "shot.volley / shot.header / drib.trap_feint / drib.let_ball_run имеют context=in_flight (подсостояние with_ball, мяч в полёте).",
+    "D-pad тактики: 'tactic.*' context=any; на клавиатуре D-pad = стрелки в режиме тактик (вне движения).",
+    "Клавиатура: нет LS/RS — оси DIR (стрелки); финты RS = ^C + DIR_*; drib.close = ^Z + DIR (конфликт C снят).",
+    "Поля: dmax MVP 26/34 м (ground/lofted под 60×40), gk.reach_max 2.45, cross_claim_height 2.15 — под поле 60×40 и ворота 5×2 (11v11 — опция).",
+    "Контекст вычисляется на команду: teamContext[teamId]; with_ball сохраняется за атакующей командой на всём полёте in_flight.pass/shot до касания соперником или loose.",
+    "Aim Assist и Elevation Solver (player.json.shot_assist): конус 40°, targetZ ±(half_width−0.25)=±2.25 м; targetY от 0.15 до 1.80 м при charge≤0.85, перелёт при charge>0.85.",
+    "ИИ 3v3 (match.json.ai): сложность easy/normal/hard = decision_ticks 24/12/5, error_mult 1.6/1.0/0.65; separation_radius 1.8 м, separation_speed 2.5 м/с; setpiece_safe_radius 3.0 м."
+  ]
+}

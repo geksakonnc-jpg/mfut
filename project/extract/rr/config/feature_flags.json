@@ -1,0 +1,43 @@
+{
+  "version": "0.1",
+  "note": "Спящие хуки монетизации/мутаций/v2: все false в MVP. Ядро не читает косметику.",
+  "feature_flags": {
+    "enable_mutations": false,
+    "enable_lunar_events": false,
+    "enable_sumo_mode": false,
+    "enable_monetization": false,
+    "enable_cosmetics": false
+  },
+  "mutation_slots": [
+    "head",
+    "arms",
+    "legs",
+    "torso",
+    "aura"
+  ],
+  "mutation_level_range": [
+    1,
+    3
+  ],
+  "cosmetics_defaults": {
+    "skinId": "default",
+    "bootsId": "default",
+    "auraId": null,
+    "celebrationId": "default"
+  },
+  "ball_skin_default": "default",
+  "ball_physics_presets": {
+    "standard": "physics.json.ball",
+    "era": null,
+    "heavy": null,
+    "light": null
+  },
+  "lunar_scroll_rule": {
+    "max_activations_per_match": 1,
+    "forbidden_last_s": 30.0
+  },
+  "rule_set_hooks": {
+    "rule_set": "RuleSet",
+    "fair_pvp": true
+  }
+}

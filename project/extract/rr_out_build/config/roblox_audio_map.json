@@ -1,0 +1,300 @@
+{
+  "version": "1.0",
+  "schema": "mutangol.roblox_audio_map/1",
+  "note": "Roblox-specific stock rbxassetid map for H10.5a. Does not replace or modify config/audio_map.json. All 'found' entries were verified on 2026-12-20 via the public Roblox Toolbox items/details API: asset type Audio (typeId=3), free/purchasable, visibilityStatus=0, isAssetHashApproved=true. Prefer Roblox-created UI assets and verified ProSoundEffects sports/whistle/metal/crowd stock. 'placeholder' entries (rbxassetid://0) are quiet fallbacks; custom audio is a separate ticket after Gate 2.",
+  "sounds": {
+    "whistle_start": {
+      "rbxassetid": "rbxassetid://9119354746",
+      "status": "found",
+      "asset_name": "Soccer Whistle Acme Thunderer Exterior 3 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119354746",
+      "note": "Starting the Game, short/medium blows. 1.6s."
+    },
+    "whistle_goal": {
+      "rbxassetid": "rbxassetid://9125965983",
+      "status": "found",
+      "asset_name": "Soccer Whistle Acme Thunderer Exterior Goal (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9125965983",
+      "note": "Goal, long bursts, pitch descending. 4s."
+    },
+    "whistle_out": {
+      "rbxassetid": "rbxassetid://9125967293",
+      "status": "found",
+      "asset_name": "Soccer Whistle Acme Thunderer Exterior Offside (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9125967293",
+      "note": "Offside/out, medium bursts, distant echo. Closest verified stock match for out-of-bounds."
+    },
+    "whistle_foul": {
+      "rbxassetid": "rbxassetid://9119361375",
+      "status": "found",
+      "asset_name": "Soccer Whistle Acme Thunderer Exterior 8 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119361375",
+      "note": "Stop play for foul, short and long bursts. 4s."
+    },
+    "whistle_halftime": {
+      "rbxassetid": "rbxassetid://9120680804",
+      "status": "found",
+      "asset_name": "Whistle Long And Short Blows 2 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9120680804",
+      "note": "Long/short double pulse cue. Generic referee-style stock (not soccer-specific) used for halftime."
+    },
+    "whistle_fulltime": {
+      "rbxassetid": "rbxassetid://9119354302",
+      "status": "found",
+      "asset_name": "Soccer Whistle Acme Thunderer Exterior 12 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119354302",
+      "note": "End of game, long bursts, pitch descending. 3.8s."
+    },
+    "whistle_penalty": {
+      "rbxassetid": "rbxassetid://9119354829",
+      "status": "found",
+      "asset_name": "Soccer Whistle Acme Thunderer Exterior 5 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119354829",
+      "note": "Short/medium exterior blast. No penalty-specific stock asset found; approximate cue, adjust playback speed/volume later."
+    },
+    "referee_whistle": {
+      "rbxassetid": "rbxassetid://9118113825",
+      "status": "found",
+      "asset_name": "Referee Whistle 2 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9118113825",
+      "note": "Single exterior blast, 1.9s. Alias for audio_map.json sound name 'referee_whistle'."
+    },
+    "ball_kick": {
+      "rbxassetid": "rbxassetid://9119327493",
+      "status": "found",
+      "asset_name": "Soccer Ball Kicks On Surfaces 9 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119327493",
+      "note": "Soccer ball kicks on surfaces, multiple variations. 1s."
+    },
+    "kick": {
+      "rbxassetid": "rbxassetid://9119327493",
+      "status": "found",
+      "asset_name": "Soccer Ball Kicks On Surfaces 9 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119327493",
+      "note": "Alias for audio_map.json sound name 'kick' (same asset as ball_kick)."
+    },
+    "bounce_grass": {
+      "rbxassetid": "rbxassetid://9119319631",
+      "status": "found",
+      "asset_name": "Soccer Ball Bounces Hits On Grass 1 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119319631",
+      "note": "Soccer ball bounce/hit on grass. 1.9s."
+    },
+    "bounce_concrete": {
+      "rbxassetid": "rbxassetid://9119320574",
+      "status": "found",
+      "asset_name": "Soccer Ball Drop Bounce Concrete Hits 6 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119320574",
+      "note": "Soccer ball drop/bounce on concrete. 2s (trim to first hit on playback if needed)."
+    },
+    "bounce_wood": {
+      "rbxassetid": "rbxassetid://9126235815",
+      "status": "found",
+      "asset_name": "Wood Beam Impact Resonant Clunks Some Bounce (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9126235815",
+      "note": "Wood impact with resonant bounce. 1s."
+    },
+    "bounce_sand": {
+      "rbxassetid": "rbxassetid://9118767941",
+      "status": "found",
+      "asset_name": "Sand Impacts 3 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9118767941",
+      "note": "Loose sharp sand hits. 1.4s. Approximate sand_deep bounce."
+    },
+    "bounce_dirt": {
+      "rbxassetid": "rbxassetid://9114087861",
+      "status": "found",
+      "asset_name": "Dirt Impacts 3 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9114087861",
+      "note": "Dirt impacts/debris. 2.4s. Extra surface coverage for surfaces.json dirt."
+    },
+    "bounce_net": {
+      "rbxassetid": "rbxassetid://9119351152",
+      "status": "found",
+      "asset_name": "Soccer Into Net 10 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119351152",
+      "note": "Soft cloth/net impacts; reuse of goal_net asset for net surface contact."
+    },
+    "bounce_post": {
+      "rbxassetid": "rbxassetid://9119072660",
+      "status": "found",
+      "asset_name": "Shield Clang As Hit Metal Sword Hubcap 1 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119072660",
+      "note": "Metallic clang; reuse of post_hit asset for post surface bounce."
+    },
+    "goal_net": {
+      "rbxassetid": "rbxassetid://9119351152",
+      "status": "found",
+      "asset_name": "Soccer Into Net 10 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119351152",
+      "note": "Ball yanked into net, muted cloth impacts. 0.7s."
+    },
+    "crowd_roar": {
+      "rbxassetid": "rbxassetid://9112766176",
+      "status": "found",
+      "asset_name": "Crowd Cheer And Applause 1 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9112766176",
+      "note": "Constant crowd cheer/applause, loopable bed (41.5s). Goal reaction."
+    },
+    "crowd_loop": {
+      "rbxassetid": "rbxassetid://9119562311",
+      "status": "found",
+      "asset_name": "Stadium Crowd 2 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119562311",
+      "note": "Stadium crowd idle with heavy walla (51s). Use with Sound.Looped=true on audioBuses.ambience."
+    },
+    "ambience_stadium": {
+      "rbxassetid": "rbxassetid://9119562311",
+      "status": "found",
+      "asset_name": "Stadium Crowd 2 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119562311",
+      "note": "Alias of crowd_loop for explicit stadium atmosphere loop (Sound.Looped=true)."
+    },
+    "crowd_cheer": {
+      "rbxassetid": "rbxassetid://9112766203",
+      "status": "found",
+      "asset_name": "Crowd Cheer And Applause 2 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9112766203",
+      "note": "Longer crowd cheer/applause loop (79.6s), alternative to crowd_roar."
+    },
+    "crowd_murmur": {
+      "rbxassetid": "rbxassetid://9114012248",
+      "status": "found",
+      "asset_name": "Crowd Murmur 1 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9114012248",
+      "note": "Quiet interior crowd walla/murmur (36s). audio_map.json reaction near_goal."
+    },
+    "crowd_anticipation": {
+      "rbxassetid": "rbxassetid://9119562307",
+      "status": "found",
+      "asset_name": "Stadium Crowd 1 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119562307",
+      "note": "Stadium idle/cheering bed (41s). Approximate stock match for shot anticipation."
+    },
+    "crowd_boo": {
+      "rbxassetid": "rbxassetid://173271586",
+      "status": "found",
+      "asset_name": "Crowd-Boo-Small",
+      "creator": "Lucas1270z",
+      "source": "https://create.roblox.com/store/asset/173271586",
+      "note": "Short crowd boo (2s). Community stock asset, free/public/approved; no ProSoundEffects boo found in this pass."
+    },
+    "crowd_tension": {
+      "rbxassetid": "rbxassetid://9112877416",
+      "status": "found",
+      "asset_name": "Stadium Crowd 1 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9112877416",
+      "note": "Stadium crowd ambience bed with cheering/booing (44s). Approximate stock match for penalty tension."
+    },
+    "post_hit": {
+      "rbxassetid": "rbxassetid://9119072660",
+      "status": "found",
+      "asset_name": "Shield Clang As Hit Metal Sword Hubcap 1 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119072660",
+      "note": "Metallic clang, 0.8s. Used for goalpost hit."
+    },
+    "post_ding": {
+      "rbxassetid": "rbxassetid://9119072660",
+      "status": "found",
+      "asset_name": "Shield Clang As Hit Metal Sword Hubcap 1 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119072660",
+      "note": "Alias for audio_map.json sound name 'post_ding' (same asset as post_hit)."
+    },
+    "metal_hit": {
+      "rbxassetid": "rbxassetid://9116673678",
+      "status": "found",
+      "asset_name": "Metal Impact Heavy Clunking Hits Scraping 1 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9116673678",
+      "note": "Heavy metal impact/clunk (1.9s). General metal surface/impact."
+    },
+    "gk_save": {
+      "rbxassetid": "rbxassetid://9119335237",
+      "status": "found",
+      "asset_name": "Soccer Goalie Deflection 101 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119335237",
+      "note": "Goalie deflection, sharp smacks and muted bounces (2s)."
+    },
+    "tackle_hit": {
+      "rbxassetid": "rbxassetid://9119331874",
+      "status": "found",
+      "asset_name": "Soccer Ball Tackle 7 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9119331874",
+      "note": "Soccer tackle kick/deflect, deep thump (1.1s)."
+    },
+    "body_thud": {
+      "rbxassetid": "rbxassetid://9113518281",
+      "status": "found",
+      "asset_name": "Body Hits Thuds 1 (SFX)",
+      "creator": "ProSoundEffects",
+      "source": "https://create.roblox.com/store/asset/9113518281",
+      "note": "Body hit thud (1.6s). Alias for audio_map.json sound name 'body_thud'."
+    },
+    "ui_click": {
+      "rbxassetid": "rbxassetid://15675059323",
+      "status": "found",
+      "asset_name": "Roblox_UI_Bright_Click",
+      "creator": "Roblox",
+      "source": "https://create.roblox.com/store/asset/15675059323",
+      "note": "Official Roblox UI click."
+    },
+    "ui_confirm": {
+      "rbxassetid": "rbxassetid://10128760939",
+      "status": "found",
+      "asset_name": "RBLX UI Select 01 (SFX)",
+      "creator": "Roblox",
+      "source": "https://create.roblox.com/store/asset/10128760939",
+      "note": "Official Roblox UI select/confirm. No dedicated 'Confirm' asset found in official RBLX UI set; also verified 10066947742 RBLX UI Purchase as alternative."
+    },
+    "ui_back": {
+      "rbxassetid": "rbxassetid://10066914500",
+      "status": "found",
+      "asset_name": "RBLX UI Back (SFX)",
+      "creator": "Roblox",
+      "source": "https://create.roblox.com/store/asset/10066914500",
+      "note": "Official Roblox UI back."
+    },
+    "ui_hover": {
+      "rbxassetid": "rbxassetid://10066931761",
+      "status": "found",
+      "asset_name": "RBLX UI Hover 01 (SFX)",
+      "creator": "Roblox",
+      "source": "https://create.roblox.com/store/asset/10066931761",
+      "note": "Official Roblox UI hover (extra, optional)."
+    },
+    "ui_error": {
+      "rbxassetid": "rbxassetid://0",
+      "status": "placeholder",
+      "note": "No verified dedicated Roblox error UI asset selected in this pass. Quiet fallback; custom sound — separate ticket after Gate 2."
+    }
+  }
+}

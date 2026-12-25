@@ -1,0 +1,73 @@
+{
+  "version": "0.1",
+  "source": "mutangol_mvp_controls_plan.md §3.8, §8.5г; config/*.json",
+  "language": "TypeScript strict",
+  "rng": {
+    "algorithm": "pcg32_u32",
+    "alt": [
+      "mulberry32",
+      "xoroshiro128"
+    ],
+    "golden": "tests/golden/rng_pcg32.json"
+  },
+  "forbidden_in_core": [
+    "BigInt",
+    "Set/Map со сложными ключами",
+    "RegExp",
+    "Date.now()",
+    "Math.random()",
+    "целые > 2^53"
+  ],
+  "units": {
+    "time": "tick u32, 60 Hz",
+    "length": "m",
+    "mass": "kg",
+    "axes": "X — длина, Y — вверх, Z — ширина"
+  },
+  "integration": {
+    "order": "symplectic_euler_kick_first",
+    "substeps": 2
+  },
+  "ball": {
+    "R": 0.11,
+    "mass": 0.43,
+    "I": "(2/3)mR^2"
+  },
+  "golden": {
+    "kick_28_10deg": {
+      "R": 27.334,
+      "H": 1.205,
+      "T": 0.991,
+      "tick": 59,
+      "tol": {
+        "R": 0.05,
+        "H": 0.01,
+        "T_ticks": 1
+      }
+    },
+    "cor_5_0.55": {
+      "v1": 2.75,
+      "H2": 0.385,
+      "T2": 0.561
+    },
+    "magnus_sign": "v=(+1,0,0), omega=(0,+1,0) -> a по -Z",
+    "slide_to_roll": "v -> 3/5*v0"
+  },
+  "cfg_hash": "sha256(prev + canonical_json), manifest.json",
+  "modules_core": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09"
+  ],
+  "platform_limits": {
+    "no_bigint": true,
+    "no_engine_physics": true,
+    "server_authoritative": true
+  }
+}

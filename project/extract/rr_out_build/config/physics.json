@@ -1,0 +1,151 @@
+{
+  "units": {
+    "length": "m",
+    "time": "s",
+    "mass": "kg",
+    "angle": "deg"
+  },
+  "axes": "Y-up; поле в плоскости XZ, длина по X",
+  "fixed_dt": 0.016666666666666666,
+  "ball_substeps": 2,
+  "ball_substeps_fast": 3,
+  "ball_substeps_fast_speed": 20.0,
+  "sleep_speed": 0.15,
+  "sleep_ticks": 30,
+  "bounce_threshold": 0.5,
+  "max_frame_dt": 0.25,
+  "buffer_ticks": 9,
+  "ball": {
+    "R": 0.11,
+    "m": 0.43,
+    "I": 0.0035,
+    "A": 0.03801,
+    "rho": 1.2,
+    "g": 9.81,
+    "k_aero": 0.053,
+    "k_omega": 0.15,
+    "max_speed": 36.0
+  },
+  "ball_presets": {
+    "standard": {
+      "e5_mult": 1.0,
+      "R": 0.11
+    },
+    "futsal_low_bounce": {
+      "e5_mult": 0.7,
+      "R": 0.1,
+      "note": "мяч №4 зала: меньше отскок (e5×0.70 ≈ 0.48), стелется по паркету"
+    },
+    "beach_light": {
+      "e5_mult": 0.85,
+      "R": 0.11,
+      "note": "пляжный №5 лёгкий (BSWW:400–440 г,0.375–0.8 бар) [ДОПУЩЕНИЕ: e5 по давлению]"
+    },
+    "micro_58": {
+      "e5_mult": 0.5,
+      "R": 0.093,
+      "note": "UEFS/AMF микро58–60 см, отскок ≤50 см с2 м → e5≈0.5 [ДОПУЩЕНИЕ]"
+    },
+    "heavy": {
+      "e5_mult": 0.8,
+      "R": 0.11,
+      "note": "тяжёлый аркадный (feature_flags slot) [ДОПУЩЕНИЕ: канона нет]"
+    },
+    "light": {
+      "e5_mult": 1.15,
+      "R": 0.11,
+      "note": "лёгкий аркадный (feature_flags slot) [ДОПУЩЕНИЕ: канона нет]"
+    }
+  },
+  "aero": {
+    "Cd_table": [
+      [
+        0,
+        0.47
+      ],
+      [
+        8,
+        0.47
+      ],
+      [
+        10,
+        0.46
+      ],
+      [
+        12,
+        0.42
+      ],
+      [
+        14,
+        0.33
+      ],
+      [
+        16,
+        0.26
+      ],
+      [
+        18,
+        0.22
+      ],
+      [
+        20,
+        0.2
+      ],
+      [
+        24,
+        0.185
+      ],
+      [
+        28,
+        0.18
+      ],
+      [
+        32,
+        0.18
+      ],
+      [
+        36,
+        0.19
+      ]
+    ],
+    "Cd_vc": 15.0,
+    "Cd_vs": 1.5,
+    "Cd_spin_b": 0.5,
+    "Cl_max": 0.42,
+    "Cl_c": 1.15,
+    "Cl_p": 0.83,
+    "knuckle": {
+      "v_min": 26.0,
+      "omega_max": 2.5,
+      "force_N": 2.5,
+      "freq_hz": 2.0,
+      "enabled": true
+    }
+  },
+  "integrator": {
+    "method": "symplectic_euler",
+    "order": "kick-first: v += a*dt; pos += v*dt",
+    "sweep_ratio": 0.5,
+    "magnus_formula": "a_L = k_aero * Cl * |v|^2 * (normalize(omega) x normalize(v)); 0 if |omega|<=1e-4",
+    "anti_tunnel": "contact_with_player_or_gk interrupts ball substeps immediately",
+    "coordinate_system": "right-handed Y-up: X=length, Y=up, Z=width"
+  },
+  "golden": {
+    "shot_28ms_10deg": {
+      "v0": 28.0,
+      "angle_deg": 10.0,
+      "R": 27.334,
+      "H": 1.205,
+      "T": 0.991,
+      "tick": 59
+    },
+    "free_fall": {
+      "g": 9.81
+    }
+  },
+  "contact": {
+    "aabb_margin": 0.05,
+    "solver_iterations": 2,
+    "depth_order": "depth_desc,id_asc"
+  }
+}

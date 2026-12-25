@@ -1,0 +1,7194 @@
+{
+  "runs": [
+    {
+      "seed": 200000,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22791,
+      "goals": [
+        10,
+        15
+      ],
+      "shots": [
+        64,
+        44
+      ],
+      "passes": [
+        40,
+        49
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        23,
+        24
+      ],
+      "possessionPct": 52.571296794526866,
+      "stuckIncidents": 0,
+      "gkGoals": 5,
+      "ownGoals": 11,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.35,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200001,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22515,
+      "goals": [
+        10,
+        6
+      ],
+      "shots": [
+        36,
+        56
+      ],
+      "passes": [
+        40,
+        28
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        29,
+        25
+      ],
+      "possessionPct": 42.90139942313856,
+      "stuckIncidents": 1,
+      "gkGoals": 3,
+      "ownGoals": 10,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.283333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200002,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23059,
+      "goals": [
+        13,
+        16
+      ],
+      "shots": [
+        73,
+        61
+      ],
+      "passes": [
+        64,
+        39
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        27
+      ],
+      "possessionPct": 58.54046680812367,
+      "stuckIncidents": 0,
+      "gkGoals": 5,
+      "ownGoals": 11,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.283333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200003,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22807,
+      "goals": [
+        19,
+        9
+      ],
+      "shots": [
+        44,
+        60
+      ],
+      "passes": [
+        61,
+        27
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        19,
+        21
+      ],
+      "possessionPct": 49.3509303331891,
+      "stuckIncidents": 0,
+      "gkGoals": 4,
+      "ownGoals": 16,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.283333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200004,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22957,
+      "goals": [
+        17,
+        10
+      ],
+      "shots": [
+        44,
+        66
+      ],
+      "passes": [
+        53,
+        32
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        23
+      ],
+      "possessionPct": 38.05445090241664,
+      "stuckIncidents": 0,
+      "gkGoals": 3,
+      "ownGoals": 14,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.283333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200005,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22959,
+      "goals": [
+        21,
+        9
+      ],
+      "shots": [
+        40,
+        56
+      ],
+      "passes": [
+        53,
+        38
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        26,
+        27
+      ],
+      "possessionPct": 44.082200247218786,
+      "stuckIncidents": 0,
+      "gkGoals": 4,
+      "ownGoals": 15,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.283333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200006,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23297,
+      "goals": [
+        21,
+        17
+      ],
+      "shots": [
+        65,
+        74
+      ],
+      "passes": [
+        62,
+        48
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        24,
+        24
+      ],
+      "possessionPct": 48.20733181146771,
+      "stuckIncidents": 0,
+      "gkGoals": 9,
+      "ownGoals": 15,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 20.183333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200007,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23303,
+      "goals": [
+        24,
+        12
+      ],
+      "shots": [
+        49,
+        90
+      ],
+      "passes": [
+        59,
+        26
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        26,
+        26
+      ],
+      "possessionPct": 39.28146228727502,
+      "stuckIncidents": 1,
+      "gkGoals": 4,
+      "ownGoals": 16,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.4,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200008,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23407,
+      "goals": [
+        20,
+        16
+      ],
+      "shots": [
+        51,
+        81
+      ],
+      "passes": [
+        63,
+        30
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        28,
+        26
+      ],
+      "possessionPct": 46.84576316492916,
+      "stuckIncidents": 0,
+      "gkGoals": 2,
+      "ownGoals": 17,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.3,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200009,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22758,
+      "goals": [
+        13,
+        10
+      ],
+      "shots": [
+        45,
+        49
+      ],
+      "passes": [
+        50,
+        31
+      ],
+      "tackles": [
+        1,
+        2
+      ],
+      "turnovers": [
+        29,
+        25
+      ],
+      "possessionPct": 43.808154288614446,
+      "stuckIncidents": 0,
+      "gkGoals": 3,
+      "ownGoals": 10,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.3,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200010,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23327,
+      "goals": [
+        15,
+        19
+      ],
+      "shots": [
+        59,
+        64
+      ],
+      "passes": [
+        39,
+        53
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        16
+      ],
+      "possessionPct": 46.920919048891264,
+      "stuckIncidents": 0,
+      "gkGoals": 5,
+      "ownGoals": 13,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.283333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200011,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23097,
+      "goals": [
+        25,
+        10
+      ],
+      "shots": [
+        45,
+        77
+      ],
+      "passes": [
+        71,
+        21
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        20,
+        20
+      ],
+      "possessionPct": 42.42445341874391,
+      "stuckIncidents": 0,
+      "gkGoals": 5,
+      "ownGoals": 21,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.3,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200012,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23005,
+      "goals": [
+        20,
+        10
+      ],
+      "shots": [
+        31,
+        66
+      ],
+      "passes": [
+        64,
+        39
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        25,
+        26
+      ],
+      "possessionPct": 40.199955233902855,
+      "stuckIncidents": 0,
+      "gkGoals": 3,
+      "ownGoals": 17,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 28.15,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200013,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23357,
+      "goals": [
+        27,
+        12
+      ],
+      "shots": [
+        29,
+        73
+      ],
+      "passes": [
+        51,
+        31
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        19,
+        20
+      ],
+      "possessionPct": 35.31544597534445,
+      "stuckIncidents": 0,
+      "gkGoals": 4,
+      "ownGoals": 19,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.366666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200014,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22652,
+      "goals": [
+        8,
+        8
+      ],
+      "shots": [
+        19,
+        49
+      ],
+      "passes": [
+        24,
+        30
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        12,
+        19
+      ],
+      "possessionPct": 50.65082059988681,
+      "stuckIncidents": 1,
+      "gkGoals": 3,
+      "ownGoals": 3,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.283333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200015,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23039,
+      "goals": [
+        15,
+        15
+      ],
+      "shots": [
+        77,
+        56
+      ],
+      "passes": [
+        45,
+        47
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        23,
+        27
+      ],
+      "possessionPct": 54.91721216788602,
+      "stuckIncidents": 0,
+      "gkGoals": 7,
+      "ownGoals": 11,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 27.816666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200016,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22725,
+      "goals": [
+        16,
+        7
+      ],
+      "shots": [
+        33,
+        55
+      ],
+      "passes": [
+        49,
+        27
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        16,
+        23
+      ],
+      "possessionPct": 45.95411701938467,
+      "stuckIncidents": 2,
+      "gkGoals": 2,
+      "ownGoals": 9,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.316666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200017,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23407,
+      "goals": [
+        22,
+        16
+      ],
+      "shots": [
+        48,
+        85
+      ],
+      "passes": [
+        51,
+        38
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        25,
+        23
+      ],
+      "possessionPct": 42.09482245586193,
+      "stuckIncidents": 0,
+      "gkGoals": 4,
+      "ownGoals": 12,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.283333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200018,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23177,
+      "goals": [
+        19,
+        12
+      ],
+      "shots": [
+        40,
+        68
+      ],
+      "passes": [
+        58,
+        47
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        20,
+        24
+      ],
+      "possessionPct": 44.70613348512879,
+      "stuckIncidents": 1,
+      "gkGoals": 3,
+      "ownGoals": 14,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.333333333333332,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200019,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22623,
+      "goals": [
+        12,
+        10
+      ],
+      "shots": [
+        44,
+        53
+      ],
+      "passes": [
+        70,
+        40
+      ],
+      "tackles": [
+        1,
+        1
+      ],
+      "turnovers": [
+        27,
+        26
+      ],
+      "possessionPct": 50.020340086241966,
+      "stuckIncidents": 0,
+      "gkGoals": 5,
+      "ownGoals": 10,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.283333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200020,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23041,
+      "goals": [
+        24,
+        8
+      ],
+      "shots": [
+        29,
+        57
+      ],
+      "passes": [
+        53,
+        45
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        23,
+        22
+      ],
+      "possessionPct": 35.661738947663416,
+      "stuckIncidents": 0,
+      "gkGoals": 3,
+      "ownGoals": 20,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.3,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200021,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22845,
+      "goals": [
+        16,
+        10
+      ],
+      "shots": [
+        40,
+        52
+      ],
+      "passes": [
+        51,
+        54
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        23
+      ],
+      "possessionPct": 46.522329511164756,
+      "stuckIncidents": 0,
+      "gkGoals": 3,
+      "ownGoals": 16,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.283333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200022,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22835,
+      "goals": [
+        15,
+        12
+      ],
+      "shots": [
+        52,
+        49
+      ],
+      "passes": [
+        51,
+        58
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        26,
+        27
+      ],
+      "possessionPct": 49.581710659166305,
+      "stuckIncidents": 0,
+      "gkGoals": 7,
+      "ownGoals": 12,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 28.233333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200023,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22061,
+      "goals": [
+        1,
+        4
+      ],
+      "shots": [
+        33,
+        14
+      ],
+      "passes": [
+        8,
+        29
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        15,
+        12
+      ],
+      "possessionPct": 61.231415643180355,
+      "stuckIncidents": 1,
+      "gkGoals": 0,
+      "ownGoals": 2,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 77.28333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200024,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22997,
+      "goals": [
+        22,
+        9
+      ],
+      "shots": [
+        36,
+        59
+      ],
+      "passes": [
+        45,
+        37
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        28,
+        20
+      ],
+      "possessionPct": 33.2229262672811,
+      "stuckIncidents": 0,
+      "gkGoals": 6,
+      "ownGoals": 19,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 98.78333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200025,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22467,
+      "goals": [
+        8,
+        6
+      ],
+      "shots": [
+        34,
+        35
+      ],
+      "passes": [
+        23,
+        45
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        24,
+        23
+      ],
+      "possessionPct": 52.89694280078896,
+      "stuckIncidents": 1,
+      "gkGoals": 3,
+      "ownGoals": 2,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.283333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200026,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22979,
+      "goals": [
+        18,
+        9
+      ],
+      "shots": [
+        23,
+        67
+      ],
+      "passes": [
+        44,
+        21
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        15,
+        20
+      ],
+      "possessionPct": 39.21806475692824,
+      "stuckIncidents": 1,
+      "gkGoals": 4,
+      "ownGoals": 5,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 15.516666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200027,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22929,
+      "goals": [
+        20,
+        7
+      ],
+      "shots": [
+        42,
+        57
+      ],
+      "passes": [
+        47,
+        49
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        25,
+        27
+      ],
+      "possessionPct": 46.15322384920314,
+      "stuckIncidents": 1,
+      "gkGoals": 1,
+      "ownGoals": 14,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 27.916666666666668,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200028,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22309,
+      "goals": [
+        11,
+        6
+      ],
+      "shots": [
+        34,
+        39
+      ],
+      "passes": [
+        39,
+        24
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        23,
+        23
+      ],
+      "possessionPct": 38.47287012030444,
+      "stuckIncidents": 2,
+      "gkGoals": 3,
+      "ownGoals": 10,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 29.55,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200029,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22797,
+      "goals": [
+        23,
+        5
+      ],
+      "shots": [
+        34,
+        52
+      ],
+      "passes": [
+        72,
+        41
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        31
+      ],
+      "possessionPct": 45.292312661498705,
+      "stuckIncidents": 0,
+      "gkGoals": 7,
+      "ownGoals": 14,
+      "firstShotSec": 5.266666666666667,
+      "firstGoalSec": 16.283333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200030,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22609,
+      "goals": [
+        13,
+        8
+      ],
+      "shots": [
+        45,
+        54
+      ],
+      "passes": [
+        60,
+        96
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        27,
+        26
+      ],
+      "possessionPct": 50.61100791866262,
+      "stuckIncidents": 0,
+      "gkGoals": 9,
+      "ownGoals": 5,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 29.533333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200031,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22709,
+      "goals": [
+        8,
+        12
+      ],
+      "shots": [
+        88,
+        33
+      ],
+      "passes": [
+        42,
+        87
+      ],
+      "tackles": [
+        2,
+        0
+      ],
+      "turnovers": [
+        25,
+        26
+      ],
+      "possessionPct": 63.320597429663074,
+      "stuckIncidents": 0,
+      "gkGoals": 5,
+      "ownGoals": 7,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 19.183333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200032,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22449,
+      "goals": [
+        6,
+        9
+      ],
+      "shots": [
+        55,
+        24
+      ],
+      "passes": [
+        43,
+        79
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        29,
+        30
+      ],
+      "possessionPct": 61.74430128840436,
+      "stuckIncidents": 0,
+      "gkGoals": 6,
+      "ownGoals": 4,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 36.28333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200033,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23085,
+      "goals": [
+        18,
+        13
+      ],
+      "shots": [
+        59,
+        61
+      ],
+      "passes": [
+        77,
+        73
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        25,
+        29
+      ],
+      "possessionPct": 55.94563986409966,
+      "stuckIncidents": 0,
+      "gkGoals": 6,
+      "ownGoals": 12,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 17.4,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200034,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23015,
+      "goals": [
+        10,
+        16
+      ],
+      "shots": [
+        82,
+        53
+      ],
+      "passes": [
+        46,
+        88
+      ],
+      "tackles": [
+        2,
+        2
+      ],
+      "turnovers": [
+        23,
+        26
+      ],
+      "possessionPct": 61.171595710107255,
+      "stuckIncidents": 0,
+      "gkGoals": 9,
+      "ownGoals": 4,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 17.583333333333332,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200035,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22515,
+      "goals": [
+        9,
+        8
+      ],
+      "shots": [
+        61,
+        31
+      ],
+      "passes": [
+        60,
+        64
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        27,
+        23
+      ],
+      "possessionPct": 68.30219910144241,
+      "stuckIncidents": 0,
+      "gkGoals": 6,
+      "ownGoals": 5,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 19.783333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200036,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22459,
+      "goals": [
+        6,
+        9
+      ],
+      "shots": [
+        72,
+        38
+      ],
+      "passes": [
+        42,
+        60
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        24
+      ],
+      "possessionPct": 65.86099689098386,
+      "stuckIncidents": 1,
+      "gkGoals": 2,
+      "ownGoals": 4,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 37.9,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200037,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22461,
+      "goals": [
+        7,
+        12
+      ],
+      "shots": [
+        84,
+        21
+      ],
+      "passes": [
+        53,
+        75
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        25,
+        29
+      ],
+      "possessionPct": 69.80888191302742,
+      "stuckIncidents": 0,
+      "gkGoals": 7,
+      "ownGoals": 8,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 17.383333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200038,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22625,
+      "goals": [
+        4,
+        16
+      ],
+      "shots": [
+        112,
+        30
+      ],
+      "passes": [
+        37,
+        74
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        27,
+        24
+      ],
+      "possessionPct": 73.05949008498584,
+      "stuckIncidents": 0,
+      "gkGoals": 5,
+      "ownGoals": 9,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 36.88333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200039,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22263,
+      "goals": [
+        2,
+        13
+      ],
+      "shots": [
+        103,
+        21
+      ],
+      "passes": [
+        18,
+        60
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        24,
+        22
+      ],
+      "possessionPct": 75.469888761028,
+      "stuckIncidents": 0,
+      "gkGoals": 5,
+      "ownGoals": 9,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 45.75,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200040,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22933,
+      "goals": [
+        11,
+        14
+      ],
+      "shots": [
+        77,
+        43
+      ],
+      "passes": [
+        40,
+        90
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        30,
+        27
+      ],
+      "possessionPct": 61.928634621055735,
+      "stuckIncidents": 0,
+      "gkGoals": 8,
+      "ownGoals": 8,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 53.55,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200041,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 21997,
+      "goals": [
+        2,
+        3
+      ],
+      "shots": [
+        29,
+        26
+      ],
+      "passes": [
+        23,
+        42
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        16,
+        13
+      ],
+      "possessionPct": 53.64437755321436,
+      "stuckIncidents": 2,
+      "gkGoals": 1,
+      "ownGoals": 1,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 25.533333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200042,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22687,
+      "goals": [
+        10,
+        12
+      ],
+      "shots": [
+        73,
+        49
+      ],
+      "passes": [
+        55,
+        83
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        20
+      ],
+      "possessionPct": 60.77512776831345,
+      "stuckIncidents": 0,
+      "gkGoals": 6,
+      "ownGoals": 9,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 17.566666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200043,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22471,
+      "goals": [
+        6,
+        13
+      ],
+      "shots": [
+        95,
+        18
+      ],
+      "passes": [
+        47,
+        63
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        16,
+        14
+      ],
+      "possessionPct": 69.31423153902875,
+      "stuckIncidents": 1,
+      "gkGoals": 8,
+      "ownGoals": 9,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 17.4,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200044,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22059,
+      "goals": [
+        3,
+        3
+      ],
+      "shots": [
+        18,
+        19
+      ],
+      "passes": [
+        29,
+        33
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        12,
+        12
+      ],
+      "possessionPct": 62.55751998062485,
+      "stuckIncidents": 2,
+      "gkGoals": 1,
+      "ownGoals": 1,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 17.6,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200045,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23149,
+      "goals": [
+        13,
+        18
+      ],
+      "shots": [
+        107,
+        56
+      ],
+      "passes": [
+        40,
+        92
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        27,
+        26
+      ],
+      "possessionPct": 60.11270649992281,
+      "stuckIncidents": 0,
+      "gkGoals": 4,
+      "ownGoals": 13,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 42.483333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200046,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22459,
+      "goals": [
+        6,
+        9
+      ],
+      "shots": [
+        68,
+        22
+      ],
+      "passes": [
+        27,
+        89
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        27,
+        21
+      ],
+      "possessionPct": 61.885714285714286,
+      "stuckIncidents": 1,
+      "gkGoals": 7,
+      "ownGoals": 6,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 18.65,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200047,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22173,
+      "goals": [
+        1,
+        14
+      ],
+      "shots": [
+        113,
+        14
+      ],
+      "passes": [
+        15,
+        38
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        17,
+        18
+      ],
+      "possessionPct": 80.71394345951126,
+      "stuckIncidents": 2,
+      "gkGoals": 2,
+      "ownGoals": 12,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 44.46666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200048,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22813,
+      "goals": [
+        8,
+        15
+      ],
+      "shots": [
+        110,
+        40
+      ],
+      "passes": [
+        39,
+        63
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        28
+      ],
+      "possessionPct": 69.73129610115912,
+      "stuckIncidents": 0,
+      "gkGoals": 4,
+      "ownGoals": 11,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 19.383333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200049,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23329,
+      "goals": [
+        10,
+        24
+      ],
+      "shots": [
+        141,
+        59
+      ],
+      "passes": [
+        20,
+        80
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        24
+      ],
+      "possessionPct": 70.2189578713969,
+      "stuckIncidents": 1,
+      "gkGoals": 6,
+      "ownGoals": 12,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 27.133333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200050,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22881,
+      "goals": [
+        10,
+        16
+      ],
+      "shots": [
+        85,
+        48
+      ],
+      "passes": [
+        47,
+        64
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        21
+      ],
+      "possessionPct": 65.6239516940624,
+      "stuckIncidents": 0,
+      "gkGoals": 4,
+      "ownGoals": 11,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 17.383333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200051,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22563,
+      "goals": [
+        6,
+        11
+      ],
+      "shots": [
+        49,
+        34
+      ],
+      "passes": [
+        20,
+        69
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        17,
+        19
+      ],
+      "possessionPct": 57.95410346168806,
+      "stuckIncidents": 1,
+      "gkGoals": 5,
+      "ownGoals": 3,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 29.133333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200052,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22471,
+      "goals": [
+        12,
+        3
+      ],
+      "shots": [
+        26,
+        34
+      ],
+      "passes": [
+        74,
+        74
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        20,
+        27
+      ],
+      "possessionPct": 55.52235502434706,
+      "stuckIncidents": 0,
+      "gkGoals": 5,
+      "ownGoals": 4,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 19.55,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200053,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22811,
+      "goals": [
+        9,
+        15
+      ],
+      "shots": [
+        98,
+        39
+      ],
+      "passes": [
+        49,
+        85
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        27,
+        26
+      ],
+      "possessionPct": 67.1821008984105,
+      "stuckIncidents": 0,
+      "gkGoals": 9,
+      "ownGoals": 6,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 19.6,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200054,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22753,
+      "goals": [
+        15,
+        7
+      ],
+      "shots": [
+        25,
+        45
+      ],
+      "passes": [
+        58,
+        81
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        27,
+        26
+      ],
+      "possessionPct": 50.17660280423847,
+      "stuckIncidents": 0,
+      "gkGoals": 7,
+      "ownGoals": 6,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 77.35,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200055,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22897,
+      "goals": [
+        8,
+        17
+      ],
+      "shots": [
+        108,
+        36
+      ],
+      "passes": [
+        35,
+        74
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        25,
+        21
+      ],
+      "possessionPct": 69.4579029161715,
+      "stuckIncidents": 0,
+      "gkGoals": 6,
+      "ownGoals": 10,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 19.4,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200056,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22183,
+      "goals": [
+        4,
+        4
+      ],
+      "shots": [
+        21,
+        37
+      ],
+      "passes": [
+        27,
+        37
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        15,
+        17
+      ],
+      "possessionPct": 48.375451263537904,
+      "stuckIncidents": 2,
+      "gkGoals": 2,
+      "ownGoals": 2,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 18.7,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200057,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22635,
+      "goals": [
+        7,
+        10
+      ],
+      "shots": [
+        70,
+        50
+      ],
+      "passes": [
+        43,
+        72
+      ],
+      "tackles": [
+        3,
+        0
+      ],
+      "turnovers": [
+        33,
+        22
+      ],
+      "possessionPct": 59.478189971463514,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 6,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 17.416666666666668,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200058,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22347,
+      "goals": [
+        5,
+        11
+      ],
+      "shots": [
+        78,
+        26
+      ],
+      "passes": [
+        54,
+        57
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        24,
+        22
+      ],
+      "possessionPct": 70.9585933068633,
+      "stuckIncidents": 1,
+      "gkGoals": 2,
+      "ownGoals": 9,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 17.4,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200059,
+      "format": "3v3",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22087,
+      "goals": [
+        2,
+        10
+      ],
+      "shots": [
+        71,
+        12
+      ],
+      "passes": [
+        14,
+        31
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        8,
+        8
+      ],
+      "possessionPct": 80.13293943870015,
+      "stuckIncidents": 2,
+      "gkGoals": 4,
+      "ownGoals": 7,
+      "firstShotSec": 5.066666666666666,
+      "firstGoalSec": 17.583333333333332,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200060,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22829,
+      "goals": [
+        8,
+        11
+      ],
+      "shots": [
+        16,
+        23
+      ],
+      "passes": [
+        80,
+        74
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        24,
+        20
+      ],
+      "possessionPct": 48.53454291695743,
+      "stuckIncidents": 0,
+      "gkGoals": 13,
+      "ownGoals": 2,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 67.43333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200061,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22369,
+      "goals": [
+        6,
+        2
+      ],
+      "shots": [
+        9,
+        20
+      ],
+      "passes": [
+        51,
+        50
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        32,
+        17
+      ],
+      "possessionPct": 38.036809815950924,
+      "stuckIncidents": 1,
+      "gkGoals": 5,
+      "ownGoals": 4,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 107.38333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200062,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22619,
+      "goals": [
+        6,
+        8
+      ],
+      "shots": [
+        11,
+        27
+      ],
+      "passes": [
+        79,
+        70
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        26,
+        13
+      ],
+      "possessionPct": 46.43224347110837,
+      "stuckIncidents": 0,
+      "gkGoals": 12,
+      "ownGoals": 1,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 21.333333333333332,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200063,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22479,
+      "goals": [
+        6,
+        10
+      ],
+      "shots": [
+        17,
+        19
+      ],
+      "passes": [
+        61,
+        78
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        23
+      ],
+      "possessionPct": 45.59912854030501,
+      "stuckIncidents": 0,
+      "gkGoals": 12,
+      "ownGoals": 4,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 186.3,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200064,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22713,
+      "goals": [
+        6,
+        9
+      ],
+      "shots": [
+        9,
+        23
+      ],
+      "passes": [
+        66,
+        72
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        25,
+        14
+      ],
+      "possessionPct": 40.75463831561393,
+      "stuckIncidents": 1,
+      "gkGoals": 14,
+      "ownGoals": 2,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 18.783333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200065,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22741,
+      "goals": [
+        9,
+        6
+      ],
+      "shots": [
+        15,
+        19
+      ],
+      "passes": [
+        78,
+        84
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        25,
+        20
+      ],
+      "possessionPct": 46.89499435453519,
+      "stuckIncidents": 0,
+      "gkGoals": 10,
+      "ownGoals": 3,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 55.21666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200066,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22863,
+      "goals": [
+        12,
+        7
+      ],
+      "shots": [
+        5,
+        29
+      ],
+      "passes": [
+        81,
+        77
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        28,
+        8
+      ],
+      "possessionPct": 41.867145421903054,
+      "stuckIncidents": 1,
+      "gkGoals": 13,
+      "ownGoals": 6,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 193.01666666666668,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200067,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22759,
+      "goals": [
+        9,
+        8
+      ],
+      "shots": [
+        13,
+        26
+      ],
+      "passes": [
+        68,
+        83
+      ],
+      "tackles": [
+        0,
+        2
+      ],
+      "turnovers": [
+        25,
+        18
+      ],
+      "possessionPct": 44.40319287172824,
+      "stuckIncidents": 0,
+      "gkGoals": 13,
+      "ownGoals": 1,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 29.933333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200068,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22625,
+      "goals": [
+        5,
+        7
+      ],
+      "shots": [
+        20,
+        24
+      ],
+      "passes": [
+        59,
+        78
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        30,
+        15
+      ],
+      "possessionPct": 41.380070546737215,
+      "stuckIncidents": 0,
+      "gkGoals": 7,
+      "ownGoals": 4,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 32.53333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200069,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22641,
+      "goals": [
+        9,
+        7
+      ],
+      "shots": [
+        16,
+        19
+      ],
+      "passes": [
+        64,
+        76
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        24,
+        19
+      ],
+      "possessionPct": 46.68630338733431,
+      "stuckIncidents": 0,
+      "gkGoals": 9,
+      "ownGoals": 2,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 51.766666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200070,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22201,
+      "goals": [
+        3,
+        8
+      ],
+      "shots": [
+        13,
+        10
+      ],
+      "passes": [
+        51,
+        52
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        14,
+        13
+      ],
+      "possessionPct": 54.677165354330704,
+      "stuckIncidents": 1,
+      "gkGoals": 10,
+      "ownGoals": 1,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 206.05,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200071,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22723,
+      "goals": [
+        13,
+        4
+      ],
+      "shots": [
+        6,
+        28
+      ],
+      "passes": [
+        70,
+        68
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        29,
+        12
+      ],
+      "possessionPct": 41.84621466693022,
+      "stuckIncidents": 0,
+      "gkGoals": 10,
+      "ownGoals": 5,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 28.783333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200072,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23153,
+      "goals": [
+        7,
+        17
+      ],
+      "shots": [
+        20,
+        18
+      ],
+      "passes": [
+        78,
+        93
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        24,
+        16
+      ],
+      "possessionPct": 48.570953805250916,
+      "stuckIncidents": 1,
+      "gkGoals": 19,
+      "ownGoals": 3,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 48.68333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200073,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22493,
+      "goals": [
+        7,
+        2
+      ],
+      "shots": [
+        7,
+        22
+      ],
+      "passes": [
+        60,
+        75
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        32,
+        16
+      ],
+      "possessionPct": 28.13414359666892,
+      "stuckIncidents": 0,
+      "gkGoals": 5,
+      "ownGoals": 3,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 21.183333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200074,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22861,
+      "goals": [
+        13,
+        5
+      ],
+      "shots": [
+        19,
+        29
+      ],
+      "passes": [
+        67,
+        94
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        29,
+        19
+      ],
+      "possessionPct": 35.011990407673856,
+      "stuckIncidents": 0,
+      "gkGoals": 9,
+      "ownGoals": 6,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 40.03333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200075,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22885,
+      "goals": [
+        10,
+        11
+      ],
+      "shots": [
+        16,
+        25
+      ],
+      "passes": [
+        70,
+        85
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        25,
+        15
+      ],
+      "possessionPct": 42.43263196751569,
+      "stuckIncidents": 0,
+      "gkGoals": 16,
+      "ownGoals": 1,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 80.03333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200076,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22547,
+      "goals": [
+        5,
+        9
+      ],
+      "shots": [
+        17,
+        18
+      ],
+      "passes": [
+        66,
+        65
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        23,
+        24
+      ],
+      "possessionPct": 53.63166179446818,
+      "stuckIncidents": 1,
+      "gkGoals": 10,
+      "ownGoals": 3,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 38.68333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200077,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22691,
+      "goals": [
+        2,
+        12
+      ],
+      "shots": [
+        8,
+        10
+      ],
+      "passes": [
+        71,
+        72
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        20,
+        8
+      ],
+      "possessionPct": 51.94468452895419,
+      "stuckIncidents": 0,
+      "gkGoals": 13,
+      "ownGoals": 1,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 187.83333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200078,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22931,
+      "goals": [
+        9,
+        12
+      ],
+      "shots": [
+        17,
+        24
+      ],
+      "passes": [
+        65,
+        91
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        26,
+        20
+      ],
+      "possessionPct": 42.85447412665795,
+      "stuckIncidents": 0,
+      "gkGoals": 16,
+      "ownGoals": 5,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 186.5,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200079,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22715,
+      "goals": [
+        3,
+        10
+      ],
+      "shots": [
+        17,
+        12
+      ],
+      "passes": [
+        65,
+        67
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        25,
+        15
+      ],
+      "possessionPct": 48.1,
+      "stuckIncidents": 1,
+      "gkGoals": 12,
+      "ownGoals": 0,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 110.33333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200080,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22423,
+      "goals": [
+        10,
+        5
+      ],
+      "shots": [
+        13,
+        31
+      ],
+      "passes": [
+        77,
+        104
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        25,
+        22
+      ],
+      "possessionPct": 39.37781416291445,
+      "stuckIncidents": 0,
+      "gkGoals": 8,
+      "ownGoals": 5,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 43.15,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200081,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 21927,
+      "goals": [
+        0,
+        5
+      ],
+      "shots": [
+        7,
+        2
+      ],
+      "passes": [
+        19,
+        29
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        4,
+        3
+      ],
+      "possessionPct": 47.342088805503444,
+      "stuckIncidents": 2,
+      "gkGoals": 5,
+      "ownGoals": 0,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 185.28333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200082,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22783,
+      "goals": [
+        7,
+        12
+      ],
+      "shots": [
+        14,
+        26
+      ],
+      "passes": [
+        84,
+        95
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        23,
+        23
+      ],
+      "possessionPct": 44.58559256390395,
+      "stuckIncidents": 1,
+      "gkGoals": 15,
+      "ownGoals": 4,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 55.266666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200083,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22636,
+      "goals": [
+        12,
+        3
+      ],
+      "shots": [
+        9,
+        22
+      ],
+      "passes": [
+        70,
+        65
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        24,
+        15
+      ],
+      "possessionPct": 40,
+      "stuckIncidents": 0,
+      "gkGoals": 9,
+      "ownGoals": 6,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 28.05,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200084,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22703,
+      "goals": [
+        11,
+        4
+      ],
+      "shots": [
+        11,
+        35
+      ],
+      "passes": [
+        60,
+        108
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        33,
+        19
+      ],
+      "possessionPct": 22.28476821192053,
+      "stuckIncidents": 0,
+      "gkGoals": 6,
+      "ownGoals": 7,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 111.23333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200085,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22829,
+      "goals": [
+        6,
+        9
+      ],
+      "shots": [
+        19,
+        27
+      ],
+      "passes": [
+        71,
+        60
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        28,
+        18
+      ],
+      "possessionPct": 50.27278238027885,
+      "stuckIncidents": 0,
+      "gkGoals": 11,
+      "ownGoals": 2,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 28.3,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200086,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23063,
+      "goals": [
+        13,
+        9
+      ],
+      "shots": [
+        17,
+        49
+      ],
+      "passes": [
+        76,
+        93
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        26,
+        17
+      ],
+      "possessionPct": 36.586695747001095,
+      "stuckIncidents": 0,
+      "gkGoals": 11,
+      "ownGoals": 4,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 29.116666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200087,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22959,
+      "goals": [
+        11,
+        11
+      ],
+      "shots": [
+        22,
+        24
+      ],
+      "passes": [
+        76,
+        86
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        16
+      ],
+      "possessionPct": 46.54551688667924,
+      "stuckIncidents": 1,
+      "gkGoals": 13,
+      "ownGoals": 7,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 41.88333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200088,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22467,
+      "goals": [
+        5,
+        4
+      ],
+      "shots": [
+        14,
+        14
+      ],
+      "passes": [
+        69,
+        67
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        18
+      ],
+      "possessionPct": 48.356694055099084,
+      "stuckIncidents": 1,
+      "gkGoals": 7,
+      "ownGoals": 0,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 102.51666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200089,
+      "format": "3v3",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22841,
+      "goals": [
+        11,
+        8
+      ],
+      "shots": [
+        16,
+        38
+      ],
+      "passes": [
+        76,
+        75
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        28,
+        19
+      ],
+      "possessionPct": 43.598990263252794,
+      "stuckIncidents": 0,
+      "gkGoals": 11,
+      "ownGoals": 4,
+      "firstShotSec": 4.466666666666667,
+      "firstGoalSec": 48.28333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200090,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23653,
+      "goals": [
+        7,
+        9
+      ],
+      "shots": [
+        45,
+        28
+      ],
+      "passes": [
+        48,
+        85
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        19,
+        34
+      ],
+      "possessionPct": 38.04716734835959,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 8,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 49.833333333333336,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200091,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23431,
+      "goals": [
+        5,
+        3
+      ],
+      "shots": [
+        24,
+        13
+      ],
+      "passes": [
+        26,
+        44
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        10,
+        56
+      ],
+      "possessionPct": 15.10480490164463,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 4,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 92.16666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200092,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23457,
+      "goals": [
+        4,
+        4
+      ],
+      "shots": [
+        28,
+        5
+      ],
+      "passes": [
+        34,
+        144
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        14,
+        16
+      ],
+      "possessionPct": 35.0626381724392,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 6,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 33.916666666666664,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200093,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23043,
+      "goals": [
+        4,
+        8
+      ],
+      "shots": [
+        40,
+        22
+      ],
+      "passes": [
+        73,
+        92
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        27
+      ],
+      "possessionPct": 54.70608222901801,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 4,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 64.06666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200094,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22955,
+      "goals": [
+        3,
+        2
+      ],
+      "shots": [
+        25,
+        20
+      ],
+      "passes": [
+        83,
+        77
+      ],
+      "tackles": [
+        0,
+        2
+      ],
+      "turnovers": [
+        19,
+        19
+      ],
+      "possessionPct": 48.72577647995753,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 3,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 99.95,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200095,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22877,
+      "goals": [
+        4,
+        7
+      ],
+      "shots": [
+        35,
+        18
+      ],
+      "passes": [
+        47,
+        78
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        16,
+        20
+      ],
+      "possessionPct": 48.22076978939724,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 7,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 17.716666666666665,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200096,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22883,
+      "goals": [
+        4,
+        6
+      ],
+      "shots": [
+        42,
+        16
+      ],
+      "passes": [
+        80,
+        63
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        21
+      ],
+      "possessionPct": 55.90235202318582,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 6,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 17.783333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200097,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23599,
+      "goals": [
+        6,
+        5
+      ],
+      "shots": [
+        41,
+        15
+      ],
+      "passes": [
+        65,
+        61
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        17,
+        36
+      ],
+      "possessionPct": 34.2654028436019,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 9,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 91.15,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200098,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23026,
+      "goals": [
+        5,
+        10
+      ],
+      "shots": [
+        31,
+        23
+      ],
+      "passes": [
+        61,
+        64
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        16,
+        18
+      ],
+      "possessionPct": 53.592756694278556,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 4,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 22.866666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200099,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23136,
+      "goals": [
+        4,
+        3
+      ],
+      "shots": [
+        32,
+        13
+      ],
+      "passes": [
+        60,
+        40
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        19,
+        41
+      ],
+      "possessionPct": 34.912231819448316,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 6,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 131.03333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200100,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22991,
+      "goals": [
+        5,
+        8
+      ],
+      "shots": [
+        45,
+        11
+      ],
+      "passes": [
+        64,
+        84
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        19,
+        20
+      ],
+      "possessionPct": 53.578732106339466,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 9,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 80.55,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200101,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23115,
+      "goals": [
+        6,
+        4
+      ],
+      "shots": [
+        32,
+        10
+      ],
+      "passes": [
+        51,
+        97
+      ],
+      "tackles": [
+        0,
+        2
+      ],
+      "turnovers": [
+        16,
+        24
+      ],
+      "possessionPct": 50.96750638919314,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 8,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 194.78333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200102,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23443,
+      "goals": [
+        4,
+        4
+      ],
+      "shots": [
+        32,
+        16
+      ],
+      "passes": [
+        84,
+        95
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        16,
+        18
+      ],
+      "possessionPct": 49.78615343491045,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 5,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 91.15,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200103,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23385,
+      "goals": [
+        1,
+        4
+      ],
+      "shots": [
+        30,
+        6
+      ],
+      "passes": [
+        46,
+        85
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        32
+      ],
+      "possessionPct": 36.87618622306576,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 3,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 17.683333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200104,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23597,
+      "goals": [
+        5,
+        4
+      ],
+      "shots": [
+        41,
+        16
+      ],
+      "passes": [
+        52,
+        58
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        21,
+        45
+      ],
+      "possessionPct": 25.6459637297384,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 7,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 30.15,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200105,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23709,
+      "goals": [
+        4,
+        5
+      ],
+      "shots": [
+        25,
+        14
+      ],
+      "passes": [
+        46,
+        52
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        17,
+        47
+      ],
+      "possessionPct": 22.14989014565872,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 6,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 23.633333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200106,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23059,
+      "goals": [
+        4,
+        3
+      ],
+      "shots": [
+        37,
+        15
+      ],
+      "passes": [
+        44,
+        85
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        16,
+        30
+      ],
+      "possessionPct": 33.26091250246889,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 6,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 98.95,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200107,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22825,
+      "goals": [
+        6,
+        4
+      ],
+      "shots": [
+        14,
+        21
+      ],
+      "passes": [
+        53,
+        55
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        11,
+        15
+      ],
+      "possessionPct": 43.97782630606417,
+      "stuckIncidents": 1,
+      "gkGoals": 1,
+      "ownGoals": 2,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 17.816666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200108,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23413,
+      "goals": [
+        7,
+        12
+      ],
+      "shots": [
+        48,
+        23
+      ],
+      "passes": [
+        61,
+        84
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        18,
+        21
+      ],
+      "possessionPct": 49.357495881383855,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 9,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 50.88333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200109,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23545,
+      "goals": [
+        6,
+        7
+      ],
+      "shots": [
+        48,
+        23
+      ],
+      "passes": [
+        108,
+        39
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        21
+      ],
+      "possessionPct": 73.30526315789474,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 12,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 179.28333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200110,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23243,
+      "goals": [
+        6,
+        4
+      ],
+      "shots": [
+        36,
+        23
+      ],
+      "passes": [
+        56,
+        74
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        37,
+        22
+      ],
+      "possessionPct": 65.37875489769264,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 6,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 70.53333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200111,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23299,
+      "goals": [
+        8,
+        8
+      ],
+      "shots": [
+        37,
+        30
+      ],
+      "passes": [
+        76,
+        76
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        21
+      ],
+      "possessionPct": 48.943454137646086,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 8,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 62.68333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200112,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23459,
+      "goals": [
+        1,
+        4
+      ],
+      "shots": [
+        23,
+        3
+      ],
+      "passes": [
+        18,
+        30
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        41,
+        10
+      ],
+      "possessionPct": 88.82874475034997,
+      "stuckIncidents": 1,
+      "gkGoals": 1,
+      "ownGoals": 3,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 34.1,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200113,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23445,
+      "goals": [
+        6,
+        4
+      ],
+      "shots": [
+        27,
+        15
+      ],
+      "passes": [
+        61,
+        90
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        18,
+        20
+      ],
+      "possessionPct": 42.24448270464862,
+      "stuckIncidents": 1,
+      "gkGoals": 0,
+      "ownGoals": 6,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 56.13333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200114,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22937,
+      "goals": [
+        3,
+        6
+      ],
+      "shots": [
+        26,
+        18
+      ],
+      "passes": [
+        44,
+        105
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        23,
+        26
+      ],
+      "possessionPct": 45.56541019955654,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 4,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 52.166666666666664,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200115,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23526,
+      "goals": [
+        4,
+        5
+      ],
+      "shots": [
+        47,
+        12
+      ],
+      "passes": [
+        50,
+        38
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        51
+      ],
+      "possessionPct": 31.28565846033607,
+      "stuckIncidents": 1,
+      "gkGoals": 0,
+      "ownGoals": 8,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 155.08333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200116,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23103,
+      "goals": [
+        7,
+        8
+      ],
+      "shots": [
+        38,
+        18
+      ],
+      "passes": [
+        40,
+        89
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        19,
+        21
+      ],
+      "possessionPct": 48.27007487735606,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 8,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 17.816666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200117,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23067,
+      "goals": [
+        7,
+        4
+      ],
+      "shots": [
+        31,
+        15
+      ],
+      "passes": [
+        82,
+        64
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        15,
+        22
+      ],
+      "possessionPct": 51.96561927575032,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 8,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 91.31666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200118,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23189,
+      "goals": [
+        6,
+        7
+      ],
+      "shots": [
+        42,
+        15
+      ],
+      "passes": [
+        36,
+        111
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        22
+      ],
+      "possessionPct": 50.24032380470529,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 7,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 40.233333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200119,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "tiki_taka",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23341,
+      "goals": [
+        9,
+        11
+      ],
+      "shots": [
+        49,
+        46
+      ],
+      "passes": [
+        61,
+        85
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        23
+      ],
+      "possessionPct": 53.513814203597256,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 8,
+      "firstShotSec": 5.516666666666667,
+      "firstGoalSec": 34.78333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200120,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22963,
+      "goals": [
+        11,
+        8
+      ],
+      "shots": [
+        38,
+        40
+      ],
+      "passes": [
+        69,
+        99
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        17,
+        16
+      ],
+      "possessionPct": 47.08784725946584,
+      "stuckIncidents": 1,
+      "gkGoals": 0,
+      "ownGoals": 8,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.883333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200121,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22953,
+      "goals": [
+        12,
+        8
+      ],
+      "shots": [
+        32,
+        52
+      ],
+      "passes": [
+        63,
+        106
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        20,
+        16
+      ],
+      "possessionPct": 46.63729809104258,
+      "stuckIncidents": 1,
+      "gkGoals": 0,
+      "ownGoals": 5,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.9,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200122,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23265,
+      "goals": [
+        7,
+        8
+      ],
+      "shots": [
+        56,
+        28
+      ],
+      "passes": [
+        60,
+        58
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        20,
+        38
+      ],
+      "possessionPct": 38.3509955041747,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 8,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.883333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200123,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23095,
+      "goals": [
+        8,
+        5
+      ],
+      "shots": [
+        36,
+        34
+      ],
+      "passes": [
+        91,
+        66
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        20,
+        18
+      ],
+      "possessionPct": 57.802566870576946,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 6,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.9,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200124,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23199,
+      "goals": [
+        11,
+        9
+      ],
+      "shots": [
+        41,
+        51
+      ],
+      "passes": [
+        70,
+        103
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        23,
+        17
+      ],
+      "possessionPct": 54.179480011182555,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 7,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.916666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200125,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23153,
+      "goals": [
+        12,
+        9
+      ],
+      "shots": [
+        47,
+        42
+      ],
+      "passes": [
+        74,
+        98
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        19,
+        24
+      ],
+      "possessionPct": 51.31473188655414,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 11,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.883333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200126,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23435,
+      "goals": [
+        11,
+        5
+      ],
+      "shots": [
+        37,
+        36
+      ],
+      "passes": [
+        112,
+        81
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        16,
+        16
+      ],
+      "possessionPct": 51.36795733827962,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 8,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.916666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200127,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23243,
+      "goals": [
+        5,
+        2
+      ],
+      "shots": [
+        30,
+        27
+      ],
+      "passes": [
+        119,
+        49
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        17,
+        18
+      ],
+      "possessionPct": 65.22046353872244,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 2,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.866666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200128,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22861,
+      "goals": [
+        6,
+        4
+      ],
+      "shots": [
+        13,
+        35
+      ],
+      "passes": [
+        54,
+        40
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        5,
+        6
+      ],
+      "possessionPct": 49.096280848105664,
+      "stuckIncidents": 1,
+      "gkGoals": 0,
+      "ownGoals": 1,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.9,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200129,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23149,
+      "goals": [
+        12,
+        10
+      ],
+      "shots": [
+        20,
+        61
+      ],
+      "passes": [
+        74,
+        119
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        19,
+        19
+      ],
+      "possessionPct": 46.215556330659226,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 0,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.883333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200130,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22986,
+      "goals": [
+        7,
+        5
+      ],
+      "shots": [
+        31,
+        24
+      ],
+      "passes": [
+        67,
+        62
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        35,
+        19
+      ],
+      "possessionPct": 70.36190824346555,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 6,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.9,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200131,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23195,
+      "goals": [
+        10,
+        4
+      ],
+      "shots": [
+        30,
+        26
+      ],
+      "passes": [
+        93,
+        69
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        17,
+        14
+      ],
+      "possessionPct": 50.87097271466009,
+      "stuckIncidents": 1,
+      "gkGoals": 0,
+      "ownGoals": 10,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.883333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200132,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22913,
+      "goals": [
+        6,
+        6
+      ],
+      "shots": [
+        56,
+        45
+      ],
+      "passes": [
+        100,
+        54
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        19,
+        22
+      ],
+      "possessionPct": 63.808295723189346,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 5,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.9,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200133,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23039,
+      "goals": [
+        10,
+        3
+      ],
+      "shots": [
+        30,
+        31
+      ],
+      "passes": [
+        87,
+        72
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        19,
+        21
+      ],
+      "possessionPct": 52.734584450402146,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 7,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.916666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200134,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22743,
+      "goals": [
+        10,
+        6
+      ],
+      "shots": [
+        40,
+        34
+      ],
+      "passes": [
+        70,
+        95
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        20,
+        23
+      ],
+      "possessionPct": 47.719762062128225,
+      "stuckIncidents": 1,
+      "gkGoals": 1,
+      "ownGoals": 9,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.916666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200135,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22963,
+      "goals": [
+        12,
+        8
+      ],
+      "shots": [
+        31,
+        68
+      ],
+      "passes": [
+        63,
+        105
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        22,
+        19
+      ],
+      "possessionPct": 48.73322073073162,
+      "stuckIncidents": 1,
+      "gkGoals": 0,
+      "ownGoals": 6,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.866666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200136,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23026,
+      "goals": [
+        8,
+        6
+      ],
+      "shots": [
+        25,
+        46
+      ],
+      "passes": [
+        98,
+        70
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        18,
+        16
+      ],
+      "possessionPct": 54.261164951543606,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 3,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.883333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200137,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23056,
+      "goals": [
+        7,
+        4
+      ],
+      "shots": [
+        29,
+        24
+      ],
+      "passes": [
+        64,
+        93
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        19,
+        30
+      ],
+      "possessionPct": 38.57245117087636,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 3,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.916666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200138,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23066,
+      "goals": [
+        8,
+        7
+      ],
+      "shots": [
+        39,
+        28
+      ],
+      "passes": [
+        72,
+        60
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        16,
+        13
+      ],
+      "possessionPct": 59.28170263080106,
+      "stuckIncidents": 1,
+      "gkGoals": 0,
+      "ownGoals": 11,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.883333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200139,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23074,
+      "goals": [
+        7,
+        2
+      ],
+      "shots": [
+        24,
+        25
+      ],
+      "passes": [
+        108,
+        68
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        18,
+        16
+      ],
+      "possessionPct": 59.84565916398714,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 3,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.916666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200140,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23179,
+      "goals": [
+        17,
+        10
+      ],
+      "shots": [
+        28,
+        76
+      ],
+      "passes": [
+        59,
+        139
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        25
+      ],
+      "possessionPct": 33.93195485624845,
+      "stuckIncidents": 0,
+      "gkGoals": 2,
+      "ownGoals": 11,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.9,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200141,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23081,
+      "goals": [
+        15,
+        9
+      ],
+      "shots": [
+        58,
+        40
+      ],
+      "passes": [
+        82,
+        86
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        21,
+        18
+      ],
+      "possessionPct": 55.90215439856373,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 17,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.9,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200142,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22837,
+      "goals": [
+        13,
+        8
+      ],
+      "shots": [
+        53,
+        37
+      ],
+      "passes": [
+        46,
+        87
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        24
+      ],
+      "possessionPct": 48.16672638241968,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 15,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.883333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200143,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23042,
+      "goals": [
+        3,
+        3
+      ],
+      "shots": [
+        34,
+        21
+      ],
+      "passes": [
+        116,
+        59
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        20
+      ],
+      "possessionPct": 65.52728193442208,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 2,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.883333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200144,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23239,
+      "goals": [
+        11,
+        9
+      ],
+      "shots": [
+        63,
+        41
+      ],
+      "passes": [
+        105,
+        62
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        16,
+        19
+      ],
+      "possessionPct": 63.132501765121205,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 10,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.866666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200145,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23247,
+      "goals": [
+        7,
+        4
+      ],
+      "shots": [
+        22,
+        27
+      ],
+      "passes": [
+        107,
+        48
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        16,
+        13
+      ],
+      "possessionPct": 62.889935256032956,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 7,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.9,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200146,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23106,
+      "goals": [
+        12,
+        12
+      ],
+      "shots": [
+        57,
+        49
+      ],
+      "passes": [
+        62,
+        113
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        21
+      ],
+      "possessionPct": 53.39295592845289,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 9,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.883333333333334,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200147,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22866,
+      "goals": [
+        10,
+        8
+      ],
+      "shots": [
+        40,
+        38
+      ],
+      "passes": [
+        79,
+        91
+      ],
+      "tackles": [
+        2,
+        0
+      ],
+      "turnovers": [
+        20,
+        18
+      ],
+      "possessionPct": 50.1572018078208,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 7,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.9,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200148,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22975,
+      "goals": [
+        5,
+        3
+      ],
+      "shots": [
+        25,
+        32
+      ],
+      "passes": [
+        76,
+        74
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        16,
+        22
+      ],
+      "possessionPct": 62.81068217874141,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 0,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.9,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200149,
+      "format": "5v5",
+      "team0Style": "tiki_taka",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23109,
+      "goals": [
+        13,
+        11
+      ],
+      "shots": [
+        49,
+        57
+      ],
+      "passes": [
+        54,
+        92
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        21
+      ],
+      "possessionPct": 49.06484880265688,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 12,
+      "firstShotSec": 5.316666666666666,
+      "firstGoalSec": 5.9,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200150,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22587,
+      "goals": [
+        9,
+        6
+      ],
+      "shots": [
+        31,
+        54
+      ],
+      "passes": [
+        97,
+        79
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        26,
+        28
+      ],
+      "possessionPct": 40.80808080808081,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 8,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 65.03333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200151,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22327,
+      "goals": [
+        2,
+        4
+      ],
+      "shots": [
+        22,
+        32
+      ],
+      "passes": [
+        75,
+        76
+      ],
+      "tackles": [
+        0,
+        2
+      ],
+      "turnovers": [
+        27,
+        27
+      ],
+      "possessionPct": 48.44175491679274,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 1,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 5.566666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200152,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22331,
+      "goals": [
+        9,
+        5
+      ],
+      "shots": [
+        34,
+        31
+      ],
+      "passes": [
+        67,
+        74
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        19
+      ],
+      "possessionPct": 46.432552954292085,
+      "stuckIncidents": 1,
+      "gkGoals": 0,
+      "ownGoals": 10,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 5.516666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200153,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22773,
+      "goals": [
+        10,
+        13
+      ],
+      "shots": [
+        82,
+        47
+      ],
+      "passes": [
+        111,
+        86
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        28,
+        33
+      ],
+      "possessionPct": 58.68707401650125,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 16,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 38.2,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200154,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22409,
+      "goals": [
+        2,
+        3
+      ],
+      "shots": [
+        21,
+        26
+      ],
+      "passes": [
+        75,
+        79
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        31,
+        37
+      ],
+      "possessionPct": 39.03115315609199,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 1,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 27.066666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200155,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22626,
+      "goals": [
+        6,
+        6
+      ],
+      "shots": [
+        24,
+        50
+      ],
+      "passes": [
+        100,
+        73
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        26,
+        26
+      ],
+      "possessionPct": 52.087823275862064,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 5,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 5.55,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200156,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22549,
+      "goals": [
+        6,
+        6
+      ],
+      "shots": [
+        41,
+        57
+      ],
+      "passes": [
+        88,
+        82
+      ],
+      "tackles": [
+        0,
+        2
+      ],
+      "turnovers": [
+        29,
+        25
+      ],
+      "possessionPct": 52.403081814846516,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 4,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 5.566666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200157,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22071,
+      "goals": [
+        3,
+        1
+      ],
+      "shots": [
+        19,
+        25
+      ],
+      "passes": [
+        71,
+        81
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        25,
+        26
+      ],
+      "possessionPct": 49.7411561691113,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 2,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 22.466666666666665,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200158,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22650,
+      "goals": [
+        9,
+        8
+      ],
+      "shots": [
+        55,
+        36
+      ],
+      "passes": [
+        86,
+        99
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        29,
+        33
+      ],
+      "possessionPct": 53.68835756011412,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 9,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 5.55,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200159,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22341,
+      "goals": [
+        3,
+        5
+      ],
+      "shots": [
+        34,
+        23
+      ],
+      "passes": [
+        72,
+        102
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        27,
+        29
+      ],
+      "possessionPct": 39.593759199293494,
+      "stuckIncidents": 1,
+      "gkGoals": 0,
+      "ownGoals": 2,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 26.033333333333335,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200160,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22195,
+      "goals": [
+        4,
+        3
+      ],
+      "shots": [
+        13,
+        48
+      ],
+      "passes": [
+        67,
+        62
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        17,
+        16
+      ],
+      "possessionPct": 48.37273564630028,
+      "stuckIncidents": 1,
+      "gkGoals": 1,
+      "ownGoals": 1,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 11.983333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200161,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22133,
+      "goals": [
+        2,
+        2
+      ],
+      "shots": [
+        18,
+        33
+      ],
+      "passes": [
+        87,
+        82
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        30,
+        27
+      ],
+      "possessionPct": 49.917654808959156,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 0,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 74.91666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200162,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22535,
+      "goals": [
+        4,
+        2
+      ],
+      "shots": [
+        37,
+        29
+      ],
+      "passes": [
+        93,
+        79
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        26,
+        35
+      ],
+      "possessionPct": 52.73457099849473,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 3,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 111.26666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200163,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22473,
+      "goals": [
+        6,
+        5
+      ],
+      "shots": [
+        29,
+        43
+      ],
+      "passes": [
+        98,
+        92
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        26,
+        28
+      ],
+      "possessionPct": 48.50562105840417,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 3,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 66.45,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200164,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22287,
+      "goals": [
+        3,
+        4
+      ],
+      "shots": [
+        41,
+        28
+      ],
+      "passes": [
+        72,
+        77
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        28,
+        31
+      ],
+      "possessionPct": 43.13509544787078,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 5,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 132.75,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200165,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22227,
+      "goals": [
+        4,
+        2
+      ],
+      "shots": [
+        25,
+        33
+      ],
+      "passes": [
+        75,
+        84
+      ],
+      "tackles": [
+        0,
+        1
+      ],
+      "turnovers": [
+        34,
+        36
+      ],
+      "possessionPct": 49.604539202200826,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 2,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 36.86666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200166,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22405,
+      "goals": [
+        3,
+        2
+      ],
+      "shots": [
+        26,
+        21
+      ],
+      "passes": [
+        71,
+        72
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        25,
+        32
+      ],
+      "possessionPct": 44.94727592267135,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 1,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 5.583333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200167,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23039,
+      "goals": [
+        9,
+        11
+      ],
+      "shots": [
+        31,
+        68
+      ],
+      "passes": [
+        108,
+        144
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        28,
+        27
+      ],
+      "possessionPct": 42.79231437675002,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 3,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 5.516666666666667,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200168,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22494,
+      "goals": [
+        1,
+        4
+      ],
+      "shots": [
+        22,
+        28
+      ],
+      "passes": [
+        70,
+        60
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        25,
+        37
+      ],
+      "possessionPct": 28.372558838257383,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 1,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 5.583333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200169,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22628,
+      "goals": [
+        5,
+        6
+      ],
+      "shots": [
+        50,
+        46
+      ],
+      "passes": [
+        103,
+        73
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        30,
+        28
+      ],
+      "possessionPct": 57.158162582027586,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 7,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 39.7,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200170,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22239,
+      "goals": [
+        6,
+        4
+      ],
+      "shots": [
+        22,
+        42
+      ],
+      "passes": [
+        70,
+        75
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        31,
+        32
+      ],
+      "possessionPct": 46.18964514252472,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 7,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 85.7,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200171,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22373,
+      "goals": [
+        3,
+        3
+      ],
+      "shots": [
+        16,
+        26
+      ],
+      "passes": [
+        82,
+        75
+      ],
+      "tackles": [
+        1,
+        0
+      ],
+      "turnovers": [
+        32,
+        26
+      ],
+      "possessionPct": 64.44715943799633,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 2,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 88.85,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200172,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22459,
+      "goals": [
+        4,
+        5
+      ],
+      "shots": [
+        22,
+        34
+      ],
+      "passes": [
+        87,
+        92
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        28,
+        30
+      ],
+      "possessionPct": 44.29145152036718,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 0,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 5.6,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200173,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22867,
+      "goals": [
+        11,
+        9
+      ],
+      "shots": [
+        51,
+        50
+      ],
+      "passes": [
+        97,
+        92
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        29,
+        28
+      ],
+      "possessionPct": 57.71105978958173,
+      "stuckIncidents": 0,
+      "gkGoals": 1,
+      "ownGoals": 14,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 12.066666666666666,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200174,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22889,
+      "goals": [
+        10,
+        12
+      ],
+      "shots": [
+        87,
+        54
+      ],
+      "passes": [
+        128,
+        94
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        21,
+        26
+      ],
+      "possessionPct": 56.714856381966904,
+      "stuckIncidents": 0,
+      "gkGoals": 3,
+      "ownGoals": 11,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 39.583333333333336,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200175,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22379,
+      "goals": [
+        4,
+        4
+      ],
+      "shots": [
+        13,
+        48
+      ],
+      "passes": [
+        83,
+        92
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        30,
+        23
+      ],
+      "possessionPct": 38.29415501905972,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 4,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 102.5,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200176,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 23081,
+      "goals": [
+        7,
+        13
+      ],
+      "shots": [
+        51,
+        60
+      ],
+      "passes": [
+        124,
+        111
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        32,
+        23
+      ],
+      "possessionPct": 57.20708807193864,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 6,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 5.583333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200177,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22603,
+      "goals": [
+        6,
+        7
+      ],
+      "shots": [
+        40,
+        51
+      ],
+      "passes": [
+        111,
+        93
+      ],
+      "tackles": [
+        1,
+        1
+      ],
+      "turnovers": [
+        28,
+        30
+      ],
+      "possessionPct": 48.94537587885344,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 5,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 5.533333333333333,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200178,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22325,
+      "goals": [
+        5,
+        5
+      ],
+      "shots": [
+        51,
+        17
+      ],
+      "passes": [
+        83,
+        70
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        26,
+        33
+      ],
+      "possessionPct": 66.2480376766091,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 4,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 29.3,
+      "nanCount": 0,
+      "fullTime": true
+    },
+    {
+      "seed": 200179,
+      "format": "5v5",
+      "team0Style": "counter",
+      "team1Style": "counter",
+      "difficulty0": "normal",
+      "difficulty1": "normal",
+      "controlPreset": "standard",
+      "ticks": 22545,
+      "goals": [
+        6,
+        4
+      ],
+      "shots": [
+        39,
+        33
+      ],
+      "passes": [
+        73,
+        71
+      ],
+      "tackles": [
+        0,
+        0
+      ],
+      "turnovers": [
+        29,
+        30
+      ],
+      "possessionPct": 56.97329376854599,
+      "stuckIncidents": 0,
+      "gkGoals": 0,
+      "ownGoals": 7,
+      "firstShotSec": 4.716666666666667,
+      "firstGoalSec": 18.166666666666668,
+      "nanCount": 0,
+      "fullTime": true
+    }
+  ],
+  "aggs": [
+    {
+      "label": "tiki_taka vs tiki_taka",
+      "format": "3v3",
+      "matches": 30,
+      "fullTime": 30,
+      "wins0": 24,
+      "wins1": 4,
+      "draws": 2,
+      "winrate0Pct": 85.71428571428571,
+      "drawPct": 6.666666666666667,
+      "avgGoals0": 16.833333333333332,
+      "avgGoals1": 10.5,
+      "avgTotalGoals": 27.333333333333332,
+      "avgPossession0Pct": 45.50337369231173,
+      "avgShots0": 43.1,
+      "avgShots1": 58.8,
+      "avgPasses0": 50,
+      "avgPasses1": 37.46666666666667,
+      "avgTackles0": 0.1,
+      "avgTackles1": 0.13333333333333333,
+      "avgTurnovers0": 22.566666666666666,
+      "avgTurnovers1": 23.333333333333332,
+      "stuckTotal": 12,
+      "gkGoalsTotal": 120,
+      "ownGoalsTotal": 378,
+      "avgFirstShotSec": 5.266666666666668,
+      "avgFirstGoalSec": 23.19333333333333,
+      "scoreDistribution": {
+        "10-15": 1,
+        "10-6": 1,
+        "13-16": 1,
+        "19-9": 1,
+        "17-10": 1,
+        "21-9": 1,
+        "21-17": 1,
+        "24-12": 1,
+        "20-16": 1,
+        "13-10": 1,
+        "15-19": 1,
+        "25-10": 1,
+        "20-10": 1,
+        "27-12": 1,
+        "8-8": 1,
+        "15-15": 1,
+        "16-7": 1,
+        "22-16": 1,
+        "19-12": 1,
+        "12-10": 1,
+        "24-8": 1,
+        "16-10": 1,
+        "15-12": 1,
+        "1-4": 1,
+        "22-9": 1,
+        "8-6": 1,
+        "18-9": 1,
+        "20-7": 1,
+        "11-6": 1,
+        "23-5": 1
+      },
+      "nanCount": 0
+    },
+    {
+      "label": "tiki_taka vs counter",
+      "format": "3v3",
+      "matches": 30,
+      "fullTime": 30,
+      "wins0": 5,
+      "wins1": 23,
+      "draws": 2,
+      "winrate0Pct": 17.857142857142858,
+      "drawPct": 6.666666666666667,
+      "avgGoals0": 7.7,
+      "avgGoals1": 11.5,
+      "avgTotalGoals": 19.2,
+      "avgPossession0Pct": 64.03464331406096,
+      "avgShots0": 74.1,
+      "avgShots1": 35.766666666666666,
+      "avgPasses0": 41.13333333333333,
+      "avgPasses1": 69.1,
+      "avgTackles0": 0.3,
+      "avgTackles1": 0.16666666666666666,
+      "avgTurnovers0": 22.7,
+      "avgTurnovers1": 22.366666666666667,
+      "stuckTotal": 16,
+      "gkGoalsTotal": 152,
+      "ownGoalsTotal": 213,
+      "avgFirstShotSec": 5.066666666666664,
+      "avgFirstGoalSec": 27.165555555555557,
+      "scoreDistribution": {
+        "13-8": 1,
+        "8-12": 1,
+        "6-9": 3,
+        "18-13": 1,
+        "10-16": 2,
+        "9-8": 1,
+        "7-12": 1,
+        "4-16": 1,
+        "2-13": 1,
+        "11-14": 1,
+        "2-3": 1,
+        "10-12": 1,
+        "6-13": 1,
+        "3-3": 1,
+        "13-18": 1,
+        "1-14": 1,
+        "8-15": 1,
+        "10-24": 1,
+        "6-11": 1,
+        "12-3": 1,
+        "9-15": 1,
+        "15-7": 1,
+        "8-17": 1,
+        "4-4": 1,
+        "7-10": 1,
+        "5-11": 1,
+        "2-10": 1
+      },
+      "nanCount": 0
+    },
+    {
+      "label": "counter vs counter",
+      "format": "3v3",
+      "matches": 30,
+      "fullTime": 30,
+      "wins0": 14,
+      "wins1": 15,
+      "draws": 1,
+      "winrate0Pct": 48.275862068965516,
+      "drawPct": 3.3333333333333335,
+      "avgGoals0": 7.8,
+      "avgGoals1": 7.833333333333333,
+      "avgTotalGoals": 15.633333333333333,
+      "avgPossession0Pct": 43.55813109890592,
+      "avgShots0": 13.766666666666667,
+      "avgShots1": 23.1,
+      "avgPasses0": 67.6,
+      "avgPasses1": 76.2,
+      "avgTackles0": 0.06666666666666667,
+      "avgTackles1": 0.13333333333333333,
+      "avgTurnovers0": 24.766666666666666,
+      "avgTurnovers1": 16.5,
+      "stuckTotal": 12,
+      "gkGoalsTotal": 324,
+      "ownGoalsTotal": 96,
+      "avgFirstShotSec": 4.466666666666668,
+      "avgFirstGoalSec": 79.49666666666667,
+      "scoreDistribution": {
+        "8-11": 1,
+        "6-2": 1,
+        "6-8": 1,
+        "6-10": 1,
+        "6-9": 2,
+        "9-6": 1,
+        "12-7": 1,
+        "9-8": 1,
+        "5-7": 1,
+        "9-7": 1,
+        "3-8": 1,
+        "13-4": 1,
+        "7-17": 1,
+        "7-2": 1,
+        "13-5": 1,
+        "10-11": 1,
+        "5-9": 1,
+        "2-12": 1,
+        "9-12": 1,
+        "3-10": 1,
+        "10-5": 1,
+        "0-5": 1,
+        "7-12": 1,
+        "12-3": 1,
+        "11-4": 1,
+        "13-9": 1,
+        "11-11": 1,
+        "5-4": 1,
+        "11-8": 1
+      },
+      "nanCount": 0
+    },
+    {
+      "label": "tiki_taka vs tiki_taka",
+      "format": "5v5",
+      "matches": 30,
+      "fullTime": 30,
+      "wins0": 11,
+      "wins1": 16,
+      "draws": 3,
+      "winrate0Pct": 40.74074074074074,
+      "drawPct": 10,
+      "avgGoals0": 5.033333333333333,
+      "avgGoals1": 5.766666666666667,
+      "avgTotalGoals": 10.8,
+      "avgPossession0Pct": 46.12274164965623,
+      "avgShots0": 35.03333333333333,
+      "avgShots1": 17.433333333333334,
+      "avgPasses0": 57,
+      "avgPasses1": 74.8,
+      "avgTackles0": 0.2,
+      "avgTackles1": 0.2,
+      "avgTurnovers0": 19.633333333333333,
+      "avgTurnovers1": 26.633333333333333,
+      "stuckTotal": 4,
+      "gkGoalsTotal": 6,
+      "ownGoalsTotal": 190,
+      "avgFirstShotSec": 5.516666666666669,
+      "avgFirstGoalSec": 67.34055555555555,
+      "scoreDistribution": {
+        "7-9": 1,
+        "5-3": 1,
+        "4-4": 2,
+        "4-8": 1,
+        "3-2": 1,
+        "4-7": 1,
+        "4-6": 1,
+        "6-5": 1,
+        "5-10": 1,
+        "4-3": 2,
+        "5-8": 1,
+        "6-4": 4,
+        "1-4": 2,
+        "5-4": 1,
+        "4-5": 2,
+        "7-12": 1,
+        "6-7": 2,
+        "8-8": 1,
+        "3-6": 1,
+        "7-8": 1,
+        "7-4": 1,
+        "9-11": 1
+      },
+      "nanCount": 0
+    },
+    {
+      "label": "tiki_taka vs counter",
+      "format": "5v5",
+      "matches": 30,
+      "fullTime": 30,
+      "wins0": 26,
+      "wins1": 1,
+      "draws": 3,
+      "winrate0Pct": 96.29629629629629,
+      "drawPct": 10,
+      "avgGoals0": 9.533333333333333,
+      "avgGoals1": 6.533333333333333,
+      "avgTotalGoals": 16.066666666666666,
+      "avgPossession0Pct": 53.28130476103429,
+      "avgShots0": 37.13333333333333,
+      "avgShots1": 39.166666666666664,
+      "avgPasses0": 79.8,
+      "avgPasses1": 80.6,
+      "avgTackles0": 0.16666666666666666,
+      "avgTackles1": 0.06666666666666667,
+      "avgTurnovers0": 19.1,
+      "avgTurnovers1": 19.4,
+      "stuckTotal": 7,
+      "gkGoalsTotal": 10,
+      "ownGoalsTotal": 209,
+      "avgFirstShotSec": 5.316666666666664,
+      "avgFirstGoalSec": 5.894444444444447,
+      "scoreDistribution": {
+        "11-8": 1,
+        "12-8": 2,
+        "7-8": 1,
+        "8-5": 1,
+        "11-9": 2,
+        "12-9": 1,
+        "11-5": 1,
+        "5-2": 1,
+        "6-4": 1,
+        "12-10": 1,
+        "7-5": 1,
+        "10-4": 1,
+        "6-6": 1,
+        "10-3": 1,
+        "10-6": 1,
+        "8-6": 1,
+        "7-4": 2,
+        "8-7": 1,
+        "7-2": 1,
+        "17-10": 1,
+        "15-9": 1,
+        "13-8": 1,
+        "3-3": 1,
+        "12-12": 1,
+        "10-8": 1,
+        "5-3": 1,
+        "13-11": 1
+      },
+      "nanCount": 0
+    },
+    {
+      "label": "counter vs counter",
+      "format": "5v5",
+      "matches": 30,
+      "fullTime": 30,
+      "wins0": 12,
+      "wins1": 12,
+      "draws": 6,
+      "winrate0Pct": 50,
+      "drawPct": 20,
+      "avgGoals0": 5.4,
+      "avgGoals1": 5.466666666666667,
+      "avgTotalGoals": 10.866666666666667,
+      "avgPossession0Pct": 49.449248181345546,
+      "avgShots0": 34.9,
+      "avgShots1": 39.1,
+      "avgPasses0": 87.46666666666667,
+      "avgPasses1": 84.03333333333333,
+      "avgTackles0": 0.16666666666666666,
+      "avgTackles1": 0.3333333333333333,
+      "avgTurnovers0": 27.466666666666665,
+      "avgTurnovers1": 28.7,
+      "stuckTotal": 3,
+      "gkGoalsTotal": 12,
+      "ownGoalsTotal": 144,
+      "avgFirstShotSec": 4.716666666666668,
+      "avgFirstGoalSec": 36.33500000000001,
+      "scoreDistribution": {
+        "9-6": 1,
+        "2-4": 1,
+        "9-5": 1,
+        "10-13": 1,
+        "2-3": 1,
+        "6-6": 2,
+        "3-1": 1,
+        "9-8": 1,
+        "3-5": 1,
+        "4-3": 1,
+        "2-2": 1,
+        "4-2": 2,
+        "6-5": 1,
+        "3-4": 1,
+        "3-2": 1,
+        "9-11": 1,
+        "1-4": 1,
+        "5-6": 1,
+        "6-4": 2,
+        "3-3": 1,
+        "4-5": 1,
+        "11-9": 1,
+        "10-12": 1,
+        "4-4": 1,
+        "7-13": 1,
+        "6-7": 1,
+        "5-5": 1
+      },
+      "nanCount": 0
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "version": "0.1",
+  "note": "Слой множителей поверх surfaces.json и physics.json. MVP: clear (все множители 1.0).",
+  "presets": {
+    "clear": {
+      "surface_mult": {
+        "mu": 1.0,
+        "e5": 1.0,
+        "a_roll": 1.0
+      },
+      "boots_grip": 1.0,
+      "a_dec_mult": 1.0,
+      "stamina_drain_mult": 1.0,
+      "wind_vel": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "rain": {
+      "surface_mult": {
+        "mu": 0.5,
+        "e5": 1.0,
+        "a_roll": 1.4
+      },
+      "boots_grip": 0.85,
+      "a_dec_mult": 1.0,
+      "stamina_drain_mult": 1.0,
+      "wind_vel": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "wind": {
+      "surface_mult": {
+        "mu": 1.0,
+        "e5": 1.0,
+        "a_roll": 1.0
+      },
+      "boots_grip": 1.0,
+      "a_dec_mult": 1.0,
+      "stamina_drain_mult": 1.0,
+      "wind_vel": [
+        4.0,
+        0.0,
+        0.0
+      ]
+    },
+    "snow_ice": {
+      "surface_mult": {
+        "mu": 0.35,
+        "e5": 1.0,
+        "a_roll": 1.0
+      },
+      "boots_grip": 0.7,
+      "a_dec_mult": 0.65,
+      "stamina_drain_mult": 1.0,
+      "wind_vel": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "heat": {
+      "surface_mult": {
+        "mu": 1.0,
+        "e5": 1.0,
+        "a_roll": 1.0
+      },
+      "boots_grip": 1.0,
+      "a_dec_mult": 1.0,
+      "stamina_drain_mult": 1.25,
+      "wind_vel": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "formula_vrel": "v_rel = v_ball - wind_vel"
+}

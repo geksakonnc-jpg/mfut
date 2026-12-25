@@ -1,0 +1,467 @@
+{
+  "note": "player.json — только карточка игрока и структура 20 статов; формулы скалирования/пресеты/коллизии/отборы/ИИ — единственный источник истины gameplay.json (stat_scaling, collision_physics, tackle_physics, ai_adaptation). Числовые базы здесь дублируют дефолтный пресет и не участвуют в расчётах.",
+  "card": {
+    "fields": [
+      "id",
+      "name",
+      "age",
+      "preferredFoot",
+      "weakFoot",
+      "workRates",
+      "preferredRoles",
+      "traits",
+      "cosmetics",
+      "mutations"
+    ],
+    "work_rate_levels": [
+      "low",
+      "med",
+      "high"
+    ],
+    "preferredRoles": [
+      "GK",
+      "DEF",
+      "MID",
+      "FWD"
+    ]
+  },
+  "stats": {
+    "scale": [
+      1,
+      99
+    ],
+    "blocks": {
+      "physical": [
+        "sprint_speed",
+        "acceleration",
+        "agility",
+        "balance",
+        "strength",
+        "stamina",
+        "jumping"
+      ],
+      "technical": [
+        "ball_control",
+        "dribbling",
+        "short_passing",
+        "long_passing",
+        "crossing",
+        "curve"
+      ],
+      "attacking": [
+        "finishing",
+        "shot_power",
+        "long_shots",
+        "volleys"
+      ],
+      "mental_def": [
+        "standing_tackle",
+        "sliding_tackle",
+        "interceptions",
+        "positioning"
+      ],
+      "goalkeeping": [
+        "gk_reflexes",
+        "gk_diving",
+        "gk_handling",
+        "gk_positioning"
+      ]
+    },
+    "default": {
+      "sprint_speed": 75,
+      "acceleration": 75,
+      "agility": 75,
+      "balance": 75,
+      "strength": 75,
+      "stamina": 75,
+      "jumping": 75,
+      "ball_control": 75,
+      "dribbling": 75,
+      "short_passing": 75,
+      "long_passing": 75,
+      "crossing": 75,
+      "curve": 75,
+      "finishing": 75,
+      "shot_power": 75,
+      "long_shots": 75,
+      "volleys": 75,
+      "standing_tackle": 75,
+      "sliding_tackle": 75,
+      "interceptions": 75,
+      "positioning": 75,
+      "gk_reflexes": 70,
+      "gk_diving": 70,
+      "gk_handling": 70,
+      "gk_positioning": 70
+    },
+    "map": {
+      "sprint_speed": "speeds.sprint (4.6..8.2 m/s)",
+      "acceleration": "accel (a0 3.6..6.0)",
+      "agility": "omega_max(v) turn + a_lat",
+      "balance": "STUMBLE порог (120 Н·с) и восстановление",
+      "strength": "mass (68..86 кг), shoulder_charge force, J_cap",
+      "stamina": "stamina.max, drain/regen, fatigue",
+      "jumping": "v_y head/jump (до 6.5 м/с), выпрыгивание в header",
+      "ball_control": "trap_max_rel_speed (3.0..5.5), dribble.lose_dist",
+      "dribbling": "d_touch, knock_on, смена направления",
+      "short_passing": "pass.ground/through точность и скорость",
+      "long_passing": "pass.lofted/chipped_through dmax",
+      "crossing": "pass.lofted/driven_cross точность",
+      "curve": "omega_side при finesse/curl (150..250 рад/с)",
+      "finishing": "shot.normal/finesse σ_angle, targetY",
+      "shot_power": "kick.u_foot_max, v_ball_max",
+      "long_shots": "shot.power σ_angle на дистанции > 18 м",
+      "volleys": "shot.volley/header σ_angle",
+      "standing_tackle": "def.standing_tackle success chance/radius",
+      "sliding_tackle": "def.slide v0/reach/foul chance",
+      "interceptions": "автоперехват катящегося мяча (радиус 0.9..1.5)",
+      "positioning": "AI: якоря, открывание, задержка решения",
+      "gk_reflexes": "gk.react_s (0.38..0.20 с)",
+      "gk_diving": "gk.dive_speed, reach_max (2.0..2.6)",
+      "gk_handling": "gk.catch_speed (18..23), parry_speed",
+      "gk_positioning": "gk_bisector stepOut и точность lineZ"
+    },
+    "foot": {
+      "preferred": [
+        "left",
+        "right",
+        "both"
+      ],
+      "weak_foot_penalty": {
+        "1": [
+          0.95,
+          0.7
+        ],
+        "2": [
+          0.97,
+          0.78
+        ],
+        "3": [
+          0.98,
+          0.85
+        ],
+        "4": [
+          0.99,
+          0.92
+        ],
+        "5": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "traits": [
+      "finesse_shot",
+      "speed_dribbler",
+      "mut_grasshopper",
+      "mut_graviton"
+    ],
+    "active_modifiers": []
+  },
+  "mass": 75.0,
+  "gk_mass": 80.0,
+  "collider": {
+    "shape": "capsule",
+    "r": 0.32,
+    "height": 1.8,
+    "half": 0.9,
+    "shoulder": 0.35,
+    "duel_trigger_r": 0.35,
+    "note": "0.32 — коллидер капсулы (единый радиус для M05/M07); триггер силовой борьбы 0.35 (зона контакта плечом) — gameplay.collision_physics.player_cylinder_radius_m"
+  },
+  "_reference_defaults": {
+    "note": "Справочные значения дефолтного пресета (ядро НЕ читает; формулы — gameplay.json; канонические базы: gameplay.stat_scaling / collision_physics / tackle_physics / ai_adaptation)",
+    "speeds": {
+      "walk": 1.3,
+      "jog": 2.6,
+      "run": 4.6,
+      "sprint": 7.4,
+      "sprint_max": 8.2
+    },
+    "accel": {
+      "walk": 6.0,
+      "jog": 5.0,
+      "run": 4.2,
+      "sprint": 3.6,
+      "formula": "a(v)=a0*(1-v/vmax)",
+      "Kp": 8.0
+    },
+    "decel": {
+      "walk": 8.0,
+      "jog": 7.0,
+      "run": 6.0,
+      "sprint": 5.0,
+      "brake_mult": 1.45
+    },
+    "omega": {
+      "base_deg_s": 420.0,
+      "v_ref": 3.2,
+      "exp": 1.5,
+      "standstill_deg_s": 540.0,
+      "formula": "omega_max(v)=420/(1+(v/3.2)^1.5)"
+    },
+    "a_lat": 6.5,
+    "strafe": {
+      "jog": 0.85,
+      "run": 0.75,
+      "sprint": 0.6
+    },
+    "backpedal": {
+      "jog": 0.8,
+      "run": 0.55,
+      "sprint": 0.4
+    },
+    "stamina": {
+      "max": 100.0,
+      "drain_sprint": 7.0,
+      "drain_run": 1.2,
+      "drain_jog": 0.3,
+      "regen": [
+        0.8,
+        2.5
+      ],
+      "sprint_low": 10.0,
+      "sprint_low_mult": 0.8,
+      "fatigue": "f = clamp(0.75 + 0.25*st/100, 0.75, 1.0)"
+    },
+    "kick": {
+      "u_foot": "8 + 18*charge^1.25 + 0.55*v_run",
+      "v_ball_mult": 1.3,
+      "v_ball_max": 36.0,
+      "windup": [
+        0.15,
+        0.45
+      ],
+      "contact_delay": 0.09,
+      "contact_ms": [
+        8,
+        13
+      ],
+      "windup_speed_mult": 0.65,
+      "windup_turn_mult": 0.6,
+      "sigma_angle_deg": [
+        2,
+        6
+      ],
+      "sigma_v": 0.04,
+      "k_spin": 0.3,
+      "offset_max_R": [
+        0.04,
+        0.08
+      ]
+    },
+    "diffuse": {
+      "gk": {
+        "react_s": 0.28,
+        "react_range": [
+          0.22,
+          0.4
+        ],
+        "reach_max": 2.45,
+        "catch_speed": 18.0,
+        "parry_speed": 22.0,
+        "cross_claim_height": 2.15
+      }
+    }
+  },
+  "com_height": 1.0,
+  "I_yy": 11.0,
+  "shot_assist": {
+    "enabled": true,
+    "horizontal_cone_deg": 40.0,
+    "post_margin_m": 0.25,
+    "elevation_solver": true,
+    "safe_charge_cap": 0.85,
+    "min_target_y": 0.15,
+    "crossbar_margin_m": 0.2,
+    "overcharge_max_y_add": 1.5,
+    "drag_time_factor": 0.92,
+    "k_drag_comp": 0.005,
+    "target_z_half": "goal.half_width - 0.25",
+    "low_driven_target_y": 0.15
+  },
+  "pass": {
+    "speed": [
+      6.5,
+      16.0
+    ],
+    "max": 21.0,
+    "charge_max": 0.25
+  },
+  "tackle": {
+    "v0_extra": 1.8,
+    "v_max": 8.8,
+    "decel": 4.2,
+    "duration_s": 0.9,
+    "recovery_s": 0.9
+  },
+  "dribble": {
+    "touch_step_s": [
+      0.27,
+      0.36
+    ],
+    "knock_on_speed": [
+      8.5,
+      11.5
+    ],
+    "lose_dist": 1.65,
+    "lose_speed": 8.0,
+    "lose_angle_deg": 80.0,
+    "attached_dist": 0.45,
+    "trap_max_rel_speed": 4.5,
+    "pickup_priority_over_bounce": true,
+    "bounce_e_block": 0.3,
+    "bounce_e_foot": 0.6
+  },
+  "gk": {
+    "react_s": 0.28,
+    "react_range": [
+      0.22,
+      0.4
+    ],
+    "react_blocked_add": 0.08,
+    "react_spin_add": 0.06,
+    "dive_side": 2.0,
+    "dive_up": 2.5,
+    "dive_speed": [
+      4.5,
+      6.8,
+      7.6
+    ],
+    "shuffle_speed": 3.5,
+    "rush_speed": [
+      6.0,
+      7.0
+    ],
+    "reach_max": 2.45,
+    "catch_speed": 18.0,
+    "parry_speed": 22.0,
+    "catch_impulse_max": 8.4,
+    "parry_e": 0.35,
+    "parry_speed_mult": [
+      0.55,
+      0.7
+    ],
+    "parry_vy_min": 2.5,
+    "punch_impulse": [
+      6.0,
+      9.0
+    ],
+    "smother_radius": 1.4,
+    "cross_claim_height": 2.15,
+    "cross_claim_radius": 1.5,
+    "rush_race_margin_s": 0.15,
+    "hold_s": 2.0,
+    "hand_radius": 0.28,
+    "hand_reach": 1.15,
+    "hand_hitbox": 0.39
+  },
+  "assist_pass": {
+    "cone_deg": {
+      "ground": 22.0,
+      "driven": 22.0,
+      "through": 28.0,
+      "lofted": 28.0
+    },
+    "dmax": {
+      "ground": 26.0,
+      "driven": 26.0,
+      "through": 28.0,
+      "lofted": 34.0
+    },
+    "corridor": 0.9,
+    "weights": [
+      0.55,
+      0.35,
+      0.1
+    ],
+    "score_max": 0.9,
+    "t_fly": "d / clamp(11 + 0.32*d, 12, 26)",
+    "lead": {
+      "ground": 0.65,
+      "through": [
+        3.5,
+        8.0
+      ]
+    },
+    "v_arrive": {
+      "ground": 3.5,
+      "driven": 8.5
+    },
+    "loft_angle_deg": 26.0,
+    "drag_comp": 0.0042,
+    "backspin": 18.0,
+    "magnet_radius": 0.55,
+    "magnet_speed": 2.2,
+    "magnet_off_radius": 3.0,
+    "trap_speed_mult": 0.3
+  },
+  "error_model": {
+    "formula": "sigma_final = sigma_base(stat) * M_weak_foot * M_duel_balance * M_body_angle * M_fatigue",
+    "M_weak_foot": {
+      "1": [
+        0.95,
+        0.7
+      ],
+      "2": [
+        0.97,
+        0.78
+      ],
+      "3": [
+        0.98,
+        0.85
+      ],
+      "4": [
+        0.99,
+        0.92
+      ],
+      "5": [
+        1.0,
+        1.0
+      ]
+    },
+    "M_duel_balance": {
+      "per_contact": 0.12,
+      "max": 0.6,
+      "decay_s": 0.4
+    },
+    "M_body_angle": {
+      "max_deg": 75.0,
+      "penalty_at_90": 0.35,
+      "linear_to_max": true
+    },
+    "M_fatigue": "1 + 0.10*(0.40-E)/0.40 при E<0.40, иначе 1.0"
+  },
+  "first_touch": {
+    "directional_trap": true,
+    "angle_fwd_deg": 45.0,
+    "angle_back_deg": 120.0,
+    "push_through_speed_mult": 1.05,
+    "cushion_speed_mult": 0.55,
+    "angle_gain": "clamp((180 - angle_between(v_ball, stick)) / 180, 0, 1)"
+  },
+  "locomotion_reference": {
+    "sprint30_m": 30.0,
+    "sprint30_s": [4.81, 5.11],
+    "sprint30_tol_s": 0.15,
+    "reach90_s": [2.70, 2.98],
+    "reach90_tol_s": 0.15,
+    "turn180_s": [
+      0.3,
+      0.4
+    ],
+    "brake_mult": 1.45,
+    "dribble_touch_dist_m": [
+      0.9,
+      1.2
+    ],
+    "dribble_lose_dist_m": 1.65
+  },
+  "cooldowns_ticks": {
+    "kick": 15,
+    "pass": 12,
+    "tackle": 30,
+    "slide_recover": 48
+  },
+  "surface": "grass_dry"
+}

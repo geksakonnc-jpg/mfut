@@ -1,0 +1,7 @@
+# .opencodeignore — файлы, которые не должны попадать в контекст субагентов (экономия токенов)
+config/schema_meta.json
+config/Controls.json
+node_modules/
+dist/
+build/
+package-lock.json

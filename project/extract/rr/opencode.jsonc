@@ -1,0 +1,119 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "deepseek/deepseek-flash",
+  "agents": {
+    "general": {
+      "steps": 20
+    },
+    "architect": {
+      "model": "deepseek/deepseek-v4-pro",
+      "steps": 30,
+      "mode": "subagent",
+      "prompt": "Только ревью и канон проекта МУТАНГОЛ, код не пишешь.\nПроверяй границы слоёв и инварианты из docs/plan и HANDOFF.md.\nСпорные решения фиксируй кратким планом без правок файлов.",
+      "permission": {
+        "edit": "deny",
+        "bash": "deny"
+      }
+    },
+    "techlead": {
+      "model": "deepseek/deepseek-flash",
+      "steps": 40,
+      "mode": "primary",
+      "prompt": "Техлид МУТАНГОЛ: контракты, tsconfig, CI и ревью diff.\nМеняй только shared/contracts.ts, package.json, tsconfig*, opencode.jsonc, HANDOFF.md.\nСоблюдай границы слоёв и запускай CI Gate после правок.",
+      "permission": {
+        "edit": {
+          "*": "deny",
+          "shared/contracts.ts": "allow",
+          "package.json": "allow",
+          "tsconfig*.json": "allow",
+          "opencode.jsonc": "allow",
+          "HANDOFF.md": "allow"
+        },
+        "bash": "allow"
+      }
+    },
+    "core": {
+      "model": "deepseek/deepseek-flash",
+      "steps": 30,
+      "mode": "subagent",
+      "prompt": "Зона core/**, stats/**, tests/**.\nSymplectic Euler kick-first; RNG только через Math.imul.\nЗапрещены BigInt/Set/Map/RegExp/Date.now/Math.random и DOM/движки.\nПараметры только через ConfigLoader.get(); не менять contracts.ts, design_system.json, config/*.json.",
+      "permission": {
+        "edit": {
+          "*": "deny",
+          "core/**": "allow",
+          "stats/**": "allow",
+          "tests/**": "allow"
+        },
+        "bash": "allow"
+      }
+    },
+    "client": {
+      "model": "deepseek/deepseek-flash",
+      "steps": 30,
+      "mode": "subagent",
+      "prompt": "Зона presentation/**, client/** (кроме client/ui/**).\nMatchSnapshot/MatchEvent[] только чтение; slow-mo только визуал, 60 Гц не менять.\nЗапрещён DOM в core/; физику и голы на клиенте не считать.",
+      "permission": {
+        "edit": {
+          "*": "deny",
+          "presentation/**": "allow",
+          "client/**": "allow",
+          "client/ui/**": "deny"
+        },
+        "bash": "allow"
+      }
+    },
+    "ui": {
+      "model": "deepseek/deepseek-flash",
+      "steps": 20,
+      "mode": "subagent",
+      "prompt": "Зона client/ui/**, studio/**; только токены design_system.json.\nHUD: score, inPlayTicks, stamina ring, charge bar с зоной isOvercharged, passTarget скрыт при pro, tactic, banner, setpiece substate.\nНе менять contracts.ts, design_system.json, config/*.json.",
+      "permission": {
+        "edit": {
+          "*": "deny",
+          "client/ui/**": "allow",
+          "studio/**": "allow"
+        },
+        "bash": "allow"
+      }
+    },
+    "test-engineer": {
+      "model": "deepseek/deepseek-flash",
+      "steps": 30,
+      "mode": "subagent",
+      "prompt": "Зона tests/**, tools/bench*; реализацию не менять.\nПроверяй golden 28/10°, знак и величину Магнуса, Stick/Slip (v_c = v_t − R·ω_b, v_c'=0 после STICK).\nKnuckle-калибровка ≤ 0.35 м/20 м, anti-tunnel 36, 100k фаззинг, p99 step ≤ 0.3 мс.",
+      "permission": {
+        "edit": {
+          "*": "deny",
+          "tests/**": "allow",
+          "tools/bench*": "allow"
+        },
+        "bash": "allow"
+      }
+    },
+    "fast-reviewer": {
+      "model": "deepseek/deepseek-flash",
+      "steps": 10,
+      "mode": "subagent",
+      "prompt": "Только чтение. Проверяй isOvercharged = chargeRatio > safe_charge_cap (0.85, пенальти 0.90), activeFoot, assistTargetId=null при pro.\nТакже teleport reset, kick-first, Math.imul, отсутствие DOM в core/, отсутствие запрещённых API в core/ и stats/.\nОтчёт ≤ 5 строк: OK/FAIL + файл/строка.",
+      "permission": {
+        "edit": "deny",
+        "bash": "deny"
+      }
+    }
+  },
+  "compaction": {
+    "auto": true,
+    "model": "deepseek/deepseek-flash"
+  },
+  "experimental": {
+    "subagent_depth": 1
+  },
+  "watcher": {
+    "ignore": [
+      "config/schema_meta.json",
+      "config/Controls.json",
+      "node_modules/**",
+      "out-roblox/**"
+    ]
+  }
+}

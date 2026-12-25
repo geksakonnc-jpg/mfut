@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "schema": "mutangol.tutorial/1",
+  "steps": [
+    { "id": "move", "trigger": "kickoff", "title": "Движение", "text": "Ведите игрока стиком или клавишами (WASD)." },
+    { "id": "pass", "trigger": "has_ball", "title": "Пас", "text": "Нажмите «пас», чтобы отдать мяч партнёру." },
+    { "id": "shot", "trigger": "shot_charged", "title": "Удар", "text": "Удерживайте «удар» для зарядки и отпустите для удара." },
+    { "id": "tackle", "trigger": "opponent_ball", "title": "Отбор", "text": "Подойдите к сопернику с мячом и нажмите «отбор»." },
+    { "id": "goal", "trigger": "goal", "title": "Гол!", "text": "Забейте мяч в ворота соперника." },
+    { "id": "foul", "trigger": "foul", "title": "Фол", "text": "Не атакуйте соперника сзади — это фол." }
+  ]
+}

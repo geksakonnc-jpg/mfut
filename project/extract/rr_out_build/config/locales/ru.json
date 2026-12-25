@@ -1,0 +1,36 @@
+{
+  "lang": "ru",
+  "version": "1.0",
+  "locale": "ru-RU",
+  "fallback": "en",
+  "rtl": false,
+  "ui": {
+    "menu.quick_match": "Быстрый матч",
+    "menu.settings": "Настройки"
+  },
+  "meme": {
+    "sit": {
+      "sit_scorpion_clearance": { "displayName": "Удар скорпиона", "description": "Отбор на линии ворот пятками через спину." },
+      "sit_hand_of_fate": { "displayName": "Божественная рука", "description": "Гол рукой в прыжке — спорный эпизод эпохи." },
+      "sit_center_circle_goal": { "displayName": "Удар с центра", "description": "Мяч залетел из центрального круга за спину вышедшему вратарю." },
+      "sit_free_kick_arc": { "displayName": "Пушка со штрафного", "description": "Мощный удар по невероятной дуге со штрафного." },
+      "sit_panenka": { "displayName": "Паненка", "description": "Дерзкий черпачок с точки в решающий момент." },
+      "sit_double_scorpion_save": { "displayName": "Двойной сейв скорпионом", "description": "Кипер отбивает в упор ударом пяток через спину." },
+      "sit_butterfly_goalkeeping": { "displayName": "Сквозь перчатки", "description": "Мяч проходит мимо вытянутых перчаток вратаря." },
+      "sit_gk_fake_pass_loss": { "displayName": "Финт вратаря в никуда", "description": "Вратарь хитрил в своей штрафной и потерял мяч." },
+      "sit_slalom_five": { "displayName": "Слалом мимо пятерых", "description": "Проход с центра поля сквозь пятерых защитников." },
+      "sit_back_pass_nowhere": { "displayName": "Пас в никуда", "description": "Пас спиной или плечом ушёл в аут." },
+      "sit_kung_fu_tackle": { "displayName": "Подкат кунг-фу", "description": "Дерзкий подкат двумя ногами в стиле боевых искусств." },
+      "sit_rolling_simulation": { "displayName": "Три переката", "description": "Симуляция с чередой перекатов по газону." },
+      "sit_face_mask": { "displayName": "Маска на лице", "description": "Празднование с ладонями-маской у лица." },
+      "sit_cradle_celebration": { "displayName": "Качание колыбельки", "description": "Празднование с раскачиванием воображаемого младенца." }
+    },
+    "com": {
+      "com_round_ball": { "caption": "Мяч круглый, поле ровное — забивать надо!" },
+      "com_goal_common": { "caption": "Гол! Мяч в сетке!" },
+      "com_why_always_me": { "caption": "Почему всегда я?.." }
+    }
+  },
+  "commentary": {},
+  "settings": { "language": "Язык" }
+}

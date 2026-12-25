@@ -1,0 +1,489 @@
+{
+  "field": {
+    "length": 60.0,
+    "width": 40.0,
+    "half_x": 30.0,
+    "half_z": 20.0,
+    "has_perimeter_boards": false,
+    "boards_offset_x": 4.0,
+    "boards_offset_z": 3.5,
+    "boards_height": 1.0,
+    "corner_arc_radius": 1.0,
+    "center_circle_radius": 4.0,
+    "corner_flags": true
+  },
+  "goal": {
+    "width": 5.0,
+    "height": 2.0,
+    "half_width": 2.5,
+    "post_r": 0.06,
+    "line_x": 30.0,
+    "depth_x": 1.8,
+    "net_depth": 1.0
+  },
+  "goal_option_11v11": {
+    "field": [
+      105.0,
+      68.0
+    ],
+    "goal": [
+      7.32,
+      2.44
+    ]
+  },
+  "penalty_box": {
+    "depth": 12.0,
+    "width": 8.0,
+    "half_z": 8.0
+  },
+  "penalty_area_11v11": {
+    "depth": 16.5,
+    "width": 40.3
+  },
+  "penalty_spot": 9.0,
+  "gk_area": {
+    "depth": 4.0,
+    "width": 2.5,
+    "half_z": 4.0
+  },
+  "team_size": 3,
+  "team_size_with_gk": 4,
+  "half_time_s": 180.0,
+  "halves": 2,
+  "gk_hold_s": 2.0,
+  "out_dead_timeout_s": 5.0,
+  "setpiece_safe_radius": 3.0,
+  "border_height": 1.0,
+  "corner_radius": 1.0,
+  "kickoff_circle_r": 4.0,
+  "kickoff_player_dist": 1.0,
+  "rhb_rebound_speed": 24.0,
+  "rhb_rebound_delay_s": 0.15,
+  "offside": false,
+  "cards": false,
+  "overtime": false,
+  "foul": {
+    "tackle_rel_speed": 4.5,
+    "strength_clean_min": 1.15,
+    "back_angle_deg": 90.0,
+    "capsule_contact": 0.6
+  },
+  "ai": {
+    "roles": [
+      "chaser",
+      "cover",
+      "marker"
+    ],
+    "difficulty_presets": {
+      "easy": {
+        "decision_ticks": 24,
+        "error_mult": 1.6,
+        "tackle_chance": 0.45,
+        "use_finesse": false
+      },
+      "normal": {
+        "decision_ticks": 12,
+        "error_mult": 1.0,
+        "tackle_chance": 0.65,
+        "use_finesse": true
+      },
+      "hard": {
+        "decision_ticks": 5,
+        "error_mult": 0.65,
+        "tackle_chance": 0.85,
+        "use_finesse": true
+      }
+    },
+    "decision_thresholds": {
+      "shoot_max_dist": 18.0,
+      "shoot_max_angle_deg": 50.0,
+      "shoot_lane_min_clear": 0.8,
+      "pass_pressure_dist": 3.0,
+      "pass_cone_deg": 45.0,
+      "through_lead_min": 4.0,
+      "sprint_open_space_dist": 5.0
+    },
+    "separation_radius": 1.8,
+    "separation_speed": 2.5,
+    "support_zone": {
+      "dist_to_ball": [
+        8.0,
+        16.0
+      ],
+      "spread_z": true,
+      "far_post": true
+    },
+    "setpiece_taker": "nearest_outfield_to_spot",
+    "gk_bisector_step_out": [
+      1.4,
+      2.4
+    ],
+    "gk_bisector_k": 0.035,
+    "gk_forecast_horizon_s": 1.5,
+    "gk_rush_margin_s": 0.15,
+    "gk_react_sigma": 0.05,
+    "anchors_team_0": [
+      {
+        "slot": 0,
+        "role": "GK",
+        "x": -28.5,
+        "z": 0.0
+      },
+      {
+        "slot": 1,
+        "role": "DEF",
+        "x": -18.0,
+        "z": 0.0
+      },
+      {
+        "slot": 2,
+        "role": "MID",
+        "x": -2.0,
+        "z": 0.0
+      },
+      {
+        "slot": 3,
+        "role": "FWD",
+        "x": 15.0,
+        "z": 0.0
+      }
+    ],
+    "anchors_team_1": [
+      {
+        "slot": 0,
+        "role": "GK",
+        "x": 28.5,
+        "z": 0.0
+      },
+      {
+        "slot": 1,
+        "role": "DEF",
+        "x": 18.0,
+        "z": 0.0
+      },
+      {
+        "slot": 2,
+        "role": "MID",
+        "x": 2.0,
+        "z": 0.0
+      },
+      {
+        "slot": 3,
+        "role": "FWD",
+        "x": -15.0,
+        "z": 0.0
+      }
+    ],
+    "anchor_push": {
+      "attack_x": 0.65,
+      "defend_x": 0.5,
+      "compress_z": 0.45
+    }
+  },
+  "field_bounds_guard": {
+    "clamp_players": true,
+    "clamp_margin_m": 0.05,
+    "note": "позиция игрока всегда внутри [−half_x+margin, +half_x−margin] × [−half_z+margin, +half_z−margin]"
+  },
+  "goal_corner_balls": {
+    "count": 4,
+    "radius_m": 0.06,
+    "centers": "±(line_x, goal.height, ±half_width)",
+    "note": "сферы-стыки ворот для крестовины (anti-tunnel с штангами и перекладиной)"
+  },
+  "formats": {
+    "3v3": {
+      "outfield_players": 3,
+      "total_per_team": 4,
+      "field": [
+        60.0,
+        40.0
+      ],
+      "goal": [
+        5.0,
+        2.0
+      ],
+      "penalty_box": [
+        12.0,
+        8.0
+      ],
+      "penalty_spot": 9.0,
+      "offside": false,
+      "ball_preset": "standard",
+      "default_rule_set": "arcade_3v3",
+      "formation_uv": [
+        {
+          "slot": 0,
+          "role": "GK",
+          "u": 0.03,
+          "v": 0.0
+        },
+        {
+          "slot": 1,
+          "role": "DEF",
+          "u": 0.25,
+          "v": 0.0
+        },
+        {
+          "slot": 2,
+          "role": "MID",
+          "u": 0.5,
+          "v": 0.0
+        },
+        {
+          "slot": 3,
+          "role": "FWD",
+          "u": 0.78,
+          "v": 0.0
+        }
+      ]
+    },
+    "5v5": {
+      "outfield_players": 5,
+      "total_per_team": 6,
+      "field": [
+        75.0,
+        48.0
+      ],
+      "goal": [
+        5.0,
+        2.0
+      ],
+      "penalty_box": [
+        14.0,
+        10.0
+      ],
+      "penalty_spot": 10.0,
+      "offside": false,
+      "ball_preset": "futsal_low_bounce",
+      "default_rule_set": "futsal_5v5",
+      "formation_uv": [
+        {
+          "slot": 0,
+          "role": "GK",
+          "u": 0.03,
+          "v": 0.0
+        },
+        {
+          "slot": 1,
+          "role": "DEF",
+          "u": 0.24,
+          "v": -0.25
+        },
+        {
+          "slot": 2,
+          "role": "DEF",
+          "u": 0.24,
+          "v": 0.25
+        },
+        {
+          "slot": 3,
+          "role": "MID",
+          "u": 0.52,
+          "v": 0.0
+        },
+        {
+          "slot": 4,
+          "role": "FWD",
+          "u": 0.78,
+          "v": -0.22
+        },
+        {
+          "slot": 5,
+          "role": "FWD",
+          "u": 0.78,
+          "v": 0.22
+        }
+      ],
+      "post_r": 0.04
+    },
+    "11v11": {
+      "outfield_players": 11,
+      "total_per_team": 12,
+      "field": [
+        105.0,
+        68.0
+      ],
+      "goal": [
+        7.32,
+        2.44
+      ],
+      "penalty_box": [
+        16.5,
+        40.3
+      ],
+      "penalty_spot": 11.0,
+      "offside": true,
+      "ball_preset": "standard",
+      "default_rule_set": "classic_11v11",
+      "formation_uv": [
+        {
+          "slot": 0,
+          "role": "GK",
+          "u": 0.02,
+          "v": 0.0
+        },
+        {
+          "slot": 1,
+          "role": "DEF",
+          "u": 0.22,
+          "v": -0.36
+        },
+        {
+          "slot": 2,
+          "role": "DEF",
+          "u": 0.2,
+          "v": -0.12
+        },
+        {
+          "slot": 3,
+          "role": "DEF",
+          "u": 0.2,
+          "v": 0.12
+        },
+        {
+          "slot": 4,
+          "role": "DEF",
+          "u": 0.22,
+          "v": 0.36
+        },
+        {
+          "slot": 5,
+          "role": "MID",
+          "u": 0.48,
+          "v": -0.32
+        },
+        {
+          "slot": 6,
+          "role": "MID",
+          "u": 0.45,
+          "v": 0.0
+        },
+        {
+          "slot": 7,
+          "role": "MID",
+          "u": 0.48,
+          "v": 0.32
+        },
+        {
+          "slot": 8,
+          "role": "FWD",
+          "u": 0.76,
+          "v": -0.3
+        },
+        {
+          "slot": 9,
+          "role": "FWD",
+          "u": 0.8,
+          "v": 0.0
+        },
+        {
+          "slot": 10,
+          "role": "FWD",
+          "u": 0.76,
+          "v": 0.3
+        }
+      ]
+    }
+  },
+  "restart": {
+    "kickoff_team": "conceding",
+    "initial_kickoff_team": "seed_alternating",
+    "retreat": "own_half",
+    "dist_m": {
+      "3": 3.0,
+      "5": 4.5,
+      "11": 9.15
+    },
+    "wall_dist_m": {
+      "3": 3.0,
+      "5": 5.0,
+      "11": 9.15
+    },
+    "type": {
+      "3": "goal_line",
+      "5": "corner_or_goal_kick",
+      "11": "corner_or_goal_kick"
+    }
+  },
+  "rule_set": {
+    "offside_enabled": false,
+    "gk_backpass_limit": 0,
+    "gk_can_catch_backpass": true,
+    "restart_timeout_sec": 5.0,
+    "turnover_on_timeout": false,
+    "forbid_slide_tackles": false,
+    "auto_forbid_slide_on_hard": false,
+    "free_kick_wall_allowed": true,
+    "board_over_top_rule": "roll_in_opponent",
+    "allow_draws": true,
+    "accumulated_fouls_limit": 0
+  },
+  "rule_set_presets": {
+    "arcade_3v3": {
+      "offside_enabled": false,
+      "gk_backpass_limit": 0,
+      "gk_can_catch_backpass": true,
+      "restart_timeout_sec": 5.0,
+      "turnover_on_timeout": false,
+      "forbid_slide_tackles": false,
+      "auto_forbid_slide_on_hard": false,
+      "free_kick_wall_allowed": true,
+      "board_over_top_rule": "roll_in_opponent",
+      "allow_draws": true,
+      "accumulated_fouls_limit": 0
+    },
+    "futsal_5v5": {
+      "offside_enabled": false,
+      "gk_backpass_limit": 1,
+      "gk_can_catch_backpass": false,
+      "restart_timeout_sec": 4.0,
+      "turnover_on_timeout": true,
+      "forbid_slide_tackles": true,
+      "auto_forbid_slide_on_hard": true,
+      "free_kick_wall_allowed": true,
+      "board_over_top_rule": "roll_in_opponent",
+      "allow_draws": true,
+      "accumulated_fouls_limit": 5
+    },
+    "street_5v5": {
+      "offside_enabled": false,
+      "gk_backpass_limit": 0,
+      "gk_can_catch_backpass": true,
+      "restart_timeout_sec": 5.0,
+      "turnover_on_timeout": false,
+      "forbid_slide_tackles": true,
+      "auto_forbid_slide_on_hard": true,
+      "free_kick_wall_allowed": true,
+      "board_over_top_rule": "roll_in_opponent",
+      "allow_draws": true,
+      "accumulated_fouls_limit": 0
+    },
+    "beach_3v3": {
+      "offside_enabled": false,
+      "gk_backpass_limit": 1,
+      "gk_can_catch_backpass": false,
+      "restart_timeout_sec": 4.0,
+      "turnover_on_timeout": true,
+      "forbid_slide_tackles": false,
+      "auto_forbid_slide_on_hard": false,
+      "free_kick_wall_allowed": false,
+      "board_over_top_rule": "roll_in_opponent",
+      "allow_draws": false,
+      "accumulated_fouls_limit": 0
+    },
+    "classic_11v11": {
+      "offside_enabled": true,
+      "gk_backpass_limit": 0,
+      "gk_can_catch_backpass": false,
+      "restart_timeout_sec": 5.0,
+      "turnover_on_timeout": false,
+      "forbid_slide_tackles": false,
+      "auto_forbid_slide_on_hard": false,
+      "free_kick_wall_allowed": true,
+      "board_over_top_rule": "roll_in_opponent",
+      "allow_draws": true,
+      "accumulated_fouls_limit": 0
+    }
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "version": "0.1",
+  "note": "Гибридная физика (PES 6/2018 + FIFA 18) и пресеты; все размеры берутся из stadium/goal динамически.",
+  "gameplay_presets": {
+    "default_control": "standard",
+    "default_tempo": "normal",
+    "dynamic_stadium_scaling": true,
+    "v2_modifiers": {
+      "lunar_hour_first_touch_bonus": 0.25
+    },
+    "control_presets": {
+      "rookie": {
+        "ball_assist": {
+          "dribble_magnet_force": 18.0,
+          "dribble_leash_radius_m": 0.65,
+          "dribble_target_offset_m": 0.45,
+          "first_touch_damping": 0.85,
+          "turn_slip_angle_deg": 160.0,
+          "turn_slip_speed_threshold_mps": 7.5,
+          "slip_cooldown_sec": 0.15
+        },
+        "aim_assist": {
+          "pass_cone_assist_deg": 28.0,
+          "pass_power_auto_scale": 0.9,
+          "shot_goal_assist_weight": 0.85,
+          "shot_elevation_solver_weight": 0.9
+        },
+        "player_inertia": {
+          "turn_acceleration_mult": 1.35,
+          "sprint_braking_decel_mult": 1.4,
+          "drift_slip_factor": 0.05
+        }
+      },
+      "standard": {
+        "ball_assist": {
+          "dribble_magnet_force": 6.5,
+          "dribble_leash_radius_m": 0.85,
+          "dribble_target_offset_m": 0.45,
+          "first_touch_damping": 0.55,
+          "turn_slip_angle_deg": 115.0,
+          "turn_slip_speed_threshold_mps": 5.8,
+          "slip_cooldown_sec": 0.25
+        },
+        "aim_assist": {
+          "pass_cone_assist_deg": 14.0,
+          "pass_power_auto_scale": 0.45,
+          "shot_goal_assist_weight": 0.45,
+          "shot_elevation_solver_weight": 0.55
+        },
+        "player_inertia": {
+          "turn_acceleration_mult": 1.0,
+          "sprint_braking_decel_mult": 1.0,
+          "drift_slip_factor": 0.25
+        }
+      },
+      "pro": {
+        "ball_assist": {
+          "dribble_magnet_force": 0.0,
+          "dribble_leash_radius_m": 1.05,
+          "dribble_target_offset_m": 0.45,
+          "first_touch_damping": 0.2,
+          "turn_slip_angle_deg": 75.0,
+          "turn_slip_speed_threshold_mps": 4.2,
+          "slip_cooldown_sec": 0.35
+        },
+        "aim_assist": {
+          "pass_cone_assist_deg": 3.0,
+          "pass_power_auto_scale": 0.0,
+          "shot_goal_assist_weight": 0.0,
+          "shot_elevation_solver_weight": 0.1
+        },
+        "player_inertia": {
+          "turn_acceleration_mult": 0.78,
+          "sprint_braking_decel_mult": 0.75,
+          "drift_slip_factor": 0.55
+        }
+      }
+    },
+    "tempo_presets": {
+      "tactical": {
+        "player_speed_mult": 0.9,
+        "ball_impulse_mult": 0.88,
+        "surface_roll_decel_mult": 1.2,
+        "wall_restitution_mult": 0.92,
+        "stamina_drain_mult": 0.85
+      },
+      "normal": {
+        "player_speed_mult": 1.0,
+        "ball_impulse_mult": 1.0,
+        "surface_roll_decel_mult": 1.0,
+        "wall_restitution_mult": 1.0,
+        "stamina_drain_mult": 1.0
+      },
+      "arcade_rush": {
+        "player_speed_mult": 1.14,
+        "ball_impulse_mult": 1.16,
+        "surface_roll_decel_mult": 0.82,
+        "wall_restitution_mult": 1.15,
+        "stamina_drain_mult": 0.7
+      }
+    }
+  },
+  "stat_scaling": {
+    "stat_curve_gamma": 1.25,
+    "fatigue_threshold": 0.4,
+    "fatigue_max_penalty": 0.22,
+    "ball_assist_scaling": {
+      "first_touch_stat_weight": 0.45,
+      "first_touch_shield_bonus": 0.25,
+      "first_touch_max_cap": 0.96,
+      "turn_slip_angle_max_bonus_deg": 28.0,
+      "magnet_force_stat_variance": 0.5
+    },
+    "inertia_scaling": {
+      "turn_accel_min_mult": 0.75,
+      "turn_accel_range_mult": 0.5,
+      "drift_slip_max_reduction": 0.5,
+      "braking_min_mult": 0.8,
+      "braking_range_mult": 0.4
+    },
+    "attributes": {
+      "sprint_speed": {
+        "base": 6.4,
+        "range": 2.4,
+        "unit": "mps"
+      },
+      "acceleration": {
+        "base": 14.0,
+        "range": 10.0,
+        "unit": "mps2"
+      },
+      "agility": {
+        "base": 0.75,
+        "range": 0.5,
+        "unit": "mult"
+      },
+      "balance": {
+        "base": 180.0,
+        "range": 240.0,
+        "unit": "Ns"
+      },
+      "strength": {
+        "base": 0.8,
+        "range": 0.45,
+        "unit": "mult"
+      },
+      "jumping": {
+        "base": 4.2,
+        "range": 1.6,
+        "unit": "mps"
+      },
+      "stamina": {
+        "base": 1.35,
+        "range": -0.55,
+        "unit": "drain_mult"
+      },
+      "ball_control": {
+        "base": 0.0,
+        "range": 0.45,
+        "unit": "remainder_ratio"
+      },
+      "dribbling": {
+        "base": 0.0,
+        "range": 28.0,
+        "unit": "deg"
+      },
+      "short_passing": {
+        "base": 9.0,
+        "range": -7.65,
+        "unit": "spread_deg"
+      },
+      "long_passing": {
+        "base": 14.0,
+        "range": -11.48,
+        "unit": "spread_deg"
+      },
+      "vision": {
+        "base": 95.0,
+        "range": 85.0,
+        "unit": "deg"
+      },
+      "shot_power": {
+        "base": 21.0,
+        "range": 11.0,
+        "unit": "mps"
+      },
+      "finishing": {
+        "base": 11.0,
+        "range": -9.68,
+        "unit": "spread_deg"
+      },
+      "long_shots": {
+        "base": 16.0,
+        "range": -13.44,
+        "unit": "spread_deg"
+      },
+      "curve": {
+        "base": 12.0,
+        "range": 36.0,
+        "unit": "rad_s"
+      },
+      "volleys": {
+        "base": 0.55,
+        "range": 0.4,
+        "unit": "mult"
+      },
+      "standing_tackle": {
+        "base": 0.75,
+        "range": 0.35,
+        "unit": "m"
+      },
+      "sliding_tackle": {
+        "base": 2.2,
+        "range": 1.1,
+        "unit": "m"
+      },
+      "gk_skill": {
+        "base": 6.2,
+        "range": 2.3,
+        "unit": "mps"
+      }
+    }
+  },
+  "ai_adaptation": {
+    "field_bots": {
+      "support_radius_ratio": 0.22,
+      "support_radius_clamp_m": [
+        5.5,
+        14.0
+      ],
+      "separation_radius_ratio": 0.11,
+      "separation_radius_clamp_m": [
+        3.0,
+        7.5
+      ],
+      "wall_safe_margin_m": 1.2,
+      "wall_bounce_pass_min_restitution": 0.65,
+      "base_threat_range_m": 14.0,
+      "decision_interval_sec": {
+        "rookie": 0.45,
+        "standard": 0.25,
+        "pro": 0.12
+      },
+      "scale_with_tempo": true,
+      "uv_normalized_anchors": true
+    },
+    "goalkeeper": {
+      "min_depth_m": 0.6,
+      "max_depth_field_ratio": 0.16,
+      "aggression_factor": {
+        "rookie": 0.45,
+        "standard": 0.65,
+        "pro": 0.82
+      },
+      "reaction_delay_sec": {
+        "rookie": 0.32,
+        "standard": 0.18,
+        "pro": 0.08
+      },
+      "crossbar_ignore_margin_m": 0.3,
+      "trajectory_sim_steps": 45,
+      "account_for_magnus_and_gravity": true
+    },
+    "v2_modes": {
+      "sumo_ring_safe_edge_margin_m": 1.8,
+      "sumo_bot_push_priority": 0.75
+    }
+  },
+  "collision_physics": {
+    "player_cylinder_radius_m": 0.35,
+    "character_capsule_radius_m": 0.32,
+    "radius_contract": "M05 locomotion/коллизии и M07 борьба используют один физический радиус 0.32 (player.collider.r); плечо/триггер борьбы — 0.35 (контакт при дистанции центров 0.70 м до касания корпусами 0.64 м — зазор 6 см, без импульсов на расстоянии)",
+    "penetration_slop_m": 0.02,
+    "baumgarte_bias": 0.45,
+    "body_restitution": 0.15,
+    "effective_mass_scaling": {
+      "base_mult": 0.8,
+      "strength_weight": 0.45,
+      "shield_stance_bonus": 0.25
+    },
+    "stability_thresholds": {
+      "base_impulse_ns": 180.0,
+      "balance_bonus_ns": 240.0,
+      "sprint_vulnerability_penalty": 0.25,
+      "stumble_ratio_min": 0.65,
+      "knockdown_ratio_min": 1.15,
+      "stumble_duration_sec": [
+        0.25,
+        0.45
+      ],
+      "knockdown_recovery_sec": 0.85,
+      "post_knockdown_immunity_sec": 0.6
+    },
+    "v2_modes": {
+      "sumo_push_impulse_mult": 1.85,
+      "sumo_knockdown_disabled": true
+    }
+  },
+  "tackle_physics": {
+    "foul_rules": {
+      "enabled_default": true,
+      "ball_first_grace_ticks": 6,
+      "standing_rear_cos_threshold": 0.57,
+      "sliding_rear_cos_threshold": 0.65,
+      "card_speed_threshold_mps": 7.5,
+      "jump_clear_height_m": 0.45,
+      "play_advantage_window_sec": 2.5
+    },
+    "standing_tackle": {
+      "cone_half_angle_deg": 37.5,
+      "max_ball_height_m": 0.65,
+      "base_radius_m": 0.75,
+      "stat_radius_bonus_m": 0.35,
+      "windup_ticks": 3,
+      "active_ticks": 6,
+      "miss_recovery_ticks": 18,
+      "miss_speed_mult": 0.5,
+      "poke_base_speed_mps": 6.5,
+      "poke_stat_speed_bonus_mps": 3.0,
+      "steal_max_ball_speed_mps": 4.0
+    },
+    "sliding_tackle": {
+      "base_speed_mps": 7.2,
+      "stat_speed_bonus_mps": 2.3,
+      "sprint_carry_mult": 1.25,
+      "base_decel_mps2": 11.5,
+      "stop_speed_threshold_mps": 1.8,
+      "recovery_ticks": 33,
+      "capsule_base_length_m": 1.35,
+      "capsule_stat_length_bonus_m": 0.35,
+      "capsule_height_m": 0.45,
+      "foot_radius_m": 0.32,
+      "body_radius_m": 0.38,
+      "clear_base_speed_mps": 9.0,
+      "clear_stat_speed_bonus_mps": 4.0,
+      "clear_lateral_bias": 0.35,
+      "rehit_cooldown_ticks": 12
+    },
+    "v2_modes": {
+      "sumo_foul_disabled": true,
+      "arcade_no_foul_preset": false
+    }
+  },
+  "roles_and_traits": {
+    "hard_caps": {
+      "max_sprint_speed_mps": 9.3,
+      "max_first_touch_damping": 0.96,
+      "min_shot_spread_deg": 0.8,
+      "max_effective_mass_mult": 1.65,
+      "min_slide_recovery_ticks": 20
+    },
+    "roles": {
+      "anchor": {
+        "uv_home": [
+          0.25,
+          0.0
+        ],
+        "stat_mults": {
+          "effective_mass": 1.1,
+          "stability": 1.12,
+          "standing_tackle": 1.08,
+          "turn_accel": 0.95
+        }
+      },
+      "playmaker": {
+        "uv_home": [
+          0.5,
+          0.0
+        ],
+        "stat_mults": {
+          "vision": 1.12,
+          "pass_spread": 0.9,
+          "first_touch_damping": 1.08
+        }
+      },
+      "speedster": {
+        "uv_home": [
+          0.65,
+          0.42
+        ],
+        "stat_mults": {
+          "sprint_speed": 1.06,
+          "acceleration": 1.1,
+          "stamina_drain": 1.08
+        }
+      },
+      "target_man": {
+        "uv_home": [
+          0.78,
+          0.0
+        ],
+        "stat_mults": {
+          "effective_mass": 1.12,
+          "shield_bonus": 1.15,
+          "jumping": 1.1,
+          "sprint_speed": 0.95
+        }
+      },
+      "finisher": {
+        "uv_home": [
+          0.82,
+          0.15
+        ],
+        "stat_mults": {
+          "shot_spread": 0.88,
+          "shot_power": 1.06,
+          "volleys": 1.1
+        }
+      },
+      "sweeper_gk": {
+        "uv_home": [
+          0.06,
+          0.0
+        ],
+        "stat_mults": {
+          "gk_aggression": 1.15,
+          "sprint_speed": 1.08,
+          "long_passing": 1.1
+        }
+      }
+    },
+    "traits": {
+      "clean_interceptor": {
+        "trigger": "standing_tackle_or_intercept",
+        "effects": {
+          "ball_first_grace_ticks_add": 3,
+          "steal_max_ball_speed_mps": 7.5
+        }
+      },
+      "scissor_slide": {
+        "trigger": "sliding_tackle_active",
+        "effects": {
+          "clear_speed_mult": 1.2,
+          "recovery_ticks_mult": 0.75
+        }
+      },
+      "bulldozing_frame": {
+        "trigger": "body_contact_active",
+        "effects": {
+          "effective_mass_mult": 1.18,
+          "stability_mult": 1.22,
+          "push_impulse_mult": 1.2
+        }
+      },
+      "velvet_touch": {
+        "trigger": "high_speed_or_aerial_receive",
+        "effects": {
+          "first_touch_damping_add": 0.18
+        }
+      },
+      "low_center_gravity": {
+        "trigger": "sharp_turn_above_60deg",
+        "effects": {
+          "drift_slip_mult": 0.5,
+          "turn_slip_angle_add_deg": 12.0
+        }
+      },
+      "banana_curler": {
+        "trigger": "finesse_shot_or_outside_pass",
+        "effects": {
+          "magnus_spin_mult": 1.3,
+          "shot_spread_mult": 0.85
+        }
+      },
+      "wall_pinball_pro": {
+        "trigger": "wall_bounce_shot_or_pass",
+        "effects": {
+          "wall_bounce_spread_mult": 0.0,
+          "wall_restitution_bonus": 0.1
+        }
+      },
+      "second_wind": {
+        "trigger": "stamina_below_30_final_minute",
+        "effects": {
+          "instant_stamina_restore": 0.25,
+          "fatigue_penalty_mult": 0.5
+        }
+      }
+    }
+  },
+  "set_pieces": {
+    "fsm_structure": {
+      "states": [
+        "set.penalty",
+        "set.free_kick",
+        "set.corner",
+        "set.throw_in"
+      ],
+      "shot_substates": [
+        "normal",
+        "finesse",
+        "power",
+        "panenka"
+      ],
+      "panenka_allowed_states": [
+        "set.penalty",
+        "set.free_kick"
+      ],
+      "panenka_max_distance_m": 14.0
+    },
+    "penalty": {
+      "distance_field_ratio": 0.18,
+      "distance_clamp_m": [
+        6.5,
+        11.0
+      ],
+      "base_speed_mps": 15.0,
+      "stat_speed_bonus_mps": 3.0,
+      "overcharge_threshold": 0.9,
+      "overcharge_spread_mult": 2.2,
+      "panenka": {
+        "target_height_goal_ratio": 0.68,
+        "max_horizontal_offset_ratio": 0.15,
+        "launch_angle_deg_range": [
+          16.0,
+          22.0
+        ],
+        "backspin_base_rad_s": -18.0,
+        "backspin_stat_bonus_rad_s": -14.0,
+        "gk_recognition_delay_sec": 0.22
+      }
+    },
+    "free_kick": {
+      "safe_radius_field_ratio": 0.14,
+      "safe_radius_clamp_m": [
+        3.0,
+        9.15
+      ],
+      "wall_max_distance_field_ratio": 0.45,
+      "wall_jump_height_m": 2.15,
+      "wall_players_count_3v3": 2,
+      "base_speed_mps": 19.0,
+      "stat_speed_bonus_mps": 11.5
+    },
+    "corner": {
+      "cross_target_height_m": 1.6,
+      "cutback_speed_mult": 1.05
+    },
+    "v2_modifiers": {
+      "scale_loft_with_current_gravity": true,
+      "sumo_set_pieces_disabled": true
+    }
+  }
+}

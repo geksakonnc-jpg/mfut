@@ -1,0 +1,36 @@
+{
+  "lang": "en",
+  "version": "1.0",
+  "locale": "en-US",
+  "fallback": "en",
+  "rtl": false,
+  "ui": {
+    "menu.quick_match": "Quick match",
+    "menu.settings": "Settings"
+  },
+  "meme": {
+    "sit": {
+      "sit_scorpion_clearance": { "displayName": "Scorpion clearance", "description": "Goal-line clearance with a scorpion kick over the back." },
+      "sit_hand_of_fate": { "displayName": "Hand of fate", "description": "A jumping handball goal — the controversial icon of an era." },
+      "sit_center_circle_goal": { "displayName": "Center-circle strike", "description": "Scored straight from the center circle over the keeper." },
+      "sit_free_kick_arc": { "displayName": "Free-kick cannon", "description": "A thunderous free kick bent on an impossible arc." },
+      "sit_panenka": { "displayName": "Panenka chip", "description": "A daring chip from the spot when it matters most." },
+      "sit_double_scorpion_save": { "displayName": "Double scorpion save", "description": "The keeper claws it away with a back-heel flick." },
+      "sit_butterfly_goalkeeping": { "displayName": "Through the gloves", "description": "The ball slips past the keeper's outstretched gloves." },
+      "sit_gk_fake_pass_loss": { "displayName": "Keeper's failed feint", "description": "The keeper got cute in his own box and lost the ball." },
+      "sit_slalom_five": { "displayName": "Slalom past five", "description": "A run from halfway weaving through five defenders." },
+      "sit_back_pass_nowhere": { "displayName": "Pass to nowhere", "description": "A backheel or shoulder pass that finds the stands." },
+      "sit_kung_fu_tackle": { "displayName": "Kung-fu tackle", "description": "A double-footed flying challenge straight out of the dojo." },
+      "sit_rolling_simulation": { "displayName": "Triple roll dive", "description": "A tumble and roll across the grass to win a foul." },
+      "sit_face_mask": { "displayName": "Face-mask pose", "description": "Celebration with cupped hands framing the face." },
+      "sit_cradle_celebration": { "displayName": "Cradle rock", "description": "Celebration rocking an imaginary baby." }
+    },
+    "com": {
+      "com_round_ball": { "caption": "The ball is round, the pitch is flat — just score!" },
+      "com_goal_common": { "caption": "Goal! Back of the net!" },
+      "com_why_always_me": { "caption": "Why always me?.." }
+    }
+  },
+  "commentary": {},
+  "settings": { "language": "Language" }
+}

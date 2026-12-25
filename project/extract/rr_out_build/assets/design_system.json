@@ -1,0 +1,2258 @@
+{
+  "version": "2.0.0",
+  "schema": "mutangol.design_system/1",
+  "schemaVersion": 2,
+  "palette": {
+    "bg": "#0b1220",
+    "surface": "#111a2b",
+    "surfaceAlt": "#1a2437",
+    "border": "#2a3550",
+    "text": "#e8eefc",
+    "textMuted": "#8f9cb8",
+    "accent": "#33d17a",
+    "accentStrong": "#1fa860",
+    "danger": "#ff5d5d",
+    "warning": "#ffb020",
+    "success": "#3ddc84",
+    "team": {
+      "0": "#4aa3ff",
+      "1": "#ff7a45"
+    },
+    "overcharge": "#ff3b6b"
+  },
+  "typography": {
+    "fontFamily": {
+      "sans": "Inter, system-ui, sans-serif",
+      "mono": "JetBrains Mono, ui-monospace, monospace"
+    },
+    "scale": {
+      "xs": {
+        "sizePx": 11,
+        "weight": 500,
+        "lineHeightPx": 16
+      },
+      "sm": {
+        "sizePx": 13,
+        "weight": 500,
+        "lineHeightPx": 18
+      },
+      "md": {
+        "sizePx": 15,
+        "weight": 600,
+        "lineHeightPx": 22
+      },
+      "lg": {
+        "sizePx": 19,
+        "weight": 700,
+        "lineHeightPx": 26
+      },
+      "xl": {
+        "sizePx": 26,
+        "weight": 800,
+        "lineHeightPx": 32
+      },
+      "display": {
+        "sizePx": 36,
+        "weight": 800,
+        "lineHeightPx": 42
+      }
+    }
+  },
+  "spacing": {
+    "scale": {
+      "0": 0,
+      "1": 8,
+      "2": 16,
+      "3": 24,
+      "4": 32,
+      "5": 40,
+      "6": 48,
+      "7": 56,
+      "8": 64
+    },
+    "radius": {
+      "sm": 4,
+      "md": 8,
+      "lg": 16,
+      "pill": 999
+    },
+    "shadow": {
+      "sm": "0 1px 2px rgba(0,0,0,0.35)",
+      "md": "0 4px 12px rgba(0,0,0,0.45)",
+      "lg": "0 12px 32px rgba(0,0,0,0.55)"
+    },
+    "borderWidth": 1
+  },
+  "button": {
+    "states": {
+      "default": {
+        "bg": "#1d2a44",
+        "fg": "#e8eefc",
+        "border": "#2a3550",
+        "opacity": 1
+      },
+      "hover": {
+        "bg": "#243453",
+        "fg": "#ffffff",
+        "border": "#3b4a70",
+        "opacity": 1
+      },
+      "active": {
+        "bg": "#16223a",
+        "fg": "#e8eefc",
+        "border": "#33d17a",
+        "opacity": 1
+      },
+      "disabled": {
+        "bg": "#151d2e",
+        "fg": "#5d6b88",
+        "border": "#222c42",
+        "opacity": 0.5
+      },
+      "focus": {
+        "bg": "#1d2a44",
+        "fg": "#ffffff",
+        "border": "#ffb020",
+        "opacity": 1
+      }
+    },
+    "sizes": {
+      "sm": {
+        "heightPx": 28,
+        "paddingXPx": 12,
+        "font": "sm"
+      },
+      "md": {
+        "heightPx": 36,
+        "paddingXPx": 16,
+        "font": "md"
+      },
+      "lg": {
+        "heightPx": 44,
+        "paddingXPx": 24,
+        "font": "lg"
+      }
+    }
+  },
+  "hudTokens": {
+    "staminaRing": {
+      "diameterPx": 56,
+      "thicknessPx": 6,
+      "colorOk": "#3ddc84",
+      "colorLow": "#ff5d5d",
+      "lowThreshold": 0.3
+    },
+    "chargeBar": {
+      "widthPx": 220,
+      "heightPx": 12,
+      "safeCapZoneColor": "#33d17a",
+      "overchargeColor": "#ff3b6b",
+      "markerWidthPx": 3,
+      "trackColor": "#0b1220",
+      "fillColor": "#4aa3ff"
+    },
+    "passTargetMarker": {
+      "sizePx": 28,
+      "color": "#ffd166",
+      "hiddenWhenPro": true
+    },
+    "eventBanner": {
+      "heightPx": 40,
+      "durationMs": 1800,
+      "font": "lg",
+      "bg": "#111a2b",
+      "fg": "#e8eefc"
+    },
+    "tacticIndicator": {
+      "sizePx": 32,
+      "bg": "#111a2b",
+      "fg": "#8f9cb8"
+    },
+    "setPiecePanel": {
+      "paddingPx": 16,
+      "bg": "#111a2b",
+      "fg": "#e8eefc",
+      "substates": [
+        "normal",
+        "finesse",
+        "power",
+        "panenka"
+      ]
+    },
+    "scoreboard": {
+      "heightPx": 52,
+      "clockFont": "mono",
+      "bg": "#111a2b",
+      "fg": "#e8eefc",
+      "teamSlotWidthPx": 56,
+      "paddingPx": 16
+    }
+  },
+  "presentation": {
+    "fx": {
+      "hitstop": {
+        "minMs": 40,
+        "maxMs": 90,
+        "timeScale": 0,
+        "catchUpAllowed": false
+      },
+      "slowMo": {
+        "timeScale": 0.35,
+        "minMs": 400,
+        "maxMs": 800,
+        "triggers": [
+          "goal",
+          "penalty",
+          "knockdown"
+        ]
+      },
+      "trauma": {
+        "k": 0.55,
+        "decayPerSec": 1.8,
+        "amplitude": "trauma^2",
+        "clamp": [
+          0,
+          1
+        ]
+      },
+      "trail": {
+        "speedThresholdMps": 22
+      },
+      "sound": {
+        "whooshSpeedThresholdMps": 22,
+        "crowdFormula": "u = clamp((ball.x*attackDir + half_x)/(2*half_x), 0, 1)"
+      },
+      "fovKick": {
+        "maxDeg": 6,
+        "formula": "fov = base - k*chargeRatio^2"
+      },
+      "squash": {
+        "min": 0.1,
+        "max": 0.28,
+        "decayMs": 80
+      }
+    }
+  },
+  "animationTokens": {
+    "lean": 140,
+    "brake_slide": 320,
+    "shield": 180,
+    "kick_windup": 120,
+    "kick_follow": 180,
+    "stumble": 260,
+    "knockdown": 620,
+    "gk_dive_low": 380,
+    "gk_dive_high": 420,
+    "gk_catch": 220,
+    "gk_parry": 180,
+    "gk_punch": 200,
+    "kick": {
+      "tbdUntilH4b": true,
+      "durationMs": 300,
+      "poses": {
+        "windupMs": 120,
+        "strikeMs": 80,
+        "followThroughMs": 100
+      },
+      "amplitudes": {
+        "leanDeg": 18,
+        "limbSwingDeg": 55,
+        "squash": 0.12
+      }
+    },
+    "pass": {
+      "tbdUntilH4b": true,
+      "durationMs": 240,
+      "poses": {
+        "windupMs": 80,
+        "strikeMs": 70,
+        "followThroughMs": 90
+      },
+      "amplitudes": {
+        "leanDeg": 10,
+        "limbSwingDeg": 35,
+        "squash": 0.06
+      }
+    },
+    "slide": {
+      "tbdUntilH4b": true,
+      "durationMs": 360,
+      "poses": {
+        "enterMs": 120,
+        "holdMs": 160,
+        "recoverMs": 80
+      },
+      "amplitudes": {
+        "leanDeg": 55,
+        "dropHeightM": 0.45,
+        "stretch": 1.15
+      }
+    },
+    "save": {
+      "tbdUntilH4b": true,
+      "durationMs": 320,
+      "poses": {
+        "diveMs": 160,
+        "reachMs": 80,
+        "recoverMs": 80
+      },
+      "amplitudes": {
+        "leanDeg": 65,
+        "armReach": 1.0,
+        "stretch": 1.2
+      }
+    },
+    "celebrate": {
+      "tbdUntilH4b": true,
+      "durationMs": 900,
+      "poses": {
+        "jumpMs": 300,
+        "armsUpMs": 400,
+        "settleMs": 200
+      },
+      "amplitudes": {
+        "jumpHeightM": 0.4,
+        "armRaiseDeg": 80,
+        "bounce": 0.15
+      }
+    },
+    "shadow": {
+      "tbdUntilH4b": true,
+      "durationMs": 140,
+      "poses": {
+        "followMs": 100,
+        "fadeMs": 40
+      },
+      "amplitudes": {
+        "scale": 1.0,
+        "opacity": 0.35
+      }
+    },
+    "lod": {
+      "tbdUntilH4b": true,
+      "durationMs": 0,
+      "poses": {
+        "stepBobMs": 220,
+        "stepBobHeightM": 0.03
+      },
+      "amplitudes": {
+        "mobileScale": 0.8,
+        "farScale": 0.5
+      }
+    }
+  },
+  "audioBuses": {
+    "master": {
+      "gain": 0.9
+    },
+    "sfx": {
+      "gain": 0.85
+    },
+    "crowd": {
+      "gain": 0.7
+    },
+    "music": {
+      "gain": 0.6,
+      "ducking": {
+        "trigger": "crowd",
+        "amount": 0.4,
+        "attackMs": 150,
+        "releaseMs": 600
+      }
+    },
+    "whistle": {
+      "gain": 0.8
+    }
+  },
+  "states": {
+    "ok": "#3ddc84",
+    "low": "#ffb020",
+    "overcharge": "#ff3b6b",
+    "danger": "#ff5d5d"
+  },
+  "stadiumTokens": {
+    "tbdUntilH4b": true,
+    "defaultPreset": "mvp_60x40_classic",
+    "mvpPresets": [
+      "mvp_60x40_classic",
+      "arena_boards"
+    ],
+    "common": {
+      "geometrySource": "config/stadiums.json",
+      "primitiveOnly": true,
+      "externalAssetsAllowed": false,
+      "stands": {
+        "tiers": 2,
+        "seatBlockColor": "#1a2437",
+        "seatBlockAltColor": "#2a3550",
+        "rowTrimColor": "#33d17a",
+        "lowPolySegments": 8,
+        "maxObjects": 12
+      },
+      "boards": {
+        "color": "#dfe6f3",
+        "colorAlt": "#c9d3e6",
+        "trimColor": "#2a3550",
+        "adPanelColors": [
+          "#33d17a",
+          "#4aa3ff",
+          "#ff7a45",
+          "#ffb020"
+        ],
+        "gloss": 0.2,
+        "maxObjects": 8
+      },
+      "benches": {
+        "color": "#1a2437",
+        "trimColor": "#8f9cb8",
+        "maxObjects": 2,
+        "warmupSlots": 3
+      },
+      "flags": {
+        "poleColor": "#e8eefc",
+        "clothColors": [
+          "#33d17a",
+          "#4aa3ff",
+          "#ff7a45",
+          "#ffb020"
+        ],
+        "cornerFlags": 4,
+        "maxObjects": 6,
+        "staticDefault": true
+      },
+      "scoreboard": {
+        "bg": "#111a2b",
+        "fg": "#e8eefc",
+        "accent": "#33d17a",
+        "team0Color": "#4aa3ff",
+        "team1Color": "#ff7a45",
+        "primitivePanel": true,
+        "animation": "digit_flip_light",
+        "maxObjects": 2
+      },
+      "backdrop": {
+        "color": "#111a2b",
+        "horizonColor": "#1a2437",
+        "fenceColor": "#2a3550",
+        "fencePanelColors": [
+          "#1a2437",
+          "#2a3550",
+          "#111a2b"
+        ],
+        "skyDomeColorRef": "palette.bg",
+        "maxObjects": 10
+      }
+    },
+    "visualVariants": {
+      "night_floodlights": {
+        "tbdUntilH4b": true,
+        "basePreset": "arena_boards",
+        "lightingPreset": "night_floodlights",
+        "simplified": true,
+        "mvp": true,
+        "geometryFromConfig": true
+      }
+    },
+    "presets": {
+      "mvp_60x40_classic": {
+        "tbdUntilH4b": true,
+        "tier": "mvp",
+        "shell": "open_sky",
+        "stands": "two_tier_low",
+        "boards": "classic_lines_visual",
+        "backdrop": "fence_horizon",
+        "scoreboard": "physical_panel",
+        "benches": "team_benches",
+        "flags": "corner_static",
+        "crowdTier": "low"
+      },
+      "arena_boards": {
+        "tbdUntilH4b": true,
+        "tier": "mvp",
+        "shell": "arena_enclosed",
+        "stands": "two_tier_low",
+        "boards": "perimeter_ad_panels",
+        "roof": "simple_ceiling",
+        "backdrop": "arena_wall",
+        "scoreboard": "physical_panel",
+        "benches": "team_benches",
+        "flags": "corner_static",
+        "crowdTier": "low"
+      },
+      "sumo_ring": {
+        "tbdUntilH4b": true,
+        "tier": "should",
+        "shell": "open_sky",
+        "stands": "low_ring",
+        "boards": "none",
+        "ringCurbColor": "#ffb020",
+        "backdrop": "fence_horizon",
+        "scoreboard": "physical_panel",
+        "benches": "team_benches",
+        "flags": "none",
+        "crowdTier": "low"
+      },
+      "full_11v11": {
+        "tbdUntilH4b": true,
+        "tier": "should",
+        "shell": "open_sky",
+        "stands": "two_tier_low",
+        "boards": "classic_lines_visual",
+        "backdrop": "fence_horizon",
+        "scoreboard": "physical_panel",
+        "benches": "team_benches",
+        "flags": "corner_static",
+        "crowdTier": "low"
+      },
+      "futsal_5v5": {
+        "tbdUntilH4b": true,
+        "tier": "should",
+        "shell": "arena_enclosed",
+        "stands": "one_tier_low",
+        "boards": "perimeter_ad_panels",
+        "roof": "simple_ceiling",
+        "backdrop": "arena_wall",
+        "scoreboard": "physical_panel",
+        "benches": "team_benches",
+        "flags": "none",
+        "crowdTier": "low"
+      },
+      "street_5v5": {
+        "tbdUntilH4b": true,
+        "tier": "should",
+        "shell": "urban_open",
+        "stands": "one_tier_low",
+        "boards": "perimeter_ad_panels",
+        "backdrop": "urban_wall_fence",
+        "scoreboard": "physical_panel",
+        "benches": "simple_crates",
+        "flags": "none",
+        "crowdTier": "low"
+      },
+      "beach_3v3": {
+        "tbdUntilH4b": true,
+        "tier": "should",
+        "shell": "open_sky",
+        "stands": "one_tier_low",
+        "boards": "none",
+        "backdrop": "beach_horizon",
+        "scoreboard": "physical_panel",
+        "benches": "canopy_bench",
+        "flags": "corner_static",
+        "crowdTier": "low"
+      }
+    }
+  },
+  "surfaceVisuals": {
+    "grass_dry": {
+      "tbdUntilH4b": true,
+      "baseColor": "#2f7a3e",
+      "altColor": "#3d8f4a",
+      "lineColor": "#e8eefc",
+      "roughness": 0.9,
+      "gloss": 0.06,
+      "reflectivity": 0.0,
+      "pattern": "mow_stripes",
+      "patternScale": 4,
+      "wetGlossBoost": 0.25,
+      "snowTint": "#dfe9f2",
+      "teamContrast": "high"
+    },
+    "grass_wet": {
+      "tbdUntilH4b": true,
+      "baseColor": "#245f33",
+      "altColor": "#2e7440",
+      "lineColor": "#e8eefc",
+      "roughness": 0.45,
+      "gloss": 0.35,
+      "reflectivity": 0.12,
+      "pattern": "mow_stripes",
+      "patternScale": 4,
+      "wetGlossBoost": 0.35,
+      "snowTint": "#dfe9f2",
+      "teamContrast": "high"
+    },
+    "turf": {
+      "tbdUntilH4b": true,
+      "baseColor": "#2a6b5a",
+      "altColor": "#357d6a",
+      "lineColor": "#e8eefc",
+      "roughness": 0.8,
+      "gloss": 0.1,
+      "reflectivity": 0.02,
+      "pattern": "brushed",
+      "patternScale": 2,
+      "wetGlossBoost": 0.2,
+      "snowTint": "#dfe9f2",
+      "teamContrast": "high"
+    },
+    "dirt": {
+      "tbdUntilH4b": true,
+      "baseColor": "#7a5a3a",
+      "altColor": "#8b6845",
+      "lineColor": "#e8eefc",
+      "roughness": 0.95,
+      "gloss": 0.02,
+      "reflectivity": 0.0,
+      "pattern": "mottled",
+      "patternScale": 3,
+      "wetGlossBoost": 0.15,
+      "snowTint": "#dfe9f2",
+      "teamContrast": "medium"
+    },
+    "concrete": {
+      "tbdUntilH4b": true,
+      "baseColor": "#6f7480",
+      "altColor": "#7c818c",
+      "lineColor": "#e8eefc",
+      "roughness": 0.85,
+      "gloss": 0.08,
+      "reflectivity": 0.03,
+      "pattern": "panel_grid",
+      "patternScale": 5,
+      "wetGlossBoost": 0.25,
+      "snowTint": "#dfe9f2",
+      "teamContrast": "medium"
+    },
+    "wood": {
+      "tbdUntilH4b": true,
+      "baseColor": "#b07a45",
+      "altColor": "#9a6638",
+      "lineColor": "#e8eefc",
+      "roughness": 0.55,
+      "gloss": 0.25,
+      "reflectivity": 0.08,
+      "pattern": "planks",
+      "patternScale": 6,
+      "wetGlossBoost": 0.3,
+      "snowTint": "#dfe9f2",
+      "teamContrast": "medium"
+    },
+    "steel": {
+      "tbdUntilH4b": true,
+      "baseColor": "#8d99ad",
+      "altColor": "#a3afc2",
+      "lineColor": "#e8eefc",
+      "roughness": 0.35,
+      "gloss": 0.55,
+      "reflectivity": 0.35,
+      "pattern": "brushed",
+      "patternScale": 4,
+      "wetGlossBoost": 0.2,
+      "snowTint": "#dfe9f2",
+      "teamContrast": "medium"
+    },
+    "plexiglass": {
+      "tbdUntilH4b": true,
+      "baseColor": "#9fd0e6",
+      "altColor": "#b9dfef",
+      "lineColor": "#e8eefc",
+      "roughness": 0.15,
+      "gloss": 0.75,
+      "reflectivity": 0.45,
+      "transparency": 0.35,
+      "pattern": "none",
+      "patternScale": 1,
+      "wetGlossBoost": 0.1,
+      "snowTint": "#dfe9f2",
+      "teamContrast": "medium"
+    },
+    "post": {
+      "tbdUntilH4b": true,
+      "baseColor": "#e8eefc",
+      "altColor": "#ffffff",
+      "lineColor": "#e8eefc",
+      "roughness": 0.3,
+      "gloss": 0.6,
+      "reflectivity": 0.3,
+      "pattern": "none",
+      "patternScale": 1,
+      "wetGlossBoost": 0.15,
+      "snowTint": "#dfe9f2",
+      "teamContrast": "high"
+    },
+    "board": {
+      "tbdUntilH4b": true,
+      "baseColor": "#dfe6f3",
+      "altColor": "#c9d3e6",
+      "lineColor": "#2a3550",
+      "roughness": 0.5,
+      "gloss": 0.2,
+      "reflectivity": 0.08,
+      "pattern": "ad_panels",
+      "patternScale": 4,
+      "wetGlossBoost": 0.2,
+      "snowTint": "#dfe9f2",
+      "teamContrast": "medium"
+    },
+    "net": {
+      "tbdUntilH4b": true,
+      "baseColor": "#dfe6f3",
+      "altColor": "#b8c4d8",
+      "lineColor": "#e8eefc",
+      "roughness": 0.9,
+      "gloss": 0.03,
+      "reflectivity": 0.0,
+      "transparency": 0.55,
+      "pattern": "mesh",
+      "patternScale": 8,
+      "wetGlossBoost": 0.05,
+      "snowTint": "#dfe9f2",
+      "teamContrast": "high"
+    },
+    "sand_deep": {
+      "tbdUntilH4b": true,
+      "baseColor": "#d9b56b",
+      "altColor": "#e6c886",
+      "lineColor": "#e8eefc",
+      "roughness": 0.95,
+      "gloss": 0.02,
+      "reflectivity": 0.0,
+      "pattern": "ripples",
+      "patternScale": 3,
+      "wetGlossBoost": 0.12,
+      "snowTint": "#dfe9f2",
+      "teamContrast": "medium"
+    }
+  },
+  "lightingPresets": {
+    "day_clear": {
+      "tbdUntilH4b": true,
+      "ambientColor": "#cfe0ff",
+      "ambientIntensity": 0.55,
+      "sunColor": "#fff4d6",
+      "sunIntensity": 1.4,
+      "exposure": 1.0,
+      "contrast": 1.0,
+      "shadowSources": 1,
+      "shadowMaxDistanceM": 80,
+      "shadowSoftness": 0.35,
+      "skyTop": "#4d8fd6",
+      "skyHorizon": "#cfe3f5",
+      "fogDensity": 0.05,
+      "overcast": 0.0,
+      "floodlightsEnabled": false,
+      "moonEnabled": false,
+      "heavyPostProcessing": false
+    },
+    "night_floodlights": {
+      "tbdUntilH4b": true,
+      "ambientColor": "#1f2a44",
+      "ambientIntensity": 0.22,
+      "moonColor": "#9fb4ff",
+      "moonIntensity": 0.15,
+      "exposure": 1.05,
+      "contrast": 1.1,
+      "shadowSources": 2,
+      "shadowMaxDistanceM": 60,
+      "shadowSoftness": 0.5,
+      "skyTop": "#070d1a",
+      "skyHorizon": "#16233d",
+      "fogDensity": 0.08,
+      "overcast": 0.0,
+      "floodlightsEnabled": true,
+      "floodlightSimplified": true,
+      "floodlightCount": 2,
+      "floodlightColor": "#f4f8ff",
+      "floodlightIntensity": 1.8,
+      "floodlightRangeM": 70,
+      "moonEnabled": false,
+      "heavyPostProcessing": false
+    },
+    "moon_hour": {
+      "tbdUntilH4b": true,
+      "label": "Лунный час",
+      "ambientColor": "#2a355f",
+      "ambientIntensity": 0.28,
+      "moonColor": "#a9c1ff",
+      "moonIntensity": 0.5,
+      "exposure": 1.1,
+      "contrast": 1.15,
+      "shadowSources": 2,
+      "shadowMaxDistanceM": 60,
+      "shadowSoftness": 0.5,
+      "skyTop": "#050a18",
+      "skyHorizon": "#1c2c4d",
+      "fogDensity": 0.1,
+      "overcast": 0.15,
+      "floodlightsEnabled": false,
+      "moonEnabled": true,
+      "overchargeAccentRef": "palette.overcharge",
+      "overchargeAccentColor": "#ff3b6b",
+      "cocoonGlowEnabled": true,
+      "heavyPostProcessing": false
+    },
+    "overcast": {
+      "tbdUntilH4b": true,
+      "ambientColor": "#b8c2d4",
+      "ambientIntensity": 0.6,
+      "sunColor": "#dfe6f2",
+      "sunIntensity": 0.55,
+      "exposure": 0.95,
+      "contrast": 0.95,
+      "shadowSources": 1,
+      "shadowMaxDistanceM": 70,
+      "shadowSoftness": 0.8,
+      "skyTop": "#6b7788",
+      "skyHorizon": "#aab4c4",
+      "fogDensity": 0.12,
+      "overcast": 1.0,
+      "floodlightsEnabled": false,
+      "moonEnabled": false,
+      "heavyPostProcessing": false
+    }
+  },
+  "weatherVisual": {
+    "rain": {
+      "tbdUntilH4b": true,
+      "affectsPhysics": false,
+      "maxParticlesMobile": 50,
+      "maxParticles": 80,
+      "particleType": "streak",
+      "particleSpeed": 18,
+      "particleAngleDeg": 12,
+      "splashEnabled": true,
+      "splashPerSecond": 20,
+      "puddleStrength": 0.6,
+      "wetGlossBoost": 0.35,
+      "reflectionTier": "high_only",
+      "flagWaveStrength": 0.2
+    },
+    "wind": {
+      "tbdUntilH4b": true,
+      "affectsPhysics": false,
+      "maxParticlesMobile": 20,
+      "maxParticles": 40,
+      "particleType": "leaf_dust",
+      "particleSpeed": 6,
+      "flagWaveStrength": 1.0,
+      "flagWaveFrequencyHz": 1.5,
+      "bannerSway": 0.4
+    },
+    "snow_ice": {
+      "tbdUntilH4b": true,
+      "affectsPhysics": false,
+      "maxParticlesMobile": 50,
+      "maxParticles": 80,
+      "particleType": "flake",
+      "particleSpeed": 2.5,
+      "groundTint": "#dfe9f2",
+      "groundTintStrength": 0.45,
+      "iceSheen": 0.5,
+      "splashEnabled": false,
+      "flagWaveStrength": 0.1
+    },
+    "heat": {
+      "tbdUntilH4b": true,
+      "affectsPhysics": false,
+      "maxParticlesMobile": 0,
+      "maxParticles": 12,
+      "particleType": "none",
+      "hazeStrength": 0.5,
+      "hazeBandHeightM": 2.5,
+      "shimmerHz": 6,
+      "flagWaveStrength": 0.05
+    },
+    "clear": {
+      "tbdUntilH4b": true,
+      "affectsPhysics": false,
+      "maxParticlesMobile": 0,
+      "maxParticles": 0,
+      "particleType": "none",
+      "splashEnabled": false,
+      "puddleStrength": 0.0,
+      "hazeStrength": 0.0,
+      "flagWaveStrength": 0.15
+    }
+  },
+  "crowdTokens": {
+    "tbdUntilH4b": true,
+    "lowMaxObjects": 30,
+    "medMaxObjects": 30,
+    "highMaxObjects": 30,
+    "primitiveType": "capsule_cylinder",
+    "colors": [
+      "#4aa3ff",
+      "#ff7a45",
+      "#e8eefc",
+      "#8f9cb8"
+    ],
+    "seatedRows": {
+      "maxRows": 3,
+      "objectsPerRow": 10
+    },
+    "staticFlags": {
+      "enabled": true,
+      "maxCount": 8,
+      "shapes": [
+        "rect_banner",
+        "triangle_flag"
+      ],
+      "motion": "static"
+    },
+    "banners": {
+      "enabled": true,
+      "maxCount": 6,
+      "colorRefs": [
+        "palette.surfaceAlt",
+        "palette.accent",
+        "palette.border"
+      ]
+    },
+    "animation": {
+      "enabled": true,
+      "type": "light_sway",
+      "amplitudeDeg": 3,
+      "frequencyHz": 0.4,
+      "updateHz": 2,
+      "disableDistanceM": 60
+    },
+    "autoDegradation": {
+      "enabled": true,
+      "disableOnLowOverBudget": true,
+      "degradeStep": "reduce_or_disable_objects",
+      "gameplayChangeAllowed": false,
+      "note": "p95 above threshold degrades crowd one step; Low may disable crowd entirely; visual only"
+    }
+  },
+  "qualityPresets": {
+    "low": {
+      "tbdUntilH4b": true,
+      "label": "Low",
+      "platformDefault": "mobile",
+      "autoSelectWhen": "TouchEnabled || screenClass == mobile",
+      "shadowSources": 1,
+      "shadowQuality": "simplified",
+      "highShadows": false,
+      "maxParticles": 60,
+      "rainMaxParticles": 50,
+      "snowMaxParticles": 50,
+      "maxCrowdObjects": 30,
+      "crowdEnabled": true,
+      "maxSimultaneousSounds": 4,
+      "drawDistanceM": 100,
+      "lodDistanceM": 15,
+      "postProcessing": false,
+      "reflections": "none",
+      "commentatorVoice": false,
+      "customAssets": false
+    },
+    "med": {
+      "tbdUntilH4b": true,
+      "label": "Med",
+      "platformDefault": "pc_console",
+      "autoSelectWhen": "!TouchEnabled && screenClass != mobile",
+      "shadowSources": 2,
+      "shadowQuality": "standard",
+      "highShadows": false,
+      "maxParticles": 100,
+      "rainMaxParticles": 80,
+      "snowMaxParticles": 80,
+      "maxCrowdObjects": 30,
+      "crowdEnabled": true,
+      "maxSimultaneousSounds": 4,
+      "drawDistanceM": 120,
+      "lodDistanceM": 15,
+      "postProcessing": false,
+      "reflections": "none",
+      "commentatorVoice": false,
+      "customAssets": false
+    },
+    "high": {
+      "tbdUntilH4b": true,
+      "label": "High",
+      "platformDefault": "pc_console_optional",
+      "autoSelectWhen": "manual_only",
+      "shadowSources": 2,
+      "shadowQuality": "standard",
+      "highShadows": false,
+      "maxParticles": 100,
+      "rainMaxParticles": 80,
+      "snowMaxParticles": 80,
+      "maxCrowdObjects": 30,
+      "crowdEnabled": true,
+      "maxSimultaneousSounds": 4,
+      "drawDistanceM": 120,
+      "lodDistanceM": 15,
+      "postProcessing": false,
+      "reflections": "simple",
+      "commentatorVoice": false,
+      "customAssets": false
+    }
+  },
+  "perfBudgets": {
+    "tbdUntilH4b": true,
+    "valuesSource": "conservative-ARCH-RB-C-until-H4b",
+    "maxShadowSources": 2,
+    "maxParticles": 100,
+    "maxCrowdObjects": 30,
+    "maxSimultaneousSounds": 4,
+    "maxDrawDistanceM": 120,
+    "lodDistanceM": 15,
+    "mobileRainMaxParticles": 50,
+    "mobileSnowMaxParticles": 50,
+    "p95FrameMsTarget": 16.6,
+    "p95FrameMsTargetFps": 60,
+    "p95FrameMsAcceptableMin": 22,
+    "p95FrameMsAcceptableMinFps": 45,
+    "autoDegrade": {
+      "enabled": true,
+      "metric": "p95FrameMs",
+      "trigger": "p95FrameMs > thresholdMs",
+      "thresholdMs": 22,
+      "windowSamples": 120,
+      "steps": [
+        "reduce_particles_one_step",
+        "reduce_shadows_one_step",
+        "reduce_lod_one_step"
+      ],
+      "maxStepsPerEvent": 1,
+      "gameplayChangeAllowed": false,
+      "manualOverrideInSettings": true,
+      "note": "one step at a time; visual only; exact thresholds TBD until H4b"
+    },
+    "mobileRestrictions": {
+      "defaultQuality": "low",
+      "highShadowsAllowed": false,
+      "postProcessingAllowed": false,
+      "maxCrowdObjects": 30,
+      "rainSnowMaxParticles": 50,
+      "commentatorVoiceAllowed": false,
+      "customAssetsAllowed": false
+    }
+  },
+  "cameraPresets": {
+    "tbdUntilH4b": true,
+    "valuesSource": "conservative-ARCH-RB-B-C-J-O-P-until-H4b",
+    "fovDeg": {
+      "min": 55,
+      "default": 62,
+      "max": 70,
+      "mobileDefault": 66,
+      "kickMax": 4
+    },
+    "lookAheadWeights": {
+      "ball": 0.6,
+      "velocity": 0.25,
+      "partner": 0.15
+    },
+    "distancesM": {
+      "min": 6,
+      "gameplay": 14,
+      "setPiece": 10,
+      "goalReplay": 9,
+      "celebration": 7,
+      "trailer": 12,
+      "max": 18
+    },
+    "orbits": {
+      "celebrationDegPerSec": 24,
+      "celebrationArcDeg": 45,
+      "trailerDegPerSec": 18,
+      "mobileScale": 0.5
+    },
+    "durationsS": {
+      "blend": 0.25,
+      "setPieceEnter": 1,
+      "setPieceHoldMax": 2,
+      "gkGlance": 0.3,
+      "goalReplay": 2.5,
+      "goalReplayMobile": 1.5,
+      "celebration": 1.8,
+      "celebrationMobile": 1.2
+    },
+    "safeShake": {
+      "enabled": true,
+      "maxAmplitudeDeg": 0.6,
+      "maxOffsetM": 0.08,
+      "decayPerSec": 1.8,
+      "mobileScale": 0.5,
+      "reducedByA11y": true
+    },
+    "safety": {
+      "snapOnTeleported": true,
+      "snapOnEpoch": true,
+      "snapOnResync": true,
+      "noLerpAcrossField": true,
+      "neverOccludeGoalOrBall": true,
+      "safeZonesAware": true,
+      "portraitAndLandscape": true
+    },
+    "presets": {
+      "gameplay": {
+        "fovDeg": 62,
+        "distanceM": 14,
+        "heightM": 6,
+        "pitchDeg": 38,
+        "durationS": 0.25,
+        "snap": false,
+        "mobileSimplified": true
+      },
+      "setPiece": {
+        "fovDeg": 58,
+        "distanceM": 10,
+        "heightM": 4.5,
+        "pitchDeg": 30,
+        "durationS": 1,
+        "maxHoldS": 2,
+        "skipEnabled": true,
+        "mobileSimplified": true
+      },
+      "goalReplay": {
+        "fovDeg": 55,
+        "distanceM": 9,
+        "heightM": 4,
+        "pitchDeg": 28,
+        "durationS": 2.5,
+        "mobileDurationS": 1.5,
+        "skipEnabled": true,
+        "mobileSimplified": true
+      },
+      "celebration": {
+        "fovDeg": 58,
+        "distanceM": 7,
+        "heightM": 3,
+        "pitchDeg": 26,
+        "orbitDegPerSec": 24,
+        "orbitArcDeg": 45,
+        "durationS": 1.8,
+        "mobileDurationS": 1.2,
+        "mobileSimplified": true
+      },
+      "trailer": {
+        "fovDeg": 60,
+        "distanceM": 12,
+        "heightM": 5,
+        "pitchDeg": 32,
+        "orbitDegPerSec": 18,
+        "durationS": 2.5,
+        "inEngineOnly": true
+      }
+    }
+  },
+  "cinemaTokens": {
+    "tbdUntilH4b": true,
+    "valuesSource": "conservative-ARCH-RB-B-C-J-O-P-until-H4b",
+    "slowMo": {
+      "timeScale": 0.35,
+      "minS": 0.4,
+      "maxS": 0.8,
+      "goalS": 0.8,
+      "mobileScale": 0.75,
+      "triggers": [
+        "goal",
+        "penalty",
+        "knockdown"
+      ]
+    },
+    "clipDurationsS": {
+      "launchTrailer": 12,
+      "launchTrailerMax": 15,
+      "teamIntro": 2.5,
+      "lineup": 2.5,
+      "halftime": 1.5,
+      "fulltime": 2,
+      "winner": 2
+    },
+    "transitions": {
+      "cut": "snap",
+      "fadeInS": 0.2,
+      "fadeOutS": 0.2,
+      "maxFadeS": 0.5
+    },
+    "replayWindow": {
+      "preEventS": 2,
+      "postEventS": 1.5,
+      "goalReplayS": 2.5,
+      "goalReplayMobileS": 1.5
+    },
+    "skip": {
+      "alwaysAvailable": true,
+      "defaultEnabled": true,
+      "holdToSkipS": 0.4,
+      "labelKey": "cinema.skip"
+    },
+    "safeShake": {
+      "maxAmplitudeDeg": 0.5,
+      "decayPerSec": 1.8,
+      "mobileScale": 0.5,
+      "disabledByA11y": true
+    },
+    "constraints": {
+      "inEngineOnly": true,
+      "externalVideoAllowed": false,
+      "blocksSnapshots": false,
+      "pausesOnlineMatch": false,
+      "snapOnTeleported": true,
+      "zeroTeleportCompatible": true
+    },
+    "highlightReel": {
+      "enabled": true,
+      "storage": "session",
+      "maxClips": 20,
+      "playbackSpeeds": [
+        0.5,
+        1
+      ],
+      "defaultSpeed": 1,
+      "cameraCueEnabled": true,
+      "historyPersistUntilH14P1": false
+    }
+  },
+  "replayUiTokens": {
+    "tbdUntilH4b": true,
+    "timeline": {
+      "heightPx": 8,
+      "touchHeightPx": 28,
+      "thumbSizePx": 14,
+      "thumbTouchSizePx": 28,
+      "eventMarkerSizePx": 10,
+      "scrubStepS": 0.1,
+      "snapToEventS": 0.25,
+      "safeZonePaddingPx": 16
+    },
+    "buttons": {
+      "sizePx": 44,
+      "touchSizePx": 56,
+      "iconSizePx": 20,
+      "gapPx": 8,
+      "hitAreaScale": 1.3,
+      "playPause": true,
+      "scrub": true,
+      "speedToggle": true,
+      "skip": true,
+      "close": true,
+      "playbackSpeeds": [
+        0.5,
+        1
+      ]
+    },
+    "overlay": {
+      "bgRef": "palette.bg",
+      "bgAlpha": 0.75,
+      "fgRef": "palette.text",
+      "accentRef": "palette.accent",
+      "markerRef": "palette.warning",
+      "fadeMs": 180,
+      "autoHideMs": 2500,
+      "safeZoneAware": true,
+      "portraitCompact": true,
+      "mobileCompact": true
+    },
+    "labels": {
+      "play": "replay.play",
+      "pause": "replay.pause",
+      "skip": "replay.skip",
+      "speed": "replay.speed",
+      "close": "replay.close"
+    }
+  },
+  "lobbyTokens": {
+    "tbdUntilH4b": true,
+    "firstLaunch": {
+      "directToMatch": true,
+      "format": "3v3",
+      "preset": "arcade",
+      "mode": "quickMatch",
+      "skipLobby": true,
+      "maxFirstSessionS": 180,
+      "easyBotsUntilFirstGoal": true
+    },
+    "quickMatch": {
+      "primary": true,
+      "labelKey": "lobby.quickMatch",
+      "defaultMode": "arcade",
+      "defaultFormat": "3v3",
+      "joinInProgress": true,
+      "botFill": true,
+      "returningPlayerSkipsLobby": true
+    },
+    "lobbyOptional": {
+      "openedBy": "customize",
+      "labelKey": "lobby.customize",
+      "formats": [
+        "3v3",
+        "5v5",
+        "11v11"
+      ],
+      "modes": [
+        "arcade",
+        "sim"
+      ],
+      "stadiumSource": "config/stadiums.json",
+      "defaultStadium": "mvp_60x40_classic"
+    },
+    "sessionGoals": {
+      "count": 3,
+      "goals": [
+        "score",
+        "goalPass",
+        "tackleOrSave"
+      ],
+      "immediateReward": true,
+      "nextUnlockPreview": true,
+      "persistence": "session",
+      "dataStoreRequired": false
+    },
+    "joinInProgress": {
+      "enabled": true,
+      "replaceBot": true,
+      "spectatorMaxS": 3,
+      "enterButton": true,
+      "enterLabelKey": "lobby.joinNow",
+      "resyncScreen": true
+    },
+    "loading": {
+      "progress": true,
+      "tip": true,
+      "cancel": true,
+      "reconnectReason": true,
+      "timeoutS": 20
+    },
+    "buttons": {
+      "heightPx": 44,
+      "touchHeightPx": 56,
+      "gapPx": 12,
+      "safeAreaPaddingPx": 16,
+      "primaryBgRef": "palette.accent",
+      "primaryFgRef": "palette.bg"
+    },
+    "social": {
+      "nativeRobloxFriends": true,
+      "invites": true,
+      "privateServer": true,
+      "party": true,
+      "externalSdkAllowed": false
+    }
+  },
+  "settingsTokens": {
+    "tbdUntilH4b": true,
+    "onlineMatch": {
+      "overlayWithoutPause": true,
+      "pauseMatch": false,
+      "blocksSnapshots": false,
+      "pauseAllowedIn": [
+        "training",
+        "offline"
+      ]
+    },
+    "audio": {
+      "defaultVolumes": {
+        "master": 0.9,
+        "sfx": 0.85,
+        "crowd": 0.7,
+        "music": 0.6,
+        "whistle": 0.8
+      },
+      "volumesFromAudioBuses": true,
+      "step": 0.1,
+      "min": 0,
+      "max": 1,
+      "toggleMasterMute": true
+    },
+    "quality": {
+      "options": [
+        "low",
+        "med",
+        "high"
+      ],
+      "autoDefault": true,
+      "mobileDefault": "low",
+      "pcConsoleDefault": "med",
+      "manualOverride": true,
+      "source": "qualityPresets"
+    },
+    "camera": {
+      "shakeEnabled": true,
+      "shakeScale": 1,
+      "fovKickEnabled": true,
+      "reducedEffects": false
+    },
+    "hints": {
+      "showTutorials": true,
+      "repeatInMenu": true,
+      "source": "tutorialTokens"
+    },
+    "language": {
+      "options": [
+        "ru",
+        "en"
+      ],
+      "default": "ru",
+      "fallback": "en",
+      "source": "localeTokens"
+    },
+    "persistence": {
+      "storage": "session",
+      "dataStoreRequired": false
+    }
+  },
+  "tutorialTokens": {
+    "tbdUntilH4b": true,
+    "format": "justInTime",
+    "firstMatch": {
+      "maxDurationS": 180,
+      "steps": [
+        "move",
+        "shoot",
+        "pass",
+        "tackle"
+      ],
+      "maxHints": 4,
+      "skipEnabled": true,
+      "repeatInMenu": true,
+      "pauseBeforeStart": false
+    },
+    "hint": {
+      "showDurationS": 6,
+      "cooldownS": 8,
+      "maxConcurrent": 1,
+      "fadeInMs": 150,
+      "fadeOutMs": 200,
+      "safeZoneAware": true,
+      "highlightControl": true,
+      "blockGameplay": false,
+      "bgRef": "palette.surface",
+      "fgRef": "palette.text",
+      "accentRef": "palette.accent"
+    },
+    "triggers": {
+      "onFirstMove": true,
+      "onFirstPossession": true,
+      "onFirstShot": true,
+      "onFirstPass": true,
+      "onFirstTackle": true,
+      "completeOnAction": true
+    },
+    "skip": {
+      "alwaysAvailable": true,
+      "labelKey": "tutorial.skip",
+      "holdToSkipS": 0.4
+    },
+    "persistence": {
+      "storage": "session",
+      "dataStoreRequired": false
+    }
+  },
+  "mobileTokens": {
+    "tbdUntilH4b": true,
+    "defaultQuality": "low",
+    "stick": {
+      "diameterPx": 128,
+      "knobDiameterPx": 56,
+      "hitAreaPx": 168,
+      "deadZone": 0.12,
+      "opacity": 0.65,
+      "dynamicOrigin": true,
+      "pressScale": 0.95,
+      "flashMs": 110
+    },
+    "buttons": {
+      "count": 3,
+      "primaryActions": [
+        "pass",
+        "shoot",
+        "tackle"
+      ],
+      "secondaryActions": [
+        "sprint",
+        "switch"
+      ],
+      "sizePx": 64,
+      "touchSizePx": 72,
+      "iconSizePx": 28,
+      "gapPx": 12,
+      "hitAreaScale": 1.3,
+      "opacity": 0.7,
+      "pressScale": 0.92,
+      "flashMs": 110
+    },
+    "safeZones": {
+      "enabled": true,
+      "paddingPx": 16,
+      "topPx": 48,
+      "avoidNotch": true,
+      "safeAreaAware": true
+    },
+    "orientations": {
+      "portrait": true,
+      "landscape": true,
+      "default": "landscape",
+      "recomputeOnRotate": true,
+      "cameraKeepsGoalAndBallVisible": true
+    },
+    "layout": {
+      "hudScaleDefault": 1,
+      "hudScaleMin": 0.85,
+      "hudScaleMax": 1.25,
+      "compactPortrait": true
+    },
+    "inputEcho": {
+      "enabled": true,
+      "visualFlash": true,
+      "clientOnly": true,
+      "physicsAllowed": false,
+      "autoSwitchIndicator": true,
+      "indicatorColorRef": "palette.accent"
+    },
+    "restrictions": {
+      "highShadowsAllowed": false,
+      "postProcessingAllowed": false,
+      "maxCrowdObjects": 30,
+      "rainSnowMaxParticles": 50,
+      "commentatorVoiceAllowed": false,
+      "customAssetsAllowed": false
+    }
+  },
+  "a11yTokens": {
+    "tbdUntilH4b": true,
+    "contrast": {
+      "minTextRatio": 4.5,
+      "minLargeTextRatio": 3,
+      "minUiRatio": 3,
+      "minTeamVsSurfaceRatio": 3,
+      "minTeamVsTeamRatio": 3,
+      "evaluateSurfaces": 12,
+      "surfacesSource": "config/surfaces.json"
+    },
+    "colorBlindness": {
+      "modes": [
+        "protanopia",
+        "deuteranopia",
+        "tritanopia"
+      ],
+      "shapeAndPatternCues": true,
+      "neverColorOnly": true,
+      "teamShapeMarkers": {
+        "0": "circle",
+        "1": "square"
+      },
+      "teamPatternMarkers": {
+        "0": "solid",
+        "1": "striped"
+      },
+      "alternativeTeamColors": {
+        "0": "#56b4e9",
+        "1": "#e69f00"
+      }
+    },
+    "uiScale": {
+      "min": 0.85,
+      "default": 1,
+      "max": 1.3,
+      "step": 0.05,
+      "affectsTypography": true,
+      "affectsHud": true,
+      "touchTargetsScale": true
+    },
+    "motion": {
+      "shakeEnabled": true,
+      "shakeScaleMin": 0,
+      "shakeScaleMax": 1,
+      "screenFlashesEnabled": true,
+      "maxFlashHz": 3,
+      "reduceEffects": false,
+      "respectsSettings": true
+    },
+    "reducedEffectsDisables": [
+      "cameraShake",
+      "screenFlash",
+      "fovKick",
+      "particleBurst"
+    ]
+  },
+  "localeTokens": {
+    "tbdUntilH4b": true,
+    "supported": [
+      "ru",
+      "en"
+    ],
+    "default": "ru",
+    "fallback": "en",
+    "persistence": "session",
+    "hardcodedTextAllowed": false,
+    "keysSource": "localeTokens.strings",
+    "strings": {
+      "ru": {
+        "lobby.quickMatch": "Быстрый матч",
+        "lobby.customize": "Настроить",
+        "lobby.joinNow": "В игру",
+        "common.play": "Играть",
+        "common.back": "Назад",
+        "common.close": "Закрыть",
+        "settings.title": "Настройки",
+        "settings.sound": "Звук",
+        "settings.quality": "Качество",
+        "settings.cameraShake": "Тряска камеры",
+        "settings.showHints": "Показывать подсказки",
+        "settings.language": "Язык",
+        "tutorial.skip": "Пропустить обучение",
+        "replay.play": "Воспроизвести",
+        "replay.pause": "Пауза",
+        "replay.skip": "Пропустить",
+        "replay.speed": "Скорость",
+        "replay.close": "Закрыть повтор",
+        "cinema.skip": "Пропустить ролик",
+        "tutorial.hint.move": "Двигай стик, чтобы бежать",
+        "tutorial.hint.shoot": "Удерживай удар для силы",
+        "tutorial.hint.pass": "Пасуй партнёру",
+        "tutorial.hint.tackle": "Подкат отбирает мяч"
+      },
+      "en": {
+        "lobby.quickMatch": "Quick Match",
+        "lobby.customize": "Customize",
+        "lobby.joinNow": "Join Now",
+        "common.play": "Play",
+        "common.back": "Back",
+        "common.close": "Close",
+        "settings.title": "Settings",
+        "settings.sound": "Sound",
+        "settings.quality": "Quality",
+        "settings.cameraShake": "Camera Shake",
+        "settings.showHints": "Show Hints",
+        "settings.language": "Language",
+        "tutorial.skip": "Skip Tutorial",
+        "replay.play": "Play",
+        "replay.pause": "Pause",
+        "replay.skip": "Skip",
+        "replay.speed": "Speed",
+        "replay.close": "Close Replay",
+        "cinema.skip": "Skip Clip",
+        "tutorial.hint.move": "Move the stick to run",
+        "tutorial.hint.shoot": "Hold Shoot for power",
+        "tutorial.hint.pass": "Pass to a teammate",
+        "tutorial.hint.tackle": "Tackle to win the ball"
+      }
+    }
+  }
+,
+    "characterTokens": {
+      "tbdUntilH4b": true,
+      "primitiveOnly": true,
+      "externalAssetsAllowed": false,
+      "r15HumanoidAllowed": true,
+      "primitiveRigAllowed": true,
+      "silhouette": {
+        "head": {
+          "shape": "block",
+          "sizeScale": 1.0,
+          "neckVisible": true
+        },
+        "torso": {
+          "shape": "block",
+          "widthScale": 1.0,
+          "heightScale": 1.0,
+          "depthScale": 0.8
+        },
+        "arms": {
+          "shape": "block",
+          "lengthScale": 1.0,
+          "swingEnabled": true
+        },
+        "legs": {
+          "shape": "block",
+          "lengthScale": 1.0,
+          "stepBobEnabled": true
+        },
+        "proportions": {
+          "headToBody": 0.22,
+          "shoulderToHeight": 0.28,
+          "legToHeight": 0.48,
+          "modelSource": "config/player.json"
+        }
+      },
+      "roles": {
+        "gk": {
+          "formCue": "bulky_torso_wide_arms",
+          "widthScale": 1.12,
+          "colorRef": "rolePalette.gk.color",
+          "accentRef": "rolePalette.gk.accentRef"
+        },
+        "def": {
+          "formCue": "broad_shoulders_low_stance",
+          "widthScale": 1.08,
+          "colorRef": "rolePalette.def.color",
+          "accentRef": "rolePalette.def.accentRef"
+        },
+        "mid": {
+          "formCue": "balanced_slim",
+          "widthScale": 0.98,
+          "colorRef": "rolePalette.mid.color",
+          "accentRef": "rolePalette.mid.accentRef"
+        },
+        "fwd": {
+          "formCue": "lean_tall_forward_lean",
+          "widthScale": 0.94,
+          "colorRef": "rolePalette.fwd.color",
+          "accentRef": "rolePalette.fwd.accentRef"
+        }
+      },
+      "gk": {
+        "tbdUntilH4b": true,
+        "gloves": {
+          "enabled": true,
+          "style": "accent_blocks",
+          "colorRef": "palette.warning",
+          "sizeScale": 1.15
+        },
+        "helmetMask": {
+          "enabled": true,
+          "primitiveOnly": true,
+          "shape": "half_shell_visor"
+        },
+        "eyeDots": {
+          "enabled": true,
+          "count": 2,
+          "colorRef": "palette.bg",
+          "sizeRatio": 0.08
+        },
+        "warningColorRef": "palette.warning",
+        "distinctJersey": true,
+        "accentRef": "rolePalette.gk.accentRef"
+      },
+      "localPlayer": {
+        "tbdUntilH4b": true,
+        "ringUnderFeet": {
+          "enabled": true,
+          "radiusM": 0.65,
+          "thicknessM": 0.06,
+          "colorRef": "palette.accent",
+          "pulseMs": 900
+        },
+        "arrowUnderFeet": {
+          "enabled": true,
+          "sizeM": 0.28,
+          "colorRef": "palette.accent",
+          "facesMoveDir": true
+        },
+        "accentRef": "palette.accent",
+        "nameTag": {
+          "enabled": true,
+          "filtered": true,
+          "maxChars": 16,
+          "useDisplayName": false,
+          "showOnlyLocal": true
+        }
+      },
+      "shadow": {
+        "tbdUntilH4b": true,
+        "type": "blob",
+        "colorRef": "palette.bg",
+        "opacity": 0.35,
+        "radiusM": 0.55,
+        "heightSensitivity": 0.6,
+        "heightFadeStartM": 1.2,
+        "heightFadeEndM": 3.0,
+        "independentOfLightShadows": true,
+        "doubleShadowAvoidance": true,
+        "maxShadowCasters": 22
+      },
+      "lod": {
+        "tbdUntilH4b": true,
+        "distanceM": 15,
+        "simplifyLimbs": true,
+        "simplifyDetails": true,
+        "midDistanceM": 28,
+        "mobileDetailBudget": {
+          "maxPartsPerPlayer": 8,
+          "disableGlovesDetail": true,
+          "disableEyeDots": false,
+          "disableBlobShadow": false
+        },
+        "autoDegrade": true
+      }
+    },
+    "rolePalette": {
+      "tbdUntilH4b": true,
+      "gk": {
+        "tbdUntilH4b": true,
+        "color": "#f2c14e",
+        "colorAlt": "#d9a53a",
+        "accentRef": "palette.warning",
+        "contrastVsTeam": {
+          "team0": "high",
+          "team1": "high"
+        },
+        "readableOnSurfaces": "all_12"
+      },
+      "def": {
+        "tbdUntilH4b": true,
+        "color": "#7f9cf5",
+        "colorAlt": "#6b86d9",
+        "accentRef": "palette.team.0",
+        "contrastVsTeam": {
+          "team0": "medium",
+          "team1": "high"
+        },
+        "readableOnSurfaces": "all_12"
+      },
+      "mid": {
+        "tbdUntilH4b": true,
+        "color": "#4db6ac",
+        "colorAlt": "#3b9c93",
+        "accentRef": "palette.accent",
+        "contrastVsTeam": {
+          "team0": "high",
+          "team1": "high"
+        },
+        "readableOnSurfaces": "all_12"
+      },
+      "fwd": {
+        "tbdUntilH4b": true,
+        "color": "#ef7d6a",
+        "colorAlt": "#d46553",
+        "accentRef": "palette.team.1",
+        "contrastVsTeam": {
+          "team0": "high",
+          "team1": "medium"
+        },
+        "readableOnSurfaces": "all_12"
+      }
+    },
+    "twoToneBall": {
+      "tbdUntilH4b": true,
+      "visualOnly": true,
+      "affectsPhysics": false,
+      "colorA": "#4aa3ff",
+      "colorARef": "palette.team.0",
+      "colorB": "#ff7a45",
+      "colorBRef": "palette.team.1",
+      "pattern": "two_tone_panels",
+      "segments": 12,
+      "spinVis": {
+        "enabled": true,
+        "contrast": 0.85,
+        "axisFromAngularVelocity": true,
+        "trailSpinHint": true
+      },
+      "highlight": {
+        "enabled": true,
+        "color": "#e8eefc",
+        "intensity": 0.25,
+        "rimStrength": 0.15
+      }
+    },
+    "shotTypeColors": {
+      "tbdUntilH4b": true,
+      "colors": {
+        "normal": "#e8eefc",
+        "finesse": "#a78bfa",
+        "power": "#ff5d5d",
+        "stunning": "#ffd166",
+        "chip": "#7ee0c3",
+        "low_driven": "#4aa3ff",
+        "timed": "#33d17a",
+        "volley": "#ff9f43",
+        "header": "#d4a373",
+        "flair": "#ff7ad9"
+      }
+    },
+    "spinCompass": {
+      "tbdUntilH4b": true,
+      "thresholdRadPerSec": 5,
+      "maxRadPerSec": 150,
+      "unit": "radPerSec",
+      "visualOnly": true,
+      "affectsPhysics": false
+    },
+    "volume": {
+      "tbdUntilH4b": true,
+      "master": 0.9,
+      "sfx": 0.85,
+      "music": 0.6,
+      "whistle": 0.8,
+      "ui": 0.7,
+      "ambience": 0.5,
+      "commentary": 0.6
+    },
+    "surfaceSfx": {
+      "tbdUntilH4b": true,
+      "maxSourcesMobile": 4,
+      "grass_dry": {
+        "tbdUntilH4b": true,
+        "soundKey": "bounce_grass",
+        "type": "grass",
+        "volume": 0.8,
+        "pitch": 1.0,
+        "fallback": true,
+        "placeholder": true,
+        "audioMapRef": "bounce_sound.grass_dry"
+      },
+      "grass_wet": {
+        "tbdUntilH4b": true,
+        "soundKey": "bounce_grass_wet",
+        "type": "grasp",
+        "volume": 0.75,
+        "pitch": 0.9,
+        "fallback": true,
+        "placeholder": true
+      },
+      "turf": {
+        "tbdUntilH4b": true,
+        "soundKey": "bounce_turf",
+        "type": "grass",
+        "volume": 0.8,
+        "pitch": 0.95,
+        "fallback": true,
+        "placeholder": true
+      },
+      "dirt": {
+        "tbdUntilH4b": true,
+        "soundKey": "bounce_dirt",
+        "type": "dirt",
+        "volume": 0.75,
+        "pitch": 0.85,
+        "fallback": true,
+        "placeholder": true
+      },
+      "concrete": {
+        "tbdUntilH4b": true,
+        "soundKey": "bounce_concrete",
+        "type": "concrete",
+        "volume": 0.85,
+        "pitch": 1.0,
+        "fallback": true,
+        "placeholder": true,
+        "audioMapRef": "bounce_sound.concrete"
+      },
+      "wood": {
+        "tbdUntilH4b": true,
+        "soundKey": "bounce_wood",
+        "type": "wood",
+        "volume": 0.85,
+        "pitch": 1.0,
+        "fallback": true,
+        "placeholder": true,
+        "audioMapRef": "bounce_sound.wood"
+      },
+      "steel": {
+        "tbdUntilH4b": true,
+        "soundKey": "bounce_steel",
+        "type": "metal",
+        "volume": 0.8,
+        "pitch": 1.05,
+        "fallback": true,
+        "placeholder": true
+      },
+      "plexiglass": {
+        "tbdUntilH4b": true,
+        "soundKey": "bounce_plexiglass",
+        "type": "glass",
+        "volume": 0.75,
+        "pitch": 1.15,
+        "fallback": true,
+        "placeholder": true
+      },
+      "post": {
+        "tbdUntilH4b": true,
+        "soundKey": "post_ding",
+        "type": "metal",
+        "volume": 0.9,
+        "pitch": 1.0,
+        "fallback": true,
+        "placeholder": true,
+        "audioMapRef": "events.post_hit"
+      },
+      "board": {
+        "tbdUntilH4b": true,
+        "soundKey": "bounce_board",
+        "type": "wood",
+        "volume": 0.8,
+        "pitch": 0.9,
+        "fallback": true,
+        "placeholder": true
+      },
+      "net": {
+        "tbdUntilH4b": true,
+        "soundKey": "net_swish",
+        "type": "net",
+        "volume": 0.7,
+        "pitch": 1.0,
+        "fallback": true,
+        "placeholder": true
+      },
+      "sand_deep": {
+        "tbdUntilH4b": true,
+        "soundKey": "bounce_sand",
+        "type": "sand",
+        "volume": 0.65,
+        "pitch": 0.85,
+        "fallback": true,
+        "placeholder": true,
+        "audioMapRef": "bounce_sound.sand_deep"
+      },
+      "weather": {
+        "tbdUntilH4b": true,
+        "rain": {
+          "tbdUntilH4b": true,
+          "weatherRef": "weatherVisual.rain",
+          "loop": true,
+          "soundKey": "amb_rain_loop",
+          "volume": 0.45,
+          "pitch": 1.0,
+          "maxSourcesMobile": 1
+        },
+        "wind": {
+          "tbdUntilH4b": true,
+          "weatherRef": "weatherVisual.wind",
+          "loop": true,
+          "soundKey": "amb_wind_loop",
+          "volume": 0.4,
+          "pitch": 0.95,
+          "maxSourcesMobile": 1
+        },
+        "snow_ice": {
+          "tbdUntilH4b": true,
+          "weatherRef": "weatherVisual.snow_ice",
+          "loop": true,
+          "soundKey": "amb_snow_hush",
+          "volume": 0.25,
+          "pitch": 1.0,
+          "maxSourcesMobile": 1
+        },
+        "heat": {
+          "tbdUntilH4b": true,
+          "weatherRef": "weatherVisual.heat",
+          "loop": true,
+          "soundKey": "amb_heat_haze",
+          "volume": 0.15,
+          "pitch": 1.0,
+          "maxSourcesMobile": 1
+        },
+        "clear": {
+          "tbdUntilH4b": true,
+          "weatherRef": "weatherVisual.clear",
+          "loop": true,
+          "soundKey": "amb_clear_air",
+          "volume": 0.2,
+          "pitch": 1.0,
+          "maxSourcesMobile": 1
+        },
+        "maxSourcesMobile": 1,
+        "totalSourcesMobileLimit": 4
+      }
+    },
+    "musicLayers": {
+      "tbdUntilH4b": true,
+      "busRef": "audioBuses.music",
+      "busGain": 0.6,
+      "ducking": {
+        "enabled": true,
+        "amount": 0.4,
+        "underWhistle": true,
+        "underCrowdRoar": true,
+        "replayDuck": 0.5,
+        "attackMs": 150,
+        "releaseMs": 600
+      },
+      "menu": {
+        "tbdUntilH4b": true,
+        "gain": 0.55,
+        "volume": 0.55,
+        "loop": true,
+        "oneShot": false,
+        "transitionMs": 800,
+        "fadeMs": 600,
+        "ducking": true,
+        "triggers": {
+          "u": [
+            "menu",
+            "lobby",
+            "settings"
+          ]
+        }
+      },
+      "match": {
+        "tbdUntilH4b": true,
+        "gain": 0.5,
+        "volume": 0.5,
+        "loop": true,
+        "oneShot": false,
+        "transitionMs": 1000,
+        "fadeMs": 800,
+        "ducking": true,
+        "triggers": {
+          "u": [
+            "in_match",
+            "kickoff",
+            "in_play"
+          ],
+          "states": [
+            "ok"
+          ]
+        }
+      },
+      "tension": {
+        "tbdUntilH4b": true,
+        "gain": 0.6,
+        "volume": 0.6,
+        "loop": true,
+        "oneShot": false,
+        "transitionMs": 600,
+        "fadeMs": 400,
+        "ducking": true,
+        "triggers": {
+          "u": [
+            "set_piece",
+            "penalty",
+            "danger"
+          ],
+          "states": [
+            "low",
+            "overcharge",
+            "danger"
+          ]
+        }
+      },
+      "goal": {
+        "tbdUntilH4b": true,
+        "gain": 0.75,
+        "volume": 0.75,
+        "loop": false,
+        "oneShot": true,
+        "transitionMs": 150,
+        "fadeMs": 900,
+        "ducking": false,
+        "triggers": {
+          "events": [
+            "goal"
+          ]
+        }
+      },
+      "final": {
+        "tbdUntilH4b": true,
+        "gain": 0.7,
+        "volume": 0.7,
+        "loop": true,
+        "oneShot": false,
+        "transitionMs": 1000,
+        "fadeMs": 1200,
+        "ducking": true,
+        "triggers": {
+          "u": [
+            "full_time"
+          ],
+          "events": [
+            "full_time"
+          ]
+        }
+      }
+    },
+    "ambiencePresets": {
+      "tbdUntilH4b": true,
+      "busRef": "audioBuses.ambience",
+      "maxSourcesMobile": 4,
+      "stands": {
+        "tbdUntilH4b": true,
+        "loop": true,
+        "gain": 0.45,
+        "volume": 0.45,
+        "maxSourcesMobile": 1,
+        "intensifyOnDanger": true,
+        "intensifyOnGoal": true,
+        "dangerGain": 0.65,
+        "goalGain": 0.85,
+        "crowdBusRef": "audioBuses.crowd"
+      },
+      "rain": {
+        "tbdUntilH4b": true,
+        "loop": true,
+        "gain": 0.4,
+        "volume": 0.4,
+        "maxSourcesMobile": 1,
+        "intensifyOnDanger": false,
+        "intensifyOnGoal": false
+      },
+      "wind": {
+        "tbdUntilH4b": true,
+        "loop": true,
+        "gain": 0.35,
+        "volume": 0.35,
+        "maxSourcesMobile": 1,
+        "intensifyOnDanger": false,
+        "intensifyOnGoal": false
+      },
+      "snow": {
+        "tbdUntilH4b": true,
+        "loop": true,
+        "gain": 0.2,
+        "volume": 0.2,
+        "maxSourcesMobile": 1,
+        "intensifyOnDanger": false,
+        "intensifyOnGoal": false
+      }
+    },
+    "commentaryLines": {
+      "tbdUntilH4b": true,
+      "voiceEnabledMobile": false,
+      "voiceTbd": true,
+      "busRef": "audioBuses.commentary",
+      "supported": [
+        "ru",
+        "en"
+      ],
+      "default": "ru",
+      "fallback": "en",
+      "events": [
+        "goal",
+        "save",
+        "offside",
+        "penalty",
+        "foul",
+        "kickoff",
+        "halftime",
+        "fulltime",
+        "post_hit",
+        "corner"
+      ],
+      "priority": {
+        "goal": 10,
+        "penalty": 9,
+        "fulltime": 9,
+        "offside": 8,
+        "save": 7,
+        "foul": 6,
+        "post_hit": 6,
+        "corner": 5,
+        "kickoff": 5,
+        "halftime": 5
+      },
+      "queue": {
+        "maxSize": 3,
+        "dropLowestPriority": true,
+        "interruptLowerPriority": true,
+        "neverInterruptWhistle": true
+      },
+      "cooldown": {
+        "perEventMs": 2500,
+        "globalMs": 800,
+        "sameLineMs": 6000
+      },
+      "lines": {
+        "ru": {
+          "goal": "Гол!",
+          "save": "Сейв вратаря!",
+          "offside": "Офсайд!",
+          "penalty": "Пенальти!",
+          "foul": "Нарушение правил!",
+          "kickoff": "Стартовый свисток!",
+          "halftime": "Перерыв.",
+          "fulltime": "Финальный свисток!",
+          "post_hit": "В штангу!",
+          "corner": "Угловой."
+        },
+        "en": {
+          "goal": "Goal!",
+          "save": "Great save!",
+          "offside": "Offside!",
+          "penalty": "Penalty!",
+          "foul": "Foul!",
+          "kickoff": "Kickoff!",
+          "halftime": "Half-time.",
+          "fulltime": "Full-time!",
+          "post_hit": "Off the post!",
+          "corner": "Corner kick."
+        }
+      }
+    }
+}

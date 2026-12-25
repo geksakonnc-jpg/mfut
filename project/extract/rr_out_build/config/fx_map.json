@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "schema": "mutangol.fx_map/1",
+  "body_lean": {
+    "max_pitch_deg": 14,
+    "max_roll_deg": 10,
+    "speed_scale_mps": 8.0,
+    "accel_smooth_hz": 6.0
+  }
+}

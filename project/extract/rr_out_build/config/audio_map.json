@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "events": {
+    "goal": { "sounds": ["crowd_roar"] },
+    "post_hit": { "sounds": ["post_ding"] },
+    "gk_save": { "sounds": ["gk_save"] },
+    "tackle_hit": { "sounds": ["body_thud"] },
+    "whistle": { "sounds": ["referee_whistle"] },
+    "ball_kick": { "sounds": ["kick"], "min_speed": 8.0 }
+  },
+  "bounce_sound": {
+    "grass_dry": "bounce_grass",
+    "concrete": "bounce_concrete",
+    "wood": "bounce_wood",
+    "sand_deep": "bounce_sand"
+  },
+  "crowd_reactions": {
+    "near_goal": { "intensity": 0.5, "sound": "crowd_murmur" },
+    "shot": { "intensity": 0.7, "sound": "crowd_anticipation" },
+    "goal": { "intensity": 1.0, "sound": "crowd_roar" },
+    "foul": { "intensity": 0.6, "sound": "crowd_boo" },
+    "penalty": { "intensity": 0.9, "sound": "crowd_tension" }
+  },
+  "crowd_reaction_event_map": {
+    "goal": "goal",
+    "shot": "shot",
+    "foul": "foul",
+    "penalty": "penalty",
+    "post_hit": "near_goal",
+    "gk_save": "near_goal"
+  },
+  "slow_mo": {
+    "goal": { "timeScale": 0.35, "duration_s": 0.8 }
+  }
+}

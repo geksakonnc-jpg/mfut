@@ -1,0 +1,34 @@
+{
+  "version": "0.1",
+  "algorithm": "sha256(prev_hash_ascii + canonical_json_bytes); canonical_json = json.dumps(sort_keys=True, ensure_ascii=False, separators=(',',':')).encode('utf-8') (platform-independent, no CRLF)",
+  "order": [
+    "Controls.json",
+    "physics.json",
+    "surfaces.json",
+    "player.json",
+    "match.json",
+    "weather.json",
+    "stadiums.json",
+    "feature_flags.json",
+    "gameplay.json",
+    "mutations.json",
+    "ball_registry.json",
+    "schema_meta.json"
+  ],
+  "files": {
+    "Controls.json": "ba4eadba98b678dbff21f0e1d9731153f5d7512b73fdfb56f62f6d435bb3333f",
+    "physics.json": "7eaaa6589c33f768674515310ef2c665b3d805723d635d40726ff7d29557aa40",
+    "surfaces.json": "d7e222f2af807d1eb81fb712100477136ad19913f88108be8f80c50a3474c7df",
+    "player.json": "65f3f0358f8148133995f429bc811fd38d83fd96183f95e261a7f8b581156692",
+    "match.json": "93aad2c24979375d77a635198050b56e7e973444a20b6ae29d2c0b633ae80537",
+    "weather.json": "c5a2b19f089c4c546c2079e33d13593d3bf5a68932131466bd82ed38cbf0a081",
+    "stadiums.json": "a0fdd57a53f2a6b6012763f42420189fc3414d161ede992bb9986e9a8536ed06",
+    "feature_flags.json": "1053129f0f03f7e2fd8193d266c7827f7eda859425fbf138988b8d0fabac0b13",
+    "gameplay.json": "aa7495084101379c2cf4646e23de6f1fbd3e3793dfed57a4d482a1601fa4aa53",
+    "mutations.json": "7df6c778c5a4a272f2f8c67e5e50962d2ecf35273422daf561bf135a6f3c0b06",
+    "ball_registry.json": "e2ddd823b02a186f37c2eeef90bc00e6ce7335e2b7a9041bb294c2014b266753",
+    "schema_meta.json": "707fd21f28a686250fd9eaf22b7e219f233a01a32074d8ee129956849df0ad11"
+  },
+  "cfg_hash": "76ac1ad9e945293795922dd658690a24a28e003f9fb85251bfa65362949e54ec",
+  "note": "Изменение любого значения (в т.ч. 1 символа) меняет sha256 файла/цепочку cfg_hash. Контракт ядра M02: ConfigLoader.load(jsonBundle) возвращает cfgHash и бросает ValidationError до старта симуляции при нарушении safe/range/enum из schema_meta.json (отрицательная масса, отсутствующий surfaceId, значения вне 1..99)."
+}

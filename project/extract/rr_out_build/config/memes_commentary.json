@@ -1,0 +1,50 @@
+{
+  "version": "2.0",
+  "memes": [
+    {
+      "id": "com_round_ball",
+      "scope": "intl",
+      "country": null,
+      "era": "world",
+      "category": "quote",
+      "trigger": "quote",
+      "rarity": "common",
+      "formats": ["3v3", "5v5", "11v11"],
+      "frequencyProfile": { "arcade": 0.25, "standard": 0.18, "ranked": 0 },
+      "captionKey": "meme.com.com_round_ball.caption",
+      "audio": { "type": "voice", "token": null, "voiceStatus": "post-gate2" },
+      "copyrightSafe": true,
+      "enabled": true
+    },
+    {
+      "id": "com_goal_common",
+      "scope": "intl",
+      "country": null,
+      "era": "world",
+      "category": "goal",
+      "trigger": "goal",
+      "rarity": "common",
+      "formats": ["3v3", "5v5", "11v11"],
+      "frequencyProfile": { "arcade": 0.25, "standard": 0.18, "ranked": 0 },
+      "captionKey": "meme.com.com_goal_common.caption",
+      "audio": { "type": "voice", "token": null, "voiceStatus": "post-gate2" },
+      "copyrightSafe": true,
+      "enabled": true
+    },
+    {
+      "id": "com_why_always_me",
+      "scope": "local",
+      "country": "IT",
+      "era": "10s",
+      "category": "quote",
+      "trigger": "quote",
+      "rarity": "epic",
+      "formats": ["3v3", "5v5", "11v11"],
+      "frequencyProfile": { "arcade": 0.12, "standard": 0.08, "ranked": 0.03 },
+      "captionKey": "meme.com.com_why_always_me.caption",
+      "audio": { "type": "voice", "token": null, "voiceStatus": "post-gate2" },
+      "copyrightSafe": true,
+      "enabled": true
+    }
+  ]
+}
